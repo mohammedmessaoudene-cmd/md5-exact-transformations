@@ -1,0 +1,19 @@
+{
+  "branch_id": "R33_SUPPORTS_PROJETES_CHECKPOINT_SCHEDULED",
+  "source": "Observed automation latest_result; full archive not recovered in this workspace",
+  "automation_id": "Automation_fa74371a67bc819192ff6e16c0677176",
+  "run": {
+    "id": "a7024765-ed8c-8322-b545-47d433b69b4d",
+    "recorded_status": "completed",
+    "scheduled_for": "2026-12-04T01:35:21Z",
+    "started_at": "2026-12-04T01:34:44.354454Z",
+    "completed_at": "2026-12-04T01:39:12.205148Z",
+    "chat_ref": {
+      "type": "chatgpt",
+      "id": "6b1219c0-b818-83e8-8b15-b692709ce2e8"
+    }
+  },
+  "reported_result": "## Blocage technique — sauvegarde de la campagne R33\n\nL'accès en lecture aux fichiers de recherche fonctionne. En revanche, les deux tentatives de sauvegarde dans la bibliothèque ont échoué avec l'erreur **AccessDeny**.\n\nJ'ai néanmoins exécuté une vérification mathématique et numérique portant sur la conservation des corrélations lors de la projection des supports :\n\n- 62 configurations locales vérifiées.\n- 5 contrôles positifs réussis.\n- Contre-exemple mathématique étendu aux mots de 32 bits.\n- Réconciliation avec les archives historiques R32 et les acquis de R25.\n- Vérification des empreintes SHA-256 des fichiers produits.\n\nCe résultat précise une limitation locale déjà apparentée aux travaux antérieurs ; il ne constitue pas une accélération démontrée de l'inversion du MD5.\n\n**Le dossier R33 est disponible ici :**\n\n<row align=\"center\">\n  <icon name=\"file-archive\" size=\"3xl\"/>\n  <box gap=1>\n    [Télécharger MD5 R33 — checkpoint scientifique](sandbox:/mnt/data/MD5_R33_SUPPORTS_PROJETES_CHECKPOINT.zip)\n    <caption>Rapport, preuves, code Python, résultats et empreintes SHA-256.</caption>\n  </box>\n</row>\n\nPour préserver la continuité scientifique, je n'ai pas écrasé l'état central R32. Le blocage concerne la sauvegarde durable, et non l'accès aux travaux antérieurs. La mission reste ouverte et la recherche programmée demeure active.",
+  "reexecuted_here": false,
+  "independent_verification_here": false
+}

@@ -1,0 +1,3 @@
+cut,workers,shards,wall_seconds_including_process_pool,sum_worker_total_seconds,visited,stage_survivors,full_checks,matches,forward_step_calls,target_suffix_reverse_steps,candidate_backward_word_ops,cpus,preimages
+43,4,16,59.799700005999966,235.7282089059986,4294967296,2,2,1,184683593856,240,25769803776,"0,1,2,3",2219610779
+61,4,16,83.90213989099993,333.1761263530002,4294967296,5,5,1,261993005376,0,0,"0,1,2,3",2219610779

@@ -1,0 +1,68 @@
+# R33 — Contexte compact pour reprise d’une recherche MD5
+
+Date : 4 décembre 2026. À relire avant toute nouvelle action de recherche. Synthèse issue de `md5_r32/history/AUDIT_HISTORIQUE.md`, `CAMPAIGN_MATRIX.md` et `HISTORY_COVERAGE.json`; elle ne signifie pas que toutes les pièces historiques sont accessibles, que tous les rapports ont été relus dans cette session, ou que les anciennes expériences ont été reproduites.
+
+## Objectif et état
+
+Objectif toujours ouvert : étant donné un digest Y, produire une préimage du **MD5 standard complet** avec une méthode correcte, un domaine substantiel et un coût total praticable démontré. Il faut conserver IV, 64 étapes par bloc, addition finale, padding/longueur standards et les 128 bits du digest. Une préimage d’un domaine court, une réduction de circuit, une collision, un modèle synthétique ou un résultat UNKNOWN ne satisfait pas cet objectif. **La généralité pratique n’est pas atteinte et ne doit pas être annoncée.**
+
+La mission autorise à continuer les travaux réversibles nécessaires dans ce dossier sans demander à l’utilisateur de redire « continue ». Aucune découverte ni terminaison n’est garantie. Les résultats doivent être nommés selon leur vraie portée : exactitude d’une représentation, réduction locale, préimage restreinte, gain mesuré, ou méthode générale. UNKNOWN/arrêt de budget n’est jamais UNSAT.
+
+## Carte compacte des 25 familles examinées (R3–R32)
+
+| Famille | État connu et condition minimale de reprise |
+|---|---|
+| 1. Encodage réversible et fonction directe | MD5 exact déjà construit. Reprendre seulement pour une correction d’encodage ou un mécanisme inverse supplémentaire. |
+| 2. Interpolation polynomiale, rationnelle, séries | Ajustements finis testés, prédictions en échec; coût des tables inverse connu. Exiger une classe nouvelle et paramètres calculables sans préimages cachées. |
+| 3. Petites expressions de rotations/masques | Plusieurs classes réfutées, certaines variantes restent UNKNOWN. Définir le nouveau squelette et vérifier qu’il n’est pas dans une classe déjà exclue. |
+| 4. Décomposition locale par morceaux/facteurs | Identités deux/trois étapes et facteurs d’interaction locaux déjà étudiés, sans gain complet confirmé. Reprendre seulement avec relation traversant le couplage et coût total favorable. |
+| 5. Composition matricielle et corrections | Corrections exigent encore les états internes. Il faut les calculer moins cher ou les éliminer sans oracle. |
+| 6. Inversion d’étapes/variantes réduites | Résultats locaux et réduits existent; réemploi du message rétablit la difficulté. Conserver 64 étapes, IV, padding et coût de raccordement. |
+| 7. Racines de rotations translatées | Inverses locaux exacts, parfois à grands ensembles compressés, avec traductions/frontières requises. Montrer l’activation en problème complet sans états inconnus fournis. |
+| 8. SMT direct, inverse, éliminé ou joint | Petits témoins; grands essais souvent indécis. Nouveau test seulement si mécanisme ou diagnostic précis; délai plus long seul n’est pas nouveauté. |
+| 9. Relaxation puis restauration des bits/copies | Faux modèles possibles, rehash complet requis. Toute relaxation doit être sûre et son raffinement réduire le coût total. |
+| 10. Retenues, addition parallèle, MILP | Encodages et sous-solveurs existent; transfert complet non résolu. Exiger une déduction exploitable sur inconnues, pas un autre circuit d’addition. |
+| 11. Propagation, parités, relations | Relations souvent conditionnelles à frontières inconnues; exclusions de petits groupes. Exiger exclusion plus large à coût mesuré inférieur. |
+| 12. Polynômes booléens denses / XL | Cas conditionnels exclus mais exponentiels et plus coûteux que l’énumération. Il faut une représentation dont la taille ne cache pas les coefficients exponentiels. |
+| 13. Circuits partagés, coupes, noyaux de conflit | Représentation compacte et généralisation conditionnelle déjà essayées sans gain de résolution. Mesurer le travail de résolution, pas seulement les nœuds. |
+| 14. Lois implicites et relations mixtes | Supports de monômes explicites exclus par rang dans les classes essayées; contrôles synthétiques inversés. Justifier tout support nouveau et son coût. |
+| 15. Triangularisation et coordonnées | Classes affines/non linéaires explicites diagnostiquées; pas toutes les coordonnées. Exiger inverse effectif, domaines transportés exactement et gain. Q2 non-injectivité était déjà connue en R4; son témoin R32 est une revérification. |
+| 16. Corrections locales, Jacobien binaire, projection | Pas de préimage grande; projection locale peut s’éloigner de la cible. Une propriété de progrès doit être démontrée. |
+| 17. Récurrences d’orbites propres à la cible | Contrôles synthétiques réussis, aucune loi exploitable trouvée pour les hashes ciblés. Nouvelle classe, validation hors préfixe et transitoire nécessaires. |
+| 18. Rencontre au milieu / clés de séparation | Il existe un gain réduit; contraintes IV/réemploi subsistent et classes précises sont exclues. Trouver clé calculable indépendamment ou chiffrer toutes conditions. |
+| 19. Segmentation, parallélisme, signal spectral | Blocs restent chaînés; parallélisme ne réduit pas le problème cryptanalytique. Traiter états de chaînage inconnus. |
+| 20. Messages probabilistes sur facteurs | R25 : marginales approximatives insuffisantes; contractions exactes locales jusqu’à 6 bits déjà faites. Préserver corrélations et compter taille pour être distinct. |
+| 21. Équation zéro après élimination | Équivalence exacte connue, y compris suffixe; difficulté reste dans les bits d’entrée. Reprise seulement avec méthode de racines moins coûteuse. |
+| 22. Petits groupes de bits rendant affine | Partitions arbitraires sans gain; bornes de linéarisation valables seulement pour leur classe. Variables internes ou autre représentation doivent être spécifiées. |
+| 23. Projection existentielle polynomiale interne | R29 : pivots MD5 choisis unitaires; non-unitaire inactif. Reprise seulement si mécanisme distinct s’active et coût de croissance/solveur est contrôlé. |
+| 24. Filtre de rejet précoce | R30 rapporte gain constant médian 1,422 sur six cibles, mais parcours exhaustif inchangé. Ne pas recompter comme réduction d’exposant. |
+| 25. Relèvement naturel et facteurs impairs | Relèvement naïf peut perdre solutions; les facteurs impairs préservent tests de zéro modulo 2^k. Changer réellement filtration, coordonnées ou résolution. |
+
+R32 a en outre sondé les scopes d’un graphe de facteurs : aucun support de table jointe n’a été construit. Les trois ordres d’extension examinés dépassent 64 bits de frontière; ce résultat concerne ces ordres et cette représentation dense, pas la largeur optimale, ni une contraction creuse dépendante des valeurs du digest.
+
+### Mise à jour R33 — reçus engine/pilot-1/2 et affine-1/2
+
+Les quatre reçus (`md5_r33/engine/receipts/`) documentent cette fois de vraies constructions de supports, propagation exacte et jointures; ils ne sont donc pas une répétition du probe de scopes R32. Les pilotes utilisent deux cibles quatre octets, 32 bits d’entrée libres, digest complet substitué, sans message source fourni au solveur. Ils s’arrêtent tous deux à `STOP_SIZE` lorsque le budget de 800 000 entrées résidentes est dépassé. Chacun a réalisé plus de 6 500 jointures, avec 6 821/6 822 et 6 822/6 823 buckets completed/attempts pour pilot-1/2; le plus grand bucket achevé avait 13 bits. `hashlib_verified=false`, aucune préimage reconstruite, aucun bit d’entrée fixé. La comparaison R30 retrouve les 608/608 bits de mots du suffixe déjà connus; cela correspond à 19 mots Q préparés et ne fixe aucun bit d’entrée.
+
+L’adaptation unique stocke des témoins de relations affines par compression exacte. affine-1/2 s’arrêtent à `STOP_OPS`, respectivement 27 999 989 et 27 999 998 sur 28 000 000 opérations, dans `witness_affine_fit`; ce n’est pas un échec mathématique ni un résultat UNSAT. Les compteurs `buckets_completed` 6 728 et 6 720 incluent chacun un bucket pas encore engagé. Le nombre engagé est `simplified.variables - current_active_variables` : 6 727 et 6 719. Il y eut 4 127/4 116 tables témoins affine, 2 600/2 603 non affines, et 113 806/108 712 lignes remplacées, mais l’ajustement ligne par ligne a coûté environ 15,54/15,12 millions d’opérations; aucun gain d’inversion n’est établi. Confirmation indépendante fraîche et rehash absent (`fresh_independent_confirmation=false`, `hashlib_verified=false`).
+
+Ne pas relancer les mêmes cibles, ordres, budgets ou compression témoin sans changement structurel. Une piste nouvelle possible est une preuve compacte native des témoins, sans ajustement ligne par ligne, mais son coût total doit être borné et mesuré; cela ne vaut pas validation. Voir `history/ANTI_REPETITION.txt` et les quatre reçus avant toute reprise.
+
+## Règle de mémoire anti-répétition
+
+Avant tout calcul, comparer **chaque nouvelle hypothèse au registre global** et aux preuves/rapports pertinents. Relire la preuve pertinente, pas seulement un titre ou un résumé, et noter ce qui est réellement accessible. Enregistrer avant exécution : mécanisme, domaine, information fournie au solveur, antécédent le plus proche, différence mathématique ou algorithmique vérifiable, résultat discriminant attendu, coût et condition d’arrêt. Une variation de nom, rôle, cible sans motif, ordre, délai ou budget ne suffit pas. Après l’essai, inscrire les entrées, le statut, le coût réellement payé et la portée; ne pas convertir un arrêt en contradiction.
+
+Pour la piste R33 supports/jointures : la réalisation distincte doit substituer les bits de cible, construire réellement des supports, propager sans perdre de solutions, prouver l’élimination/reconstruction XOR et exécuter des jointures creuses bornées. Les scopes seuls, marginales probabilistes, régions déjà testées jusqu’à 6 bits, pivots unitaires R29, ou budgets R32 simplement augmentés sont des redites.
+
+Ce mémo sert de mémoire opérationnelle compacte; il ne remplace ni les rapports ciblés ni les preuves. Toute conclusion reste limitée aux sources et fichiers effectivement lus dans la session courante.
+
+BRANCHE PARALLÈLE À DISTINGUER
+
+Une reprise programmée antérieure porte aussi le libellé R33, avec un paquet
+annoncé MD5_R33_SUPPORTS_PROJETES_CHECKPOINT.zip. Le service rapporte un contrôle
+de corrélations locales (62 configurations et 5 contrôles positifs), ainsi
+qu’un échec de sauvegarde. Seul ce compte rendu est accessible ici ; le paquet
+n’a pas été récupéré et ces essais ne sont pas comptés comme audités ou refaits.
+Cette branche est consignée séparément dans history/PARALLEL_BRANCH_NOTE.json.
+L’identifiant stable de la présente campagne est R33_PROMPTS_MODELES_SUPPORTS.
+Les deux branches ne doivent pas être fusionnées par leur seul numéro.

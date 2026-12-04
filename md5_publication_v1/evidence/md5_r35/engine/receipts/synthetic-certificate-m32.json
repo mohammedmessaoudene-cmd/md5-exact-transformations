@@ -1,0 +1,179 @@
+{
+  "m": 32,
+  "cube_fixed": {
+    "99": 1
+  },
+  "pair_sums": [
+    {
+      "left_factor": 0,
+      "right_factor": 32,
+      "sum_mask_hex": "0x9000000030000000000000003"
+    },
+    {
+      "left_factor": 1,
+      "right_factor": 33,
+      "sum_mask_hex": "0x9000000050000000000000005"
+    },
+    {
+      "left_factor": 2,
+      "right_factor": 34,
+      "sum_mask_hex": "0x9000000090000000000000009"
+    },
+    {
+      "left_factor": 3,
+      "right_factor": 35,
+      "sum_mask_hex": "0x9000000110000000000000011"
+    },
+    {
+      "left_factor": 4,
+      "right_factor": 36,
+      "sum_mask_hex": "0x9000000210000000000000021"
+    },
+    {
+      "left_factor": 5,
+      "right_factor": 37,
+      "sum_mask_hex": "0x9000000410000000000000041"
+    },
+    {
+      "left_factor": 6,
+      "right_factor": 38,
+      "sum_mask_hex": "0x9000000810000000000000081"
+    },
+    {
+      "left_factor": 7,
+      "right_factor": 39,
+      "sum_mask_hex": "0x9000001010000000000000101"
+    },
+    {
+      "left_factor": 8,
+      "right_factor": 40,
+      "sum_mask_hex": "0x9000002010000000000000201"
+    },
+    {
+      "left_factor": 9,
+      "right_factor": 41,
+      "sum_mask_hex": "0x9000004010000000000000401"
+    },
+    {
+      "left_factor": 10,
+      "right_factor": 42,
+      "sum_mask_hex": "0x9000008010000000000000801"
+    },
+    {
+      "left_factor": 11,
+      "right_factor": 43,
+      "sum_mask_hex": "0x9000010010000000000001001"
+    },
+    {
+      "left_factor": 12,
+      "right_factor": 44,
+      "sum_mask_hex": "0x9000020010000000000002001"
+    },
+    {
+      "left_factor": 13,
+      "right_factor": 45,
+      "sum_mask_hex": "0x9000040010000000000004001"
+    },
+    {
+      "left_factor": 14,
+      "right_factor": 46,
+      "sum_mask_hex": "0x9000080010000000000008001"
+    },
+    {
+      "left_factor": 15,
+      "right_factor": 47,
+      "sum_mask_hex": "0x9000100010000000000010001"
+    },
+    {
+      "left_factor": 16,
+      "right_factor": 48,
+      "sum_mask_hex": "0x9000200010000000000020001"
+    },
+    {
+      "left_factor": 17,
+      "right_factor": 49,
+      "sum_mask_hex": "0x9000400010000000000040001"
+    },
+    {
+      "left_factor": 18,
+      "right_factor": 50,
+      "sum_mask_hex": "0x9000800010000000000080001"
+    },
+    {
+      "left_factor": 19,
+      "right_factor": 51,
+      "sum_mask_hex": "0x9001000010000000000100001"
+    },
+    {
+      "left_factor": 20,
+      "right_factor": 52,
+      "sum_mask_hex": "0x9002000010000000000200001"
+    },
+    {
+      "left_factor": 21,
+      "right_factor": 53,
+      "sum_mask_hex": "0x9004000010000000000400001"
+    },
+    {
+      "left_factor": 22,
+      "right_factor": 54,
+      "sum_mask_hex": "0x9008000010000000000800001"
+    },
+    {
+      "left_factor": 23,
+      "right_factor": 55,
+      "sum_mask_hex": "0x9010000010000000001000001"
+    },
+    {
+      "left_factor": 24,
+      "right_factor": 56,
+      "sum_mask_hex": "0x9020000010000000002000001"
+    },
+    {
+      "left_factor": 25,
+      "right_factor": 57,
+      "sum_mask_hex": "0x9040000010000000004000001"
+    },
+    {
+      "left_factor": 26,
+      "right_factor": 58,
+      "sum_mask_hex": "0x9080000010000000008000001"
+    },
+    {
+      "left_factor": 27,
+      "right_factor": 59,
+      "sum_mask_hex": "0x9100000010000000010000001"
+    },
+    {
+      "left_factor": 28,
+      "right_factor": 60,
+      "sum_mask_hex": "0x9200000010000000020000001"
+    },
+    {
+      "left_factor": 29,
+      "right_factor": 61,
+      "sum_mask_hex": "0x9400000010000000040000001"
+    },
+    {
+      "left_factor": 30,
+      "right_factor": 62,
+      "sum_mask_hex": "0x9800000010000000080000001"
+    },
+    {
+      "left_factor": 31,
+      "right_factor": 63,
+      "sum_mask_hex": "0x9000000000000000000000000"
+    }
+  ],
+  "derived_a": 1,
+  "derived_b_xor_c": 1,
+  "majority_zero_rows": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "excluded_inputs": 633825300114114700748351602688,
+  "independent_zero_witness_at_s_zero": true,
+  "construction_seconds": 0.000165027999173617
+}

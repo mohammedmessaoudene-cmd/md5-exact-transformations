@@ -1,0 +1,16 @@
+{
+  "local_benefit_confirmed": true,
+  "general_inverse_found": false,
+  "candidate_count_exponent_reduced": false,
+  "chosen_cut": 43,
+  "confirmed_domain_bits": 24,
+  "full32_domain_verified": true,
+  "median_ratio_over_six_targets": 1.4223215200772517,
+  "min_ratio": 1.3694150126875702,
+  "max_ratio": 1.4590973227214392,
+  "full32_preimage": 2219610779,
+  "full32_target": "70f63b2fcbb454c2c87bcf42e6f15f4f",
+  "interpretation": "constant per-candidate cost reduction only",
+  "novelty_claim": false,
+  "state_of_art_speed_claim": false
+}

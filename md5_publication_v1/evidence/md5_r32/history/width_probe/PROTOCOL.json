@@ -1,0 +1,15 @@
+{
+  "hash": "standard MD5, all 64 steps, 128-bit digest",
+  "input": "four-byte little-endian x, all32bits unknown",
+  "orders": [
+    "creation",
+    "reverse",
+    "min_degree"
+  ],
+  "frontier_cap": 18,
+  "cumulative_dense_joint_assignment_cap": 4194304,
+  "per_order_seconds": 15,
+  "scope_only": true,
+  "support_contractions": false,
+  "new_preimage_searches": 0
+}

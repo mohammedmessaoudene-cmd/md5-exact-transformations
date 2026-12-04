@@ -1,0 +1,79 @@
+\section{Problem Definition and Cost Contract}\label{sec:model}
+\subsection{Numeric encoding and the preimage task}
+For a fixed byte length $\ell$, let $\operatorname{LE}_{\ell}(x)$ be the
+little-endian encoding of an integer
+$0\leq x<2^{8\ell}$ in exactly $\ell$ bytes. Define
+\begin{equation}
+ H_{\ell}(x)=\mdfive\bigl(\operatorname{LE}_{\ell}(x)\bigr)
+ \in\{0,1\}^{128}.
+ \label{eq:numeric_hash}
+\end{equation}
+This encoding hashes the bytes of the integer, not its decimal characters.
+Length is part of the definition: a three-byte encoding and a four-byte
+encoding of the same integer are different messages. No text or UTF-8
+restriction is imposed.
+
+Given a target $Y$ and a public domain $D$, the search problem is to find an
+$x\in D$ such that $H_{\ell}(x)=Y$, or to establish that no such $x$ exists.
+The small-domain timing campaign instead scans all of $D$, even after a
+preimage is encountered. These stopping rules are kept separate.
+A collision is a pair of different messages with equal digests; it is not
+the target-preimage task considered here.
+
+The propagation pilot uses domains
+\begin{equation}
+ D(p,k)=\{p\,2^k+z:z\in\mathbb{Z},\ 0\leq z<2^k\},
+ \label{eq:domain}
+\end{equation}
+where $k\in\{0,\ldots,32\}$ and $p$ is an integer with
+$0\leq p<2^{32-k}$. The prefix $p$ is supplied to both methods.
+It is not inferred from the target by the proposed solver. The controls
+include domains known to contain the generated source and paired domains
+whose truth is established independently.
+
+\subsection{What constitutes a sound reduction}
+Write
+\begin{equation}
+ S_Y(D)=\{x\in D:H_{\ell}(x)=Y\}.
+\end{equation}
+A candidate filter that returns $C\subseteq D$ is sound for retaining all
+preimages if $S_Y(D)\subseteq C$. To obtain an advantage, constructing and
+searching $C$ must cost less than the appropriate reference procedure.
+A list of survivors obtained by testing every element of $D$ may be small
+without constituting a reduction in the number of inputs examined.
+
+A group-exclusion procedure returns either $\excluded$ with a sound
+justification that $S_Y(D)=\varnothing$, or an unresolved result. If its
+relaxation reaches a consistent fixed point, the result is $\unknown$;
+satisfiability has not been established. Similarly, exhaustion of a resource
+budget supplies no satisfiability conclusion.
+
+The cost recorded for an end-to-end method is
+\begin{equation}
+ \begin{split}
+ T_{\rm total}={}&T_{\rm setup}+T_{\rm reduction}\\
+                &+T_{\rm remaining\ search}+T_{\rm validation}.
+ \end{split}
+ \label{eq:cost}
+\end{equation}
+Peak memory and persistent preprocessing are reported separately. Compilation
+and reusable infrastructure can be amortized, but their exclusion must be
+declared consistently. If a filter returns $\unknown$ and the reference
+search is still required, their costs add. A favorable number of internal
+operations, or a lower residual rank, is not substituted for this end-to-end
+measurement.
+
+\subsection{Evidence categories}
+Three forms of evidence are used. An algebraic proof establishes a statement
+under explicit hypotheses. A finite certificate establishes a specific
+statement when a verifier checks its recorded witnesses; for example, a
+full-rank set of residual differences can refute a globally quantified
+identity for the named target and domain. A timing receipt is an observation
+about an implementation on a particular host and workload.
+
+These categories have different quantifiers. Exact certificates do not
+become average-case claims merely because the witnesses were found by
+sampling. Conversely, an observed failure or a timeout does not prove that
+all implementations of a representation must fail. The artifact associates
+each reported result with its category and its source receipt.
+

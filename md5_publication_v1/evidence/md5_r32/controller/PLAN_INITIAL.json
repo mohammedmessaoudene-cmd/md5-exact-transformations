@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "mission_id": "MD5_PREIMAGE_R32",
+  "scientific_claim": "OPEN",
+  "purpose": "Validate and checkpoint two completed mathematical investigations; not a new inverse search.",
+  "jobs": [
+    {
+      "id": "false-success-gate",
+      "kind": "independent_validation",
+      "argv": [
+        "python3",
+        "audit/evidence_gate.py"
+      ],
+      "timeout_seconds": 30,
+      "inputs_sha256": {
+        "audit/evidence_gate.py": "32e2b69c584bdbee02aa416628df80bc6696e41c8f17d65410ad56f70d98106f"
+      },
+      "expected_json": {
+        "audit/EVIDENCE_GATE_TESTS.json": {
+          "status": "PASS",
+          "not_a_general_inverse_verifier": true
+        }
+      }
+    },
+    {
+      "id": "cross-review",
+      "kind": "independent_validation",
+      "argv": [
+        "python3",
+        "audit/cross_review.py"
+      ],
+      "timeout_seconds": 30,
+      "inputs_sha256": {
+        "audit/cross_review.py": "5970dea95061f31d941373246737e2597346d582990a8b73c818903eceed139e",
+        "coordinates/INTERNAL_NONBIJECTIONS.json": "ef36eb2a109998683b82771387f81dc0965d82ec58572471680bc931b6422d6c",
+        "coordinates/PROOF_AND_RESULT.md": "745e75cdc3b72cc04e6d3cf36bbcbb3f0c2e6bf34c19ea652dd4c0a3f13e5e48",
+        "coordinates/reference/md5_model.py": "94b803d6528882e7597be5da16ed12742af5938aa26975ea913da1851a7b8252",
+        "zeros/MD5_UNIT_WITNESSES.json": "5edb58aa9df63b4e89d7ca9037358fca374deddc79c42d0c2d434f550edf45c9",
+        "zeros/PREUVE_UNITES.md": "255d9cd96970b36902de886b0762be0a2938cf4fba427c3a2eb38d443baad663"
+      },
+      "expected_json": {
+        "audit/CROSS_REVIEW.json": {
+          "status": "PASS",
+          "general_success": false
+        }
+      }
+    },
+    {
+      "id": "full-equation",
+      "kind": "independent_validation",
+      "argv": [
+        "python3",
+        "coordinates/exact_equation.py"
+      ],
+      "timeout_seconds": 30,
+      "inputs_sha256": {
+        "coordinates/PRIVATE_SOURCES.json": "a3fc379b5af92cabc6199d4b36bb6367a5ec884938014d418a0c76010e1c67b8",
+        "coordinates/exact_equation.py": "d3e544a4155f2e4207c704c00ace542a94ca700b38be14d5d97c159f56ef2a38",
+        "coordinates/nonlinear_coordinates.py": "6c5bec817c491bc128389243b8b54dd560fb4295443e8d05b4b7cf20dc4ddb98",
+        "coordinates/reference/md5_model.py": "94b803d6528882e7597be5da16ed12742af5938aa26975ea913da1851a7b8252",
+        "coordinates/reference/native_z3.py": "3762dcda533b5797a5292f86f0eb7612508773eb34027ad11432f181bad2ef59"
+      },
+      "expected_json": {
+        "coordinates/EQUATION_AUDIT.json": {
+          "status": "PASS",
+          "equation_is_a_solver": false
+        }
+      }
+    },
+    {
+      "id": "independent-certificate-replay",
+      "kind": "independent_validation",
+      "argv": [
+        "python3",
+        "coordinates/verify_certificates.py"
+      ],
+      "timeout_seconds": 30,
+      "inputs_sha256": {
+        "coordinates/CERTIFICATES.json": "12be438b470432ebf09e9de874500ced4a37159fc8619e75f7003a7ab4f884c9",
+        "coordinates/INTERNAL_NONBIJECTIONS.json": "ef36eb2a109998683b82771387f81dc0965d82ec58572471680bc931b6422d6c",
+        "coordinates/reference/independent_reference.py": "ca59320324947e09c1507f96e09e51b5dff0cc663c4e909db459c5448127c873",
+        "coordinates/verify_certificates.py": "689f89726e620ea7b5f9c5d1e440548959a92bc92afb71063d9ddd11ef07998d"
+      },
+      "expected_json": {
+        "coordinates/INDEPENDENT_AUDIT.json": {
+          "status": "PASS"
+        }
+      }
+    }
+  ]
+}

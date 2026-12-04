@@ -1,0 +1,59 @@
+{
+  "m": 8,
+  "cube_fixed": {
+    "27": 1
+  },
+  "pair_sums": [
+    {
+      "left_factor": 0,
+      "right_factor": 8,
+      "sum_mask_hex": "0x9030003"
+    },
+    {
+      "left_factor": 1,
+      "right_factor": 9,
+      "sum_mask_hex": "0x9050005"
+    },
+    {
+      "left_factor": 2,
+      "right_factor": 10,
+      "sum_mask_hex": "0x9090009"
+    },
+    {
+      "left_factor": 3,
+      "right_factor": 11,
+      "sum_mask_hex": "0x9110011"
+    },
+    {
+      "left_factor": 4,
+      "right_factor": 12,
+      "sum_mask_hex": "0x9210021"
+    },
+    {
+      "left_factor": 5,
+      "right_factor": 13,
+      "sum_mask_hex": "0x9410041"
+    },
+    {
+      "left_factor": 6,
+      "right_factor": 14,
+      "sum_mask_hex": "0x9810081"
+    },
+    {
+      "left_factor": 7,
+      "right_factor": 15,
+      "sum_mask_hex": "0x9000000"
+    }
+  ],
+  "derived_a": 1,
+  "derived_b_xor_c": 1,
+  "majority_zero_rows": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "excluded_inputs": 134217728,
+  "independent_zero_witness_at_s_zero": true,
+  "construction_seconds": 5.0646000090637244e-05
+}

@@ -1,0 +1,47 @@
+{
+  "campaign_id": "R35_EXCLUSION_AFFINE_CONDITIONNELLE",
+  "protocol_id": "R35-pilot-v1",
+  "frozen_before_target_generation": true,
+  "mechanism": "Global GF(2) equations + exact local support filtering + affine consequence feedback. A consistent relaxation or budget stop remains UNKNOWN.",
+  "reference": "Full standard MD5 on exactly four bytes, all 64 steps, full 128-bit digest, one shared M0.",
+  "pilot": {
+    "fresh_targets": 1,
+    "free_low_bits": [
+      2,
+      8,
+      20
+    ],
+    "cubes_per_width": 2,
+    "cube_policy": "One public prefix equals the source prefix, one flips bit 31. The source is held separately. Revealed fixed prefix bits are public domain information, not counted as recovered. Opposite cube may in principle contain another preimage; exhaustive oracle decides.",
+    "configurations": 6,
+    "target_messages_given_to_solver": false,
+    "same_target_reused_across_cubes": true
+  },
+  "limits": {
+    "hard_subprocess_seconds": 20,
+    "address_space_bytes": 536870912,
+    "total_inner_seconds": 12,
+    "preprocess_work_units": 28000000,
+    "affine_work_units": 80000000,
+    "affine_passes": 12,
+    "basis_words_64bit": 4000000
+  },
+  "baselines": {
+    "preprocess": "R33 GAC + binary equality/negation, logged separately. Any rejection already obtained here is not credited to the new affine loop.",
+    "direct": "R30 native C kernels cuts 43 and 61, same full target, exact same numeric interval. Both first-witness and full interval audit are logged. Use the faster actual reference, not an intentionally slow baseline.",
+    "python_audit": "Independent hashlib enumeration for widths 2 and 8; full native 64-step scan for each width including 20, with exact MD5 verification of recovered messages."
+  },
+  "cost": {
+    "cold": "Include circuit construction, preprocessing, affine reasoning and child-process startup; compilation and audit separately reported.",
+    "hybrid": "Classifier cost plus direct fallback when no certificate or candidate is available. No discount for unsuccessful filters.",
+    "proof": "Synthetic certificates have independent compact verification. The generic affine engine currently emits no replayable compact proof trace. Hence MD5 rejections may be validated by exhaustive audit but cannot pass a certified speedup gate without economic verification cost.",
+    "work_units": "Instrumented counters are not CPU instructions or hash equivalents."
+  },
+  "validation": {
+    "must_not_exclude": "Every cube known to contain a source witness; plus exhaustive oracle checks.",
+    "synthetic_only": "A synthetic speedup is never credited to MD5.",
+    "status": "No global success from UNKNOWN, local simplification, internal rank increase, small restricted candidate or missing verifier.",
+    "positive_signal": "A rejection newly obtained beyond preprocessing on a large group, with complete production and verification below the direct reference; only then freeze and confirm new independent target(s)."
+  },
+  "adaptation": "At most one change justified by a measured obstacle. Increasing only the same budget is not a new mechanism. Any follow-up protocol is frozen before runs; initial receipts retained."
+}

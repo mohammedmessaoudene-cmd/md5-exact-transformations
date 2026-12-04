@@ -1,0 +1,16 @@
+[
+  {
+    "case": "pilot-1",
+    "elapsed_seconds": 2.5732558479994623,
+    "outcome": "UNKNOWN",
+    "status": "STOP_SIZE",
+    "target": "c4b2c7df64eb3aafe9453bb4cec10f84"
+  },
+  {
+    "case": "pilot-2",
+    "elapsed_seconds": 2.3850996420005686,
+    "outcome": "UNKNOWN",
+    "status": "STOP_SIZE",
+    "target": "305b4155e4cc7ac4c90ec3dcb3cc66be"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "engine/ADAPTATION_PROTOCOL.json": "95cf8c4ae9d8aa6eff0457d2cc62f68c474901ac0a62e7db03495738eda7b8be",
+  "engine/affine.py": "b31713f1faac10bb48158d1d3f71869ea62f89686494837f5dfe04b1a6cb1444",
+  "engine/run.py": "d4c04ae1057fe361727fad93bc53837b74a34492fcd7f96d750d22408dedd6ed",
+  "engine/run_adaptation.py": "e38f1f277af49a4913679155667f91c2fc8aec952430eec17a98d97de522c14f"
+}

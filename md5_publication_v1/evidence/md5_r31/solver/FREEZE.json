@@ -1,0 +1,29 @@
+{
+  "mode": "boundary46",
+  "pilot_success": false,
+  "policy": {
+    "pilot_bits": 16,
+    "pilot_modes": [
+      "full64",
+      "boundary46",
+      "filter43"
+    ],
+    "pilot_total_seconds_per_case": 30,
+    "fallback_mode": "boundary46",
+    "fallback_reason": "Exact full-MD5 frontier with fewer forward steps; selected a priori when all pilot modes are unknown",
+    "confirmation_bits": [
+      24,
+      32
+    ],
+    "confirmation_seconds_per_case": 60,
+    "total_expected_solver_budget_seconds": 210,
+    "all_statuses_saved": true
+  },
+  "source_sha256": {
+    "campaign.py": "ea1c390bc95fdd2e1f299aa9e65f99500b09380d9aad195bb2abf7fd5c7c3a3d",
+    "native_z3.py": "3762dcda533b5797a5292f86f0eb7612508773eb34027ad11432f181bad2ef59",
+    "queries.py": "a500b4e873004229025a67ab39b44eafad7e699c0d803b38dea53dc2b608064e",
+    "run_case.py": "21bd74aff1fb9cd541317800a95f623b20d874ff3b634287ae04003a7d8a1920"
+  },
+  "time_unix": 1796345261.0805662
+}

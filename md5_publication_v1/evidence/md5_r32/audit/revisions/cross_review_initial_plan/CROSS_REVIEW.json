@@ -1,0 +1,137 @@
+{
+  "status": "PASS",
+  "md5_unit_witnesses_cross_checked_with_closed_form_model": [
+    {
+      "target": "6fa71124fde06d193545d236c6588ca2",
+      "cut": 43,
+      "source": 3753444709,
+      "prefix": 1,
+      "prefix_residual": 2206982702,
+      "k": 2
+    },
+    {
+      "target": "6fa71124fde06d193545d236c6588ca2",
+      "cut": 44,
+      "source": 3753444709,
+      "prefix": 1,
+      "prefix_residual": 3545516437,
+      "k": 1
+    },
+    {
+      "target": "6fa71124fde06d193545d236c6588ca2",
+      "cut": 45,
+      "source": 3753444709,
+      "prefix": 37,
+      "prefix_residual": 3358268896,
+      "k": 6
+    },
+    {
+      "target": "6fa71124fde06d193545d236c6588ca2",
+      "cut": 46,
+      "source": 3753444709,
+      "prefix": 1,
+      "prefix_residual": 4204980362,
+      "k": 2
+    },
+    {
+      "target": "58eae27e5fa2c56f37a55cce0f17d8ce",
+      "cut": 43,
+      "source": 1097072342,
+      "prefix": 6,
+      "prefix_residual": 2023768429,
+      "k": 3
+    },
+    {
+      "target": "58eae27e5fa2c56f37a55cce0f17d8ce",
+      "cut": 44,
+      "source": 1097072342,
+      "prefix": 6,
+      "prefix_residual": 1833190821,
+      "k": 3
+    },
+    {
+      "target": "58eae27e5fa2c56f37a55cce0f17d8ce",
+      "cut": 45,
+      "source": 1097072342,
+      "prefix": 2,
+      "prefix_residual": 3238799026,
+      "k": 2
+    },
+    {
+      "target": "58eae27e5fa2c56f37a55cce0f17d8ce",
+      "cut": 46,
+      "source": 1097072342,
+      "prefix": 2,
+      "prefix_residual": 3806460343,
+      "k": 2
+    },
+    {
+      "target": "7194f9aa03cdc91df6877de9287652c2",
+      "cut": 43,
+      "source": 3669352699,
+      "prefix": 3,
+      "prefix_residual": 2019046302,
+      "k": 2
+    },
+    {
+      "target": "7194f9aa03cdc91df6877de9287652c2",
+      "cut": 44,
+      "source": 3669352699,
+      "prefix": 1,
+      "prefix_residual": 1225717627,
+      "k": 1
+    },
+    {
+      "target": "7194f9aa03cdc91df6877de9287652c2",
+      "cut": 45,
+      "source": 3669352699,
+      "prefix": 3,
+      "prefix_residual": 1264897124,
+      "k": 3
+    },
+    {
+      "target": "7194f9aa03cdc91df6877de9287652c2",
+      "cut": 46,
+      "source": 3669352699,
+      "prefix": 1,
+      "prefix_residual": 1134902185,
+      "k": 1
+    }
+  ],
+  "Q1_constant_algebra_checked": true,
+  "internal_noninjectivity_cross_checked": [
+    2,
+    3
+  ],
+  "R4_existing_Q2_counterexample_checked_in_current_model": [
+    {
+      "message_hex": "71455e38",
+      "Q2": 29772783,
+      "full_md5": "d0d88811bb0afe3622429db150198ffc"
+    },
+    {
+      "message_hex": "4f673c5a",
+      "Q2": 29772783,
+      "full_md5": "d8b387c22bc9dc90202874b89506bdbd"
+    }
+  ],
+  "scope_review": {
+    "coordinate_equation": "Exact equivalence of four state words; not a root solver.",
+    "coordinate_separation": "Specific residual identities after four named coordinates, two targets.",
+    "odd_units": "All odd multipliers preserve every modulo-2^k zero test.",
+    "integer_polynomial_barrier": "Fixed certified residuals, integer coefficients, original input coordinate.",
+    "no_general_impossibility_inference": true,
+    "no_new_full_md5_preimage_claim": true,
+    "no_new_inversion_speedup_claim": true,
+    "Q2_noninjectivity_not_new_in_this_project": true
+  },
+  "general_success": false,
+  "sha256": {
+    "coordinates/reference/md5_model.py": "94b803d6528882e7597be5da16ed12742af5938aa26975ea913da1851a7b8252",
+    "zeros/MD5_UNIT_WITNESSES.json": "5edb58aa9df63b4e89d7ca9037358fca374deddc79c42d0c2d434f550edf45c9",
+    "coordinates/INTERNAL_NONBIJECTIONS.json": "ef36eb2a109998683b82771387f81dc0965d82ec58572471680bc931b6422d6c",
+    "coordinates/PROOF_AND_RESULT.md": "745e75cdc3b72cc04e6d3cf36bbcbb3f0c2e6bf34c19ea652dd4c0a3f13e5e48",
+    "zeros/PREUVE_UNITES.md": "255d9cd96970b36902de886b0762be0a2938cf4fba427c3a2eb38d443baad663",
+    "history/R4/RAPPORT_R4.md": "eb7fad6f0bb1c8de0264ea80ebdc81ec9ed33da574db5507758f44dd410628ae"
+  }
+}

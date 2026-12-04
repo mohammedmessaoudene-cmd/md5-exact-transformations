@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "cases_passed": 12,
+  "cases": [
+    "same computation executes once, including after rename",
+    "modified proof output blocks reuse without rerunning",
+    "modified execution receipt blocks reuse",
+    "changed registered source blocks reuse",
+    "timeout stays UNKNOWN and identical resumption does not relaunch it",
+    "failed process is retained and requires review before retry",
+    "exit zero plus claimed scientific success retains an INVALID receipt",
+    "stale RUNNING recovers without replaying a completed job",
+    "receipt committed before checkpoint is recovered, not replayed",
+    "live tracked child blocks repeated resumption until it ends",
+    "concurrent controller cannot enter the same checkpoint",
+    "path traversal in a job identifier is rejected before execution"
+  ],
+  "synthetic_jobs_only": true,
+  "new_md5_preimages_found": 0,
+  "automatic_general_success_possible": false,
+  "elapsed_seconds": 0.4455631560003894,
+  "controller_sha256": "b58dd7165916459a854ade72cc62974eba46bd18c566bcd10d0f7c6f2b36959d",
+  "tests_sha256": "dc8fea7ab22bc4baa44575f51ab8e0371ed3428f175171cbaaf764e2783fc712"
+}

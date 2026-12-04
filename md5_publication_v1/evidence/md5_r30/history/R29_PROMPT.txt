@@ -1,0 +1,64 @@
+R29 — RECHERCHE D'UN MECANISME INVERSE PAR ELIMINATION NON LINEAIRE EXACTE
+10 novembre 2026. Dossier privé. Aucun mandat institutionnel DARPA.
+
+OBJECTIF FINAL
+Recevoir un digest MD5 standard entier et un domaine public ; produire une entrée
+compatible, sans information secrète auxiliaire, avec un avantage total reproductible
+sur une référence équitable. Le problème n'est pas la représentation numérique,
+déjà construite. Ne jamais confondre une réduction de variables avec une inversion.
+
+REVISION
+R28 exclut une famille de linéarisations uniformes par bits d'entrée. Il n'exclut
+ni des variables INTERNES, ni une projection non linéaire, ni des relations spécifiques
+à Y. Les anciens essais et leur nombre ne sont pas de nouveaux résultats.
+
+HYPOTHESE NOUVELLE A TESTER
+Dans l'anneau booléen, écrire toutes les équations contenant un pivot z sous la
+forme a_i(u) z + b_i(u)=0. Eliminer z sans supposer de valeur numérique à u :
+  (1+a_i)b_i=0 pour tout i,
+  a_i b_j + a_j b_i=0 pour chaque paire i,j.
+Ces conditions sont exactes pour la projection existentielle sur u. Prouver la
+nécessité et la suffisance, tester puis exploiter l'identité sur les circuits MD5.
+Ne pas diviser par un polynôme potentiellement nul. Ne pas considérer une relation
+non linéaire comme une égalité linéaire. Ne supprimer aucune autre équation.
+
+FONCTIONS DE REVUE, INTERNES A CETTE EXECUTION
+A. Spécification : cible entière, domaine, longueur, padding, endian, 64 étapes.
+B. Algèbre : preuve de projection, reconstruction, traitement des branches a=0.
+C. Construction : circuit exact partagé, polynômes creux, journal des pivots.
+D. Adversaire : faux modèles, pertes de solutions, reprises cachées des réponses.
+E. Mesure : préparation + traduction + résolution + validation ; même solveur.
+F. Décision : comparer les gains réellement observés sans gonfler la portée.
+Ne pas inventer de sous-agents, de chercheurs contactés, de GPU ou de ressources.
+
+BOUCLE
+1. Vérifier l'identité par preuve et petits domaines exhaustifs.
+2. Compiler les opérations du vrai MD5 en équations de degré au plus deux.
+3. Sélectionner les pivots internes selon le coût prévu des projections.
+4. Accepter une projection seulement si toutes ses conditions sont conservées.
+   Un budget de taille refuse l'opération entière ; il ne tronque pas les termes.
+5. Comparer au moins : circuit initial ; substitutions fonctionnelles seulement ;
+   projections exactes non linéaires. Les mêmes entrées et sorties sont imposées.
+6. Faire des essais exploratoires, puis figer la politique et préparer d'autres cibles.
+7. Si les polynômes grossissent, resserrer les budgets et conserver le cas défavorable.
+   Si les gains sont uniquement syntaxiques, ne pas les appeler gains d'inversion.
+8. Vérifier les préimages avec hashlib et un scalaire indépendant.
+9. Réexécuter la construction et des contrôles sans réponses privées.
+10. Livrer la preuve, le code, les journaux, résultats, incidents et la décision.
+
+PROTECTION CONTRE LES FAUX SUCCES
+- Les entrées synthétiques ne sont lues que par le générateur et l'auditeur.
+- Le résolveur reçoit seulement le digest et le domaine public.
+- Les constantes, les états initiaux et tous les bits du digest restent exacts.
+- Aucun benchmark réduit ni témoin construit n'est appelé MD5 général.
+- UNKNOWN/INTERRUPTED restent distincts de UNSAT.
+- Un contrôle à message fixé n'est pas une recherche de préimage.
+- Le coût de découverte et le coût des références restent visibles.
+- Les méthodes classiques sont attribuées. La nouveauté n'est pas présumée.
+
+CRITERE FINAL
+GENERAL_SUCCESS seulement avec méthode effectivement construite, préimages fraîches
+sur une portée annoncée substantielle, vérification indépendante et avantage global
+confirmé. Les petits succès, un théorème local ou une diminution de taille ne suffisent
+pas. Les limites de calcul donnent CHECKPOINT, pas un faux succès, ni une conclusion
+d'impossibilité. Aucune garantie de découverte, aucune exécution infinie ou cachée.

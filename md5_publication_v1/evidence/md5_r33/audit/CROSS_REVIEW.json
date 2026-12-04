@@ -1,0 +1,65 @@
+{
+  "status": "ACCEPTED_WITHIN_TESTED_SCOPE",
+  "scientific_goal": "OPEN",
+  "primitive_checks": {
+    "cases": 1232,
+    "status": "PASS",
+    "script": "md5_r33/audit/primitive_checks.py",
+    "source": "md5_r33/engine/legacy_src/model.py",
+    "source_sha256": "e5c257bfe0657fe598b816143f07371d14727d0f38c40a2c413b38e10a248d98",
+    "historical_original": "md5_r32/history/width_probe/R25/src/model.py"
+  },
+  "prompt_review": "The prompt distinguishes roles, targets, capabilities and unverified general success; TEAM_EXECUTION reports requested routing and spawn confirmation, not an independent benchmark.",
+  "pending": [],
+  "general_success_certified": false,
+  "relation_checks": {
+    "status": "PASS",
+    "random_systems": 1400,
+    "all_binary_relation_pairs": 256,
+    "projection_assignments": 5160,
+    "contract_reconstructions": 497,
+    "script": "md5_r33/audit/relation_checks.py",
+    "engine_sha256": "6fde887902c96eb17197765e62d068dcb1bf1fef94ba06ac79b4e3af72f378e2"
+  },
+  "affine_checks": {
+    "partial_boolean_functions_exhaustive": 6654,
+    "random_systems": 1000,
+    "valid_reconstructions": 427,
+    "script": "md5_r33/audit/affine_witness_checks.py"
+  },
+  "md5_wiring": {
+    "copied_sources_verified": 5,
+    "test_messages": 4,
+    "q_words_compared": 76,
+    "factor_memberships": 51824,
+    "script": "md5_r33/audit/md5_wiring_checks.py",
+    "limitation": "finite checks; not universal circuit proof",
+    "original_sources_available_and_compared": 5
+  },
+  "receipts": {
+    "pilot_statuses": [
+      "STOP_SIZE/UNKNOWN",
+      "STOP_SIZE/UNKNOWN"
+    ],
+    "adapted_statuses": [
+      "STOP_OPS/UNKNOWN",
+      "STOP_OPS/UNKNOWN"
+    ],
+    "pilot_committed_pivots": [
+      6821,
+      6822
+    ],
+    "adapted_committed_pivots": [
+      6727,
+      6719
+    ],
+    "saved_trace_entries_on_committed_choices": [
+      105552,
+      100480
+    ],
+    "candidate_preimages": 0,
+    "script": "md5_r33/audit/receipt_checks.py",
+    "limitation": "consistency and hashes checked; internal counters not fully reproduced"
+  },
+  "portability": "Audit scripts use package-relative paths; historical originals are optionally compared when available."
+}

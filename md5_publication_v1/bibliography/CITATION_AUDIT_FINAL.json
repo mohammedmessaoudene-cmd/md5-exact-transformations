@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "bibliography_sha256": "fcefd4b7200f10d1d8c03d5ceeb29ec664022417d9aaecd09b2480694d7132c4",
+  "cited_entries": 20,
+  "unused_entries": [],
+  "missing_keys": [],
+  "source_snapshots": [
+    {
+      "path": "manuscript/main.tex",
+      "sha256": "b1637dc951539107c93d97035a583ed878467914d38a3c8c81367b0dc99c4cb7",
+      "cited_keys": []
+    },
+    {
+      "path": "manuscript/sections/01_introduction.tex",
+      "sha256": "bb9d5988557291a38da01cddbedcfa1e869f33b400537df74472d94d5f09b4e6",
+      "cited_keys": [
+        "biere2021preprocessing",
+        "cousot1977abstract",
+        "de2007logical",
+        "dechter1999bucket",
+        "guo2026dual",
+        "hashcat712",
+        "jovanovic2005logical",
+        "karr1976affine",
+        "massacci2000logical",
+        "rivest1992md5",
+        "sasaki2009preimages",
+        "soos2009sat",
+        "turner2011md5",
+        "zaikin2026preimage"
+      ]
+    },
+    {
+      "path": "manuscript/sections/02_model.tex",
+      "sha256": "997f75ccaea5905f84a5e1d7587df87b333ae576d9696224597a04545907d50d",
+      "cited_keys": []
+    },
+    {
+      "path": "manuscript/sections/03_filter.tex",
+      "sha256": "19b0b969a0a44c94ef55ca1c77378b9b3ce607856fb77616b82876d50cdb9c28",
+      "cited_keys": [
+        "hashcat712"
+      ]
+    },
+    {
+      "path": "manuscript/sections/04_certificates.tex",
+      "sha256": "3fe7d9d88e8fe49df98c861b128c54b7aa8c11c261d85a41b5f4c19d475d59ce",
+      "cited_keys": []
+    },
+    {
+      "path": "manuscript/sections/05_affine.tex",
+      "sha256": "27e95b12b8db5a57f7f3c126fe8587bc882b156d7339f2043beefbb1be93ae15",
+      "cited_keys": [
+        "dechter1999bucket",
+        "henshall2008affine",
+        "king2008congruence",
+        "zanuttini2002affine"
+      ]
+    },
+    {
+      "path": "manuscript/sections/06_results.tex",
+      "sha256": "ac3af7d3a2545f093c2614e9ce346414c780feb12222c9657a0713879fbb0bbe",
+      "cited_keys": []
+    },
+    {
+      "path": "manuscript/sections/07_discussion.tex",
+      "sha256": "a00379a577f5313fa8ef9f60acb988f1c94a4c249c997d1986edc9b9d161979a",
+      "cited_keys": [
+        "demoura2008z3"
+      ]
+    },
+    {
+      "path": "manuscript/sections/08_reproducibility.tex",
+      "sha256": "76479a07b3a293ca01b5286ca0474f2561ef2b2f81e0a97b4ffc97a038d54259",
+      "cited_keys": [
+        "acm2020artifacts",
+        "shell2015ieeetran"
+      ]
+    },
+    {
+      "path": "manuscript/sections/09_conclusion.tex",
+      "sha256": "22bcd6282b2e6b35d9fccc68c4d98b8b91d60bf533b14b274db8e3defcfd0f4c",
+      "cited_keys": []
+    }
+  ],
+  "scope": "Mechanical final-snapshot check. Primary-source support and attribution are documented in VERIFIED_REFERENCES.json, CLAIM_SOURCE_MAP.json and the literature reviews."
+}

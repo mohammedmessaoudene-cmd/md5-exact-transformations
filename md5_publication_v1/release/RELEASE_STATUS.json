@@ -1,0 +1,43 @@
+{
+  "version": "1.0.0",
+  "status": "READY_FOR_AUTHOR_REVIEW_AND_CODEX_REFINEMENT",
+  "preparation_date": "2026-12-04",
+  "pdf_pages": 11,
+  "pdf_sha256": "eb652f106cf9fc298cf172d92303506b524c9c06d0217dae505598244ee9f340",
+  "references": 20,
+  "figures": 3,
+  "tables": 4,
+  "preserved_evidence_files": 434,
+  "gates": {
+    "all_pdf_pages_visually_inspected_with_changed_page_rechecks": true,
+    "metadata_local_checks": "PASS",
+    "latex_fatal_review_flags": [],
+    "underfull_box_notices_retained_after_visual_review": 5,
+    "author_block_and_mailto_verified": true
+  },
+  "external_actions": {
+    "codex_external_session_started": false,
+    "github_publication": false,
+    "zenodo_deposit": false,
+    "doi_registration": false,
+    "ieee_submission_or_acceptance": false,
+    "external_peer_review": false
+  },
+  "boundaries": [
+    "Same-host clean extraction, not an external-team reproduction.",
+    "No rerun of the complete historical 2^32 timing campaign.",
+    "No new general MD5 inversion or MD5 group-exclusion advantage.",
+    "CFF and Zenodo ingestion schemas were not validated against live services.",
+    "Public-release author details, licensing and real identifiers remain for the authorized release stage."
+  ],
+  "archive_integrity": "package_release.py verifies every final ZIP payload stream and writes a separate ZIP receipt; the included clean-extraction receipt names the earlier candidate payload it actually rebuilt.",
+  "original_package_checks": {
+    "mathematical_R2_findings_closed": true,
+    "literature_and_empirical_cross_reviews_recorded": true,
+    "finite_executable_checks": "PASS",
+    "clean_extraction_rebuild": "PASS",
+    "clean_rebuild_derived_files_byte_equal": 17,
+    "clean_rebuild_pdf_page_count_and_text_equal": true
+  },
+  "revision_scope": "Author affiliation and correspondence address, citation metadata, local PDF rebuild and package integrity. Earlier scientific checks and full-package rebuild results refer to the supplied version."
+}

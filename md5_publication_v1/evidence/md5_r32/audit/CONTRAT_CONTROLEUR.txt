@@ -1,0 +1,105 @@
+R32 — CONTRAT D'AUDIT DE LA BOUCLE DE RECHERCHE
+
+1. Le sens du succès
+
+Le succès demandé est une méthode de préimage du MD5 complet, correcte dans un
+domaine annoncé substantiel et utile en coût. Une preuve de fonction directe,
+un filtre, une réduction du nombre de variables ou une équation locale ne suffit
+pas. Un nombre de bits minimum fixé arbitrairement ne prouve pas non plus la
+généralité. Toute affirmation doit conserver son domaine, ses hypothèses et le
+type d'entrée accepté. Une méthode peut être complète sur un petit domaine sans
+être une inversion générale pratique.
+
+Le témoin doit être vérifié avec une implémentation indépendante du MD5 complet,
+sur les 128 bits du digest. IV, padding, longueur et encodage sont explicites.
+Une cible peut ne pas avoir de préimage dans un domaine imposé. Ne jamais
+substituer à cette question un verdict de timeout ou un résultat sur un autre
+domaine. Une pseudo-préimage à IV libre n'est pas une préimage à IV standard.
+
+La portée générale requiert une analyse de l'algorithme et de son coût, ainsi
+qu'une reproduction indépendante liée aux empreintes des sources. Des essais
+finis ne constituent pas à eux seuls une preuve pour tous les digests.
+
+2. Comptabilité du coût
+
+Compter génération des candidats, préparation dépendante de la cible, tables,
+branches de retenues, rejets, tous les appels au solveur et vérifications finales.
+Le pré-calcul amorti exige un nombre de requêtes annoncé et son coût initial.
+La mémoire, les ressources parallèles et la durée cumulée des tâches restent
+visibles. Les durées murales cumulées ne sont pas nécessairement du temps CPU.
+Une comparaison à la première préimage exige le même arrêt pour la référence.
+Une mesure sur des cibles choisies après observation doit être confirmée sur
+d'autres cibles, la politique étant gelée avant leur génération.
+
+Les variables, clauses et décisions SAT ne comptent pas des messages complets.
+Une baisse de taille ne doit pas être convertie automatiquement en gain de temps.
+
+3. États de recherche et états d'exécution distincts
+
+État scientifique : OPEN, CANDIDATE, LOCAL_RESULT, GENERAL_REVIEW,
+GENERAL_SUCCESS_VERIFIED. L'absence de résultat laisse OPEN.
+
+État d'une exécution : READY, RUNNING, COMPLETED, CHECKPOINT, INTERRUPTED,
+BLOCKED, CANCELLED. Une exécution COMPLETED peut laisser la recherche OPEN.
+CHECKPOINT et INTERRUPTED ne peuvent pas changer le statut scientifique en succès.
+UNKNOWN, UNSAT, INVALID et VERIFIED_PREIMAGE sont des verdicts de tests séparés.
+
+Un code retour nul signifie seulement que le programme a terminé normalement.
+Une file de travail vide signifie que les pistes enregistrées sont épuisées,
+pas que l'objectif est atteint. Le résultat général doit être relié à un code,
+une preuve, un protocole de coût et une contre-revue vérifiés.
+
+4. Reprise et absence de répétitions inutiles
+
+Chaque hypothèse reçoit un identifiant stable comprenant la méthode, le domaine,
+la représentation, les sources, les paramètres et les critères d'évaluation.
+Les nouveaux essais d'une même hypothèse portent une justification : correction,
+nouvelle cible de confirmation, nouvelle information structurelle ou diagnostic
+de coût. Changer seulement le titre ou le numéro de campagne ne crée pas une
+nouvelle hypothèse. Un timeout ne suffit pas à rejeter une classe mathématique.
+
+Le journal enregistre les reçus terminés avant de marquer l'étape comme acquise.
+Le snapshot de reprise doit être écrit atomiquement. Au redémarrage, un ancien
+RUNNING sans processus observé devient INTERRUPTED, pas « toujours en cours ».
+La reprise vérifie les empreintes et évite de rejouer les étapes déjà validées.
+Une copie durable du checkpoint est nécessaire avant de dépendre d'une reprise
+future : le scratch peut disparaître. Un fichier livré n'est pas sauvegardé
+par le simple fait de fournir un lien local.
+
+5. Programmation de reprises
+
+Une tâche enregistrée est un mécanisme de reprise, pas une exécution continue.
+La création réussie confirme l'enregistrement ; elle ne confirme ni une
+exécution passée ni la disponibilité de toutes les capacités à la prochaine
+occurrence. Le compte rendu doit indiquer la cadence réelle et le statut reçu.
+Il ne faut annoncer une activité en arrière-plan que si elle est effectivement
+lancée ou programmée par une capacité disponible et confirmée.
+
+Une condition de succès ne garantit pas que la recherche l'atteindra. Les budgets
+de l'environnement restent applicables. Une reprise périodique ne doit pas être
+présentée comme la réalisation littérale de « ne jamais sortir de la boucle ».
+Ne pas créer de tâches doublons. Ne pas modifier les autres travaux de l'utilisateur.
+Les erreurs permanentes d'accès ou de capacité sont signalées honnêtement ;
+elles ne deviennent ni de nouveaux résultats ni des calculs prétendument effectués.
+
+6. Portée des certificats récents
+
+R31 exclut des identités de résidu dans des classes précises ; il n'exclut pas
+une autre représentation de leurs zéros. Un changement de coordonnées bijectif
+ne change pas le nombre de solutions, mais peut changer la difficulté de les
+calculer. L'avantage doit inclure les coûts de conversion des deux côtés.
+
+Multiplier un résidu modulo 2^32 par un facteur impair conserve exactement ses
+zéros. Un facteur pair peut introduire des zéros parasites et ne peut pas être
+utilisé sans condition supplémentaire. Un contrôle numérique sur quelques
+points ne remplace pas la preuve que le facteur reste une unité partout.
+
+7. Tests exécutables fournis
+
+evidence_gate.py est un garde-fou indépendant de rejet de reçus incorrects.
+Il contrôle le rehash, le domaine, les coûts élémentaires et l'équité déclarée.
+Il ne certifie JAMAIS automatiquement une inversion générale : ce serait une
+surinterprétation de métadonnées déclaratives et de tests finis.
+Ses 18 cas adverses sont des données de test synthétiques, pas des mesures de performance.
+Même son verdict LOCAL_BENEFIT_CANDIDATE exige une vérification de provenance
+et de reproductibilité avant toute annonce de bénéfice.

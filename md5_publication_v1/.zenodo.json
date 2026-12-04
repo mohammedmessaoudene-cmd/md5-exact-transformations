@@ -1,0 +1,22 @@
+{
+  "title": "Exact Transformations and Search Cost in MD5: Reproducibility Artifact",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Messaoudene, Mohammed",
+      "affiliation": "Université Belhadj Bouchaib – Aïn Témouchent, Algeria"
+    }
+  ],
+  "description": "Reproducibility artifact for the research report Exact Transformations and Search Cost in MD5: A Reproducible Study on Short Messages. Restricted-domain experiments; no general inversion claim. Publication status: prepared for author review.",
+  "keywords": [
+    "MD5",
+    "preimage search",
+    "affine propagation",
+    "reproducibility",
+    "negative results"
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "notes": "Proposed release metadata. Original software: MIT. Manuscript and authored explanatory material: CC BY 4.0. Third-party IEEEtran files retain their own terms. Public DOI and repository URL have not been assigned."
+}

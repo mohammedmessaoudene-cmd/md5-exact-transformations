@@ -1,0 +1,4 @@
+m,excluded_inputs,log2_excluded_inputs,exclusion_status,construction_seconds_excluding_serialization_and_replay
+3,4096,12,EXCLUDED,0.0003027659986400977
+8,134217728,27,EXCLUDED,0.0004886950009677093
+32,633825300114114700748351602688,99,EXCLUDED,0.002634021000631037

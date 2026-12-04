@@ -1,0 +1,194 @@
+{
+  "adaptation_protocol_sha256": "c667cff5e54791fa6387c231c2b03366ab1044d7f9ccc0d37c8b9d10b84d8ecf",
+  "case": "affine-2",
+  "charged_counters": {
+    "binary_aliases": 1086,
+    "bucket_attempts": 6720,
+    "buckets_completed": 6720,
+    "completed_bucket_dense_rows": 5644744,
+    "current_active_factors": 2048,
+    "current_active_variables": 6355,
+    "current_live_rows": 285648,
+    "current_reconstruction_rows": 248212,
+    "gac_deleted_supports": 14190,
+    "gac_revisions": 35792,
+    "join_attempts": 6415,
+    "join_count_rows": 55578,
+    "join_emitted_rows": 345194,
+    "join_exact_matching_pairs_all_counted": 345194,
+    "join_index_rows": 47634,
+    "joins_completed": 6415,
+    "largest_completed_bucket_bits": 13,
+    "operations": 27999998,
+    "operations_alias_detection": 162588,
+    "operations_alias_substitution": 111836,
+    "operations_factor_construction": 747244,
+    "operations_gac_incidence": 156156,
+    "operations_gac_support": 1681566,
+    "operations_join_count": 120416,
+    "operations_join_emit": 2865022,
+    "operations_join_index": 100312,
+    "operations_join_selection": 32582,
+    "operations_ordering": 1696254,
+    "operations_projection": 3965900,
+    "operations_substitution": 151233,
+    "operations_witness_affine_fit": 15119469,
+    "operations_witness_affine_verify": 1089420,
+    "peak_resident_entries": 606478,
+    "peak_table_rows": 1024,
+    "projected_rows": 349716,
+    "projection_source_rows": 349716,
+    "retained_input_rows": 69546,
+    "witness_affine_rows_replaced": 108712,
+    "witness_affine_tables": 4116,
+    "witness_compression_attempts": 6720,
+    "witness_nonaffine_tables": 2603
+  },
+  "elapsed_seconds": 2.6959491850011545,
+  "exact_py_sha256": "6fde887902c96eb17197765e62d068dcb1bf1fef94ba06ac79b4e3af72f378e2",
+  "fresh_independent_confirmation": false,
+  "hashlib_verified": false,
+  "initial_boundary": "full",
+  "order": "min_degree",
+  "original": {
+    "constant_node_bits": 2,
+    "factors": 12956,
+    "input_bits": 32,
+    "maximum_scope_bits": 5,
+    "scope_variables_after_fixed_columns_only": 19484,
+    "scope_width_histogram": {
+      "2": 1440,
+      "3": 4973,
+      "4": 2637,
+      "5": 3906
+    },
+    "support_rows": 64406,
+    "target_or_boundary_bits_fixed": 128,
+    "variables": 19612
+  },
+  "outcome": "UNKNOWN",
+  "peak_rss_kib": 75536,
+  "phase_wall_seconds": {
+    "build": 0.2267476249999163,
+    "incomplete_phase": 2.161640406000515,
+    "r30_comparison": 0.00030776300081925,
+    "simplify": 0.2960776790005184
+  },
+  "protocol_sha256": "bac6af08e581c6b8650932d2dbd1772d2ffca153a2219f72264a91580ece85dc",
+  "r30_suffix_comparison": {
+    "comparison": "Q46 through Q64 word bits only; other fixed bits include intermediate carries and gates.",
+    "fixed_outside_suffix_words_excluding_constant_nodes": 4844,
+    "known_bits_by_step": [
+      {
+        "known_bits": 32,
+        "step": 46
+      },
+      {
+        "known_bits": 32,
+        "step": 47
+      },
+      {
+        "known_bits": 32,
+        "step": 48
+      },
+      {
+        "known_bits": 32,
+        "step": 49
+      },
+      {
+        "known_bits": 32,
+        "step": 50
+      },
+      {
+        "known_bits": 32,
+        "step": 51
+      },
+      {
+        "known_bits": 32,
+        "step": 52
+      },
+      {
+        "known_bits": 32,
+        "step": 53
+      },
+      {
+        "known_bits": 32,
+        "step": 54
+      },
+      {
+        "known_bits": 32,
+        "step": 55
+      },
+      {
+        "known_bits": 32,
+        "step": 56
+      },
+      {
+        "known_bits": 32,
+        "step": 57
+      },
+      {
+        "known_bits": 32,
+        "step": 58
+      },
+      {
+        "known_bits": 32,
+        "step": 59
+      },
+      {
+        "known_bits": 32,
+        "step": 60
+      },
+      {
+        "known_bits": 32,
+        "step": 61
+      },
+      {
+        "known_bits": 32,
+        "step": 62
+      },
+      {
+        "known_bits": 32,
+        "step": 63
+      },
+      {
+        "known_bits": 32,
+        "step": 64
+      }
+    ],
+    "known_word_bits": 608,
+    "r30_prepared_q_words": 19,
+    "r30_suffix_steps_reversed": 15,
+    "total_word_bits": 608
+  },
+  "reconstructed_message": null,
+  "run_py_sha256": "52eadfa4339e77ed825cc2031997f655b7b16e736f3adb302dfa741f87ecb598",
+  "runner_sha256": "4e0d357f2c2de2643863f8d8115102ccd7c549634c0a94e275cbcc9f6f21632e",
+  "simplified": {
+    "aliased_input_variables": 0,
+    "factors": 8462,
+    "fixed_input_bits": 0,
+    "fixed_network_bits_excluding_constant_nodes": 5452,
+    "maximum_scope_bits": 5,
+    "new_fixed_network_bits_after_initial_domains": 5324,
+    "scope_width_histogram": {
+      "3": 3827,
+      "4": 1912,
+      "5": 2723
+    },
+    "support_rows": 44594,
+    "variables": 13074
+  },
+  "source_messages_provided_to_solver": 0,
+  "status": "STOP_OPS",
+  "stopped": {
+    "bucket": null,
+    "charged_operations": 27999998,
+    "limit": 28000000,
+    "phase": "witness_affine_fit",
+    "requested_next_operations": 14
+  },
+  "target": "305b4155e4cc7ac4c90ec3dcb3cc66be",
+  "wall_seconds_including_subprocess": 2.7707745659990906,
+  "witness_storage": "affine"
+}

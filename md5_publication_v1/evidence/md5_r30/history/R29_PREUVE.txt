@@ -1,0 +1,112 @@
+# R29 — Élimination non linéaire exacte : preuve et limites
+
+10 novembre 2026. Calcul local privé. Ce théorème classique est rattaché au
+théorème 7 de Greve, Raddum, Fløystad et Ytrehus, *Eliminating Variables in Boolean
+Equation Systems*, arXiv:1710.08540. Aucune nouveauté n'est revendiquée.
+
+## 1. L'objet exact
+
+Le domaine de confirmation est l'ensemble des nombres x de 8L bits, L public dans
+{1,2,16}. L'entrée du MD5 est x.to_bytes(L,'little'), et non les caractères de sa
+notation décimale. Le digest est complet, sur 128 bits. Les 64 mises à jour, IV,
+remplissage et les quatre utilisations de chaque mot restent présents.
+
+Le circuit partagé est traduit en polynômes booléens, dans l'anneau quotient
+R = F2[x1,...,xn]/(xi²+xi). XOR est l'addition, AND le produit, NOT x=1+x.
+Une retenue d'addition vaut ab+(a+b)c. Toutes les retenues sont conservées.
+Le noyau numérique scalaire et hashlib sont des vérificateurs distincts.
+
+## 2. Supprimer un bit sans lui attribuer une valeur
+
+Soit z un bit interne. Toutes les équations qui le contiennent s'écrivent
+
+    f_i(z,u) = a_i(u) z + b_i(u) = 0.
+
+Les coefficients a_i,b_i sont eux-mêmes des polynômes potentiellement non linéaires
+sur les autres inconnues u. Ils ne sont pas supposés connus numériquement.
+Les équations qui ne contiennent pas z restent inchangées.
+
+La projection existentielle est exactement donnée par :
+
+    (1+a_i)b_i=0                    pour chaque i,
+    a_i b_j + a_j b_i=0             pour chaque paire i<j.
+
+Nécessité. Multiplier f_i=0 par (1+a_i) annule z, puisque a_i²=a_i. Combiner
+f_i et f_j avec les multiplicateurs a_j,a_i annule également z. Toute solution
+initiale satisfait donc les nouvelles équations.
+
+Suffisance. Fixons une affectation u satisfaisant ces conditions. Si a_i=0,
+la première condition force b_i=0. Si deux coefficients valent 1, la condition
+croisée impose les mêmes b. Si un coefficient vaut 1, choisir z égal au b commun.
+Si tous valent 0, choisir z=0. Toutes les équations initiales sont satisfaites.
+Une formule de reconstruction convenable est z = OR_i b_i, après résolution de u.
+
+La preuve vaut indépendamment du degré des coefficients. Elle ne suppose pas un
+état caché du message. L'ensemble de solutions sur u est exactement conservé,
+mais le nombre d'extensions possibles par z peut changer : on sélectionne une
+extension, on ne prétend pas préserver le nombre total de solutions.
+
+## 3. Exemple et deux pièges
+
+Pour az=b et cz=d, les trois conditions sont
+
+    (1+a)b=0, (1+c)d=0, ad+cb=0.
+
+Ignorer les deux premières accepterait abusivement a=0,b=1. Ignorer la troisième
+accepterait simultanément z=0 et z=1. Les deux erreurs sont détectées par l'audit.
+Aucune division par a ou c n'est autorisée : ils peuvent être nuls.
+
+## 4. Quand la projection ne fait que substituer
+
+Si une équation possède a_i=1, elle donne déjà z=b_i. Alors la projection peut être
+calculée simplement en remplaçant z par b_i dans les autres équations. Les conditions
+croisées restantes sont redondantes. La version fonctionnelle utilise cette option.
+La variante `resultant` conserve les conditions croisées explicites, espérant aider
+la résolution aval ; leur présence est exacte mais ne garantit pas une meilleure
+propagation. Le nouveau langage ne rend pas automatiquement le problème plus facile.
+
+Dans TOUS les pivots retenus des graphes MD5 de R29, une telle équation à coefficient
+unitaire était disponible. Le compteur d'activation du cas sans coefficient unitaire
+est donc zéro sur les hashes. Ce cas général est bien exercé par les réseaux
+synthétiques de l'audit, pas par les recherches MD5. Cette observation concerne la
+sélection exécutée, pas toute représentation ni tout ordre possible.
+
+## 5. Budgets sans perte de solutions
+
+Les polynômes sont des ensembles exacts de monômes. Le produit utilise x²=x, et
+la répétition d'un monôme l'annule par parité. Aucun coefficient n'est flottant.
+
+Une projection qui dépasse le degré maximal 3, 16 monômes par nouvelle équation,
+le nombre d'occurrences admis ou le coût local autorisé est intégralement REFUSÉE.
+Ses équations d'origine sont alors conservées. Aucun terme gênant n'est tronqué.
+C'est une transformation exacte partielle, non l'algorithme complet des auteurs.
+
+Les bits du message sont protégés des éliminations : cela facilite l'extraction et
+la vérification du modèle. Les valeurs internes éliminées sont reconstruites dans
+l'ordre inverse des pivots. Ce choix limite l'exploration des ordres d'élimination.
+
+## 6. Pourquoi ce n'est pas un théorème de rapidité
+
+Avec m équations d'incidence, une projection peut créer m+m(m−1)/2 contraintes.
+Avec un degré initial d, le degré résultant peut atteindre 2d−1. Le calcul et le
+stockage peuvent donc croître au cours des éliminations. Notre plafond évite cette
+croissance, mais laisse des variables non éliminées. Les polynômes de degré 3 peuvent
+être plus difficiles à résoudre que des équations quadratiques plus nombreuses.
+
+Passer de 32045 variables internes/externes à 9081 n'est pas passer de 128 bits
+inconnus du message à moins de bits. Les 128 bits de l'entrée restent inconnus.
+Une recherche n'est un succès que si une entrée valide est effectivement obtenue.
+
+## 7. Portée des vérifications
+
+Le théorème local est vérifié exhaustivement sur les valeurs de ses coefficients
+pour 1..5 équations, soit 1364 cas. 384 petits systèmes polynomiaux et 17350 valuations
+contrôlent les projections successives et les reconstructions, avec 762 pivots
+sans coefficient unitaire dans ces tests aléatoires.
+
+Un audit réimplémente le produit et le rejeu des projections pour deux graphes de
+confirmation. Il vérifie les 20986 et 8669 pivots et l'identité de tous les ensembles
+finaux d'équations. Cela audite des transformations, non une attaque du hash.
+
+Les résultats de solveur UNKNOWN restent inconnus. Une validité de transformation
+n'implique ni nouveauté, ni inversion générale, ni borne inférieure de complexité.

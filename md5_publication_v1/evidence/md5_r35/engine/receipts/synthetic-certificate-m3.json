@@ -1,0 +1,34 @@
+{
+  "m": 3,
+  "cube_fixed": {
+    "12": 1
+  },
+  "pair_sums": [
+    {
+      "left_factor": 0,
+      "right_factor": 3,
+      "sum_mask_hex": "0x12c3"
+    },
+    {
+      "left_factor": 1,
+      "right_factor": 4,
+      "sum_mask_hex": "0x1345"
+    },
+    {
+      "left_factor": 2,
+      "right_factor": 5,
+      "sum_mask_hex": "0x1200"
+    }
+  ],
+  "derived_a": 1,
+  "derived_b_xor_c": 1,
+  "majority_zero_rows": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "excluded_inputs": 4096,
+  "independent_zero_witness_at_s_zero": true,
+  "construction_seconds": 2.0880999727523886e-05
+}

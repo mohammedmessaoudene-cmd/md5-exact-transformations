@@ -1,0 +1,50 @@
+[
+  {
+    "id": "confirmation_0_L3_n24",
+    "length": 3,
+    "bits": 24,
+    "target_hex": "1868c44305a9f2c449be47b3ae87baa6",
+    "x": 16558747,
+    "message_hex": "9baafc"
+  },
+  {
+    "id": "confirmation_1_L3_n24",
+    "length": 3,
+    "bits": 24,
+    "target_hex": "5649787ad8a63286d2da1cc9f826952a",
+    "x": 12843504,
+    "message_hex": "f0f9c3"
+  },
+  {
+    "id": "confirmation_2_L3_n24",
+    "length": 3,
+    "bits": 24,
+    "target_hex": "05a556d98b25844327f53d6303811073",
+    "x": 15224541,
+    "message_hex": "dd4ee8"
+  },
+  {
+    "id": "confirmation_3_L4_n24",
+    "length": 4,
+    "bits": 24,
+    "target_hex": "cb21dde56d08195df96b4e4341a0408a",
+    "x": 14331158,
+    "message_hex": "16adda00"
+  },
+  {
+    "id": "confirmation_4_L4_n24",
+    "length": 4,
+    "bits": 24,
+    "target_hex": "a801ed14f3db0845f3b63e235384d1da",
+    "x": 14647283,
+    "message_hex": "f37fdf00"
+  },
+  {
+    "id": "confirmation_5_L4_n24",
+    "length": 4,
+    "bits": 24,
+    "target_hex": "c66ec34b67e8850f1649c59b0a3dbfd0",
+    "x": 12390621,
+    "message_hex": "dd10bd00"
+  }
+]

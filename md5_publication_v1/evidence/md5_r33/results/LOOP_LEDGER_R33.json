@@ -1,0 +1,76 @@
+{
+  "scientific_status": "OPEN",
+  "general_success": false,
+  "modules": [
+    {
+      "id": 0,
+      "status": "EXECUTED",
+      "evidence": "results/TEAM_EXECUTION.json"
+    },
+    {
+      "id": 1,
+      "status": "EXECUTED",
+      "evidence": [
+        "history/HISTORY_INTEGRITY.json",
+        "history/ANTI_REPETITION.txt"
+      ]
+    },
+    {
+      "id": 2,
+      "status": "EXECUTED",
+      "evidence": [
+        "PROOF_AND_COST_CONTRACT.txt",
+        "engine/PROTOCOL.json"
+      ]
+    },
+    {
+      "id": 3,
+      "status": "EXECUTED",
+      "evidence": [
+        "engine/reference/PROVENANCE.json",
+        "audit/md5_wiring_checks.py"
+      ]
+    },
+    {
+      "id": 4,
+      "status": "EXECUTED",
+      "evidence": [
+        "engine/receipts/PILOT_SUMMARY.json",
+        "engine/receipts/ADAPTATION_SUMMARY.json"
+      ]
+    },
+    {
+      "id": 5,
+      "status": "EXECUTED",
+      "evidence": "audit/CROSS_REVIEW.json"
+    },
+    {
+      "id": 6,
+      "status": "EXECUTED_ONCE",
+      "evidence": "engine/ADAPTATION_PROTOCOL.json"
+    },
+    {
+      "id": 7,
+      "status": "GAIN_NOT_ESTABLISHED",
+      "evidence": "results/SUMMARY_R33.json"
+    },
+    {
+      "id": 8,
+      "status": "CHECKPOINT_NOT_SCIENTIFIC_SUCCESS",
+      "evidence": "results/DECISION_R33.json"
+    }
+  ],
+  "cycles": [
+    {
+      "id": "actual-supports",
+      "change_from_history": "Real exact support joins and reconstruction after target-dependent propagation, beyond R32 scope-only bounds.",
+      "result": "Both pilot targets STOP_SIZE, no preimage."
+    },
+    {
+      "id": "affine-witness-storage",
+      "change_from_previous": "Exact supported-row affine witness storage, preserving all projected factors.",
+      "result": "Both targets STOP_OPS, locally smaller witness representation, fewer committed pivots under same charged-work cap."
+    }
+  ],
+  "campaign_id": "R33_PROMPTS_MODELES_SUPPORTS"
+}

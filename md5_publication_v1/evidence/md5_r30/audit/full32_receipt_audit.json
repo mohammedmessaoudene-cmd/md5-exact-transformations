@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "new_search_performed_by_auditor": false,
+  "methods": [
+    {
+      "cut": 43,
+      "visited": 4294967296,
+      "survivors": 2,
+      "matches": 1,
+      "wall_seconds": 59.799700005999966,
+      "sum_task_wall_seconds": 235.7282089059986,
+      "shards_disjoint_and_complete": true
+    },
+    {
+      "cut": 61,
+      "visited": 4294967296,
+      "survivors": 5,
+      "matches": 1,
+      "wall_seconds": 83.90213989099993,
+      "sum_task_wall_seconds": 333.1761263530002,
+      "shards_disjoint_and_complete": true
+    }
+  ],
+  "input_x": 2219610779,
+  "message_hex": "9b924c84",
+  "target_hex": "70f63b2fcbb454c2c87bcf42e6f15f4f",
+  "ratio_single_parallel_run": 1.403052856161179,
+  "total_visited_across_methods": 8589934592,
+  "fresh_digest_distinct_from_earlier_R30_targets": true,
+  "interpretation": "Exhaustive correctness demonstration on one 32-bit domain. Parallel, fixed-order, single-run timings are not independent statistical evidence.",
+  "timing_units": "sum_task_wall_seconds is summed elapsed wall time, not CPU time"
+}

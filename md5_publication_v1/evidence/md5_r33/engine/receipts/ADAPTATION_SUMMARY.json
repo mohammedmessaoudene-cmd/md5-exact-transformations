@@ -1,0 +1,16 @@
+[
+  {
+    "case": "affine-1",
+    "elapsed_seconds": 2.8279180800000177,
+    "outcome": "UNKNOWN",
+    "status": "STOP_OPS",
+    "target": "c4b2c7df64eb3aafe9453bb4cec10f84"
+  },
+  {
+    "case": "affine-2",
+    "elapsed_seconds": 2.7707745659990906,
+    "outcome": "UNKNOWN",
+    "status": "STOP_OPS",
+    "target": "305b4155e4cc7ac4c90ec3dcb3cc66be"
+  }
+]

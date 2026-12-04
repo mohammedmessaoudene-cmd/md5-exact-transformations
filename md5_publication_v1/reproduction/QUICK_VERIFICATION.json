@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "finite_checks_only": true,
+  "new_general_attack": false,
+  "reran_2_to_32_benchmark": false,
+  "elapsed_seconds": 1.8391326500022842,
+  "checks": {
+    "evidence_files_unchanged": 434,
+    "model_hashlib_checks": 277,
+    "necessary_filter_checks": 1072,
+    "star_edges_verified": 31,
+    "star_witness_rectangles_verified": 992,
+    "star_distinct_prefixes_recomputed": 3968,
+    "easy_zero_counterexample_rank": 32,
+    "unit_witnesses_verified": 12,
+    "synthetic_certificates": [
+      {
+        "m": 3,
+        "valid": true,
+        "bytes": 571,
+        "replay_seconds_including_read": 6.88539985276293e-05
+      },
+      {
+        "m": 32,
+        "valid": true,
+        "bytes": 4019,
+        "replay_seconds_including_read": 8.98649996088352e-05
+      },
+      {
+        "m": 8,
+        "valid": true,
+        "bytes": 1071,
+        "replay_seconds_including_read": 3.6003999412059784e-05
+      }
+    ],
+    "unique_bibliography_entries": 20,
+    "unique_cited_entries": 20,
+    "one_preserved_case_replayed": {
+      "case": "k2-opposite",
+      "mode": "dag",
+      "stdout": "{\n  \"case\": \"k2-opposite\",\n  \"target\": \"802c226ebf6fc3ca83a8ffad3a5d9ac7\",\n  \"begin\": 3600989092,\n  \"free_low_bits\": 2,\n  \"cube_size\": 4,\n  \"status\": \"UNKNOWN_FIXPOINT\",\n  \"new_affine_exclusion\": false,\n  \"candidate\": null,\n  \"candidate_hash_verified\": false,\n  \"normal_form_mode\": \"dag\",\n  \"compact_md5_exclusion_certificate\": false,\n  \"source_message_received\": false,\n  \"phases_seconds\": {\n    \"build\": 0.21194742000079714,\n    \"preprocess\": 0.423093407000124,\n    \"affine\": 0.6161312670010375\n  },\n  \"preprocess_status\": \"CONSISTENT\",\n  \"preprocess_metrics\": {\n    \"operations\": 3976971,\n    \"operations_factor_construction\": 747244,\n    \"peak_table_rows\": 8,\n    \"peak_resident_entries\": 71587,\n    \"operations_gac_incidence\": 223780,\n    \"operations_gac_support\": 2367849,\n    \"gac_revisions\": 50081,\n    \"gac_deleted_supports\": 18271,\n    \"operations_substitution\": 219094,\n    \"operations_alias_detection\": 239189,\n    \"operations_alias_substitution\": 179815,\n    \"binary_aliases\": 1198\n  },\n  \"reduced\": {\n    \"factors\": 7544,\n    \"variables\": 11547,\n    \"support_rows\": 39432,\n    \"maximum_scope_bits\": 5,\n    \"scope_width_histogram\": {\n      \"3\": 3537,\n      \"4\": 1632,\n      \"5\": 2375\n    }\n  },\n  \"input_bits_known_after_preprocess\": 30,\n  \"affine\": {\n    \"status\": \"UNKNOWN_FIXPOINT\",\n    \"reason\": \"no new independent affine consequence\",\n    \"excluded\": false,\n    \"stats\": {\n      \"work_units\": 25570270,\n      \"work_validation\": 75991,\n      \"work_local_hull\": 1965,\n      \"hull_cache_misses\": 54,\n      \"work_equation_insert\": 652549,\n      \"equations_added\": 4989,\n      \"basis_storage_words\": 629463,\n      \"work_hull_cache_hits\": 7545,\n      \"work_gaussian_xor\": 228135,\n      \"gaussian_xors\": 1140,\n      \"initial_affine_rank\": 4970,\n      \"passes_started\": 5,\n      \"work_normal_form_dag\": 10650972,\n      \"work_normal_form_cache_write\": 6411974,\n      \"peak_normal_form_cache_words\": 1286005,\n      \"shared_form_xors\": 60880,\n      \"shared_unit_forms\": 57735,\n      \"work_factor_visits\": 37720,\n      \"work_projection_columns\": 145070,\n      \"work_projection_xor\": 7159621,\n      \"work_support_rows\": 198728,\n      \"support_rows_tested\": 196640,\n      \"support_rows_deleted\": 140,\n      \"passes_completed\": 5\n    },\n    \"rank\": 4989,\n    \"residual_factor_rows\": 39292,\n    \"elapsed_seconds\": 0.6140461809991393,\n    \"peak_rss_kib\": 58692,\n    \"compact_proof_trace_produced\": false\n  },\n  \"elapsed_inner_seconds\": 1.2533018670001184,\n  \"peak_rss_kib\": 58692\n}\n",
+      "stderr": "",
+      "meaning": "Same archived target/domain; not a new confirmation sample."
+    }
+  }
+}

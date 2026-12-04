@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "checked_archive": "MD5_Article_IEEE_Codex_Complete.zip",
+  "checked_archive_sha256": "1b98ebdb2934c6abd490492164ffe4857e2b75e6a3d1af0c1e1e36981de47beb",
+  "archive_manifest_verified": true,
+  "manifest_entries": 552,
+  "derived_files_byte_equal": 17,
+  "pdf_page_count_and_extracted_text_equal": true,
+  "pdf_pages": 11,
+  "finite_verification_status": "PASS",
+  "same_host_and_dependencies": true,
+  "external_team_reproduction": false,
+  "full_historical_benchmarks_rerun": false,
+  "scope_note": "The tested payload predates inclusion of this receipt. The final archive is separately byte-verified by package_release.py.",
+  "elapsed_seconds": 6.3082002390001435,
+  "commands": [
+    {
+      "command": [
+        "python3",
+        "scripts/build_analysis.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.4099811209998734,
+      "output": "{\n  \"analysis_version\": \"1.0.0\",\n  \"source_files\": 42,\n  \"claim_records\": 69,\n  \"r30_ratio61_range\": [\n    1.3694150126875702,\n    1.4590973227214392\n  ],\n  \"r35_fresh_targets\": 1,\n  \"r35_group_exclusions\": 0,\n  \"figures\": 3,\n  \"benchmark_rerun\": false\n}\n"
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/build_math_claims.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.035984235000796616,
+      "output": "Mapped 4 mathematical evidence families.\n"
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/verify_artifact.py",
+        "--replay-case"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.6758613089987193,
+      "output": "{\n  \"status\": \"PASS\",\n  \"finite_checks_only\": true,\n  \"new_general_attack\": false,\n  \"reran_2_to_32_benchmark\": false,\n  \"elapsed_seconds\": 1.641871715997695\n}\n{\n  \"evidence_files_unchanged\": 434,\n  \"model_hashlib_checks\": 277,\n  \"necessary_filter_checks\": 1072,\n  \"star_edges_verified\": 31,\n  \"star_witness_rectangles_verified\": 992,\n  \"star_distinct_prefixes_recomputed\": 3968,\n  \"easy_zero_counterexample_rank\": 32,\n  \"unit_witnesses_verified\": 12,\n  \"synthetic_certificates\": [\n    {\n      \"m\": 3,\n      \"valid\": true,\n      \"bytes\": 571,\n      \"replay_seconds_including_read\": 6.008999844198115e-05\n    },\n    {\n      \"m\": 32,\n      \"valid\": true,\n      \"bytes\": 4019,\n      \"replay_seconds_including_read\": 8.945400259108283e-05\n    },\n    {\n      \"m\": 8,\n      \"valid\": true,\n      \"bytes\": 1071,\n      \"replay_seconds_including_read\": 3.547300002537668e-05\n    }\n  ],\n  \"unique_bibliography_entries\": 20,\n  \"unique_cited_entries\": 20\n}\n"
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/build.py",
+        "--skip-analysis"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.3067882010000176,
+      "output": "{\n  \"engine\": \"tectonic\",\n  \"command\": [\n    \"tectonic\",\n    \"main.tex\",\n    \"--outdir\",\n    \"<temporary-extraction>/md5_publication_v1/build\",\n    \"--keep-logs\",\n    \"--keep-intermediates\",\n    \"--untrusted\"\n  ],\n  \"pdf\": \"MD5_Exact_Transformations_Research_Report.pdf\",\n  \"sha256\": \"4be98d904dad17b142fee38233de88b1eb3defc8d25f8d8ef2a4d1152e45c634\",\n  \"bytes\": 206165,\n  \"review_flags\": [],\n  \"external_peer_review\": false,\n  \"pages\": 11,\n  \"extracted_words\": 8923\n}\n"
+    }
+  ]
+}

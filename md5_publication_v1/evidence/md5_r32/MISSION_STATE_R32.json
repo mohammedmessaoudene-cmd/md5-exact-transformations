@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "mission_id": "MD5_PREIMAGE_AUTONOMOUS",
+  "campaign": "R32",
+  "revision": 1,
+  "scientific_status": "OPEN",
+  "execution_status": "CHECKPOINT",
+  "general_inverse_found": false,
+  "new_md5_inversion_speedup_found": false,
+  "objective": "A practical, correctly scoped method producing a preimage of a full standard MD5 digest, with all costs and independent verification.",
+  "not_success": [
+    "forward formula",
+    "collision",
+    "free-IV pseudopreimage",
+    "reduced rounds",
+    "partial digest",
+    "small-domain enumeration",
+    "synthetic control",
+    "UNKNOWN",
+    "symbolic size reduction alone"
+  ],
+  "current_campaign": {
+    "new_md5_preimages": 0,
+    "coordinate_maps_examined": 4,
+    "fresh_coordinate_targets": 2,
+    "odd_unit_md5_witnesses": 12,
+    "claim_scope": "Precise classes of residual transformations, not impossibility of general inversion.",
+    "Q2_noninjectivity_already_present_in_R4": true,
+    "controller_current_registered_jobs": 4,
+    "controller_validation_receipts": 5,
+    "controller_automatically_certifies_general_success": false
+  },
+  "history": {
+    "coverage_sentence": "29 rapports numérotés R3–R31 et deux annexes numériques ont été lus, soit 31 rapports. Les 27 rapports R3–R29 ont été récupérés ou identifiés dans les archives propres aux campagnes.",
+    "numbered_reports_read": 29,
+    "unnumbered_reports_read": 2,
+    "all_historical_experiments_reproduced": false,
+    "all_historical_attachments_read": false,
+    "historical_Q2_rediscovery_corrected": true
+  },
+  "critical_next_action": {
+    "mechanism": "Exact existential elimination of Boolean factors, with witness reconstruction and total join cost.",
+    "initial_test_executed": true,
+    "single_diagnostic_extension_executed": true,
+    "no_support_tables_built": true,
+    "new_preimage_searches": 0,
+    "report_sentence": "La sonde initiale de trois ordres a été exécutée, puis une unique extension diagnostique a vérifié que leurs frontières atteignent effectivement 66, 65 et 65 bits après 41, 188 et 14 929 pivots simulés. Les prochaines jointures denses comporteraient 2^67, 2^66 et 2^66 lignes. Ces lignes n'ont pas été énumérées : seules les tailles ont été calculées. Ce résultat concerne ces ordres et cette représentation conservatrice, sans borne sur l'ordre optimal ni sur des supports creux ou des simplifications de valeurs.",
+    "required_new_evidence_before_retry": "An explicitly better order, an exact value-based simplification, or a sparse-support construction with a justified and measured total cost; merely increasing the same dense budget is not a new mechanism."
+  },
+  "no_repeat_without_new_reason": [
+    "same SMT timeout portfolio",
+    "same rank certificates under renamed coordinates",
+    "odd-unit normalization to repair the certified naive lifting failures",
+    "local inverse without compatibility with the complete digest",
+    "dense bucket orders already exceeding the recorded resource budget"
+  ],
+  "science_and_execution_are_separate": true,
+  "artifacts": {
+    "prompts": "PROMPTS_ADAPTES_MD5.txt",
+    "history_audit": "history/AUDIT_HISTORIQUE.md",
+    "next_critical_experiment": "NEXT_CRITICAL_EXPERIMENT.txt",
+    "cross_review": "audit/CROSS_REVIEW.json",
+    "checkpoint": "controller/run/CHECKPOINT.json",
+    "report": "RAPPORT_R32.txt"
+  },
+  "automation": {
+    "confirmed_enabled": true,
+    "operation": "create",
+    "automation_id": "Automation_fa74371a67bc819192ff6e16c0677176",
+    "title": "Recherche autonome sur MD5",
+    "schedule": "BEGIN:VEVENT\nDTSTART:20261204T013521Z\nRRULE:FREQ=HOURLY\nEND:VEVENT",
+    "timing_mode": "condition_watch",
+    "default_timezone": "Africa/Lagos",
+    "schedule_status": "active",
+    "next_run_time_at_creation": "2026-12-04T02:35:21+01:00",
+    "updated_at": "2026-12-04T01:34:22.088557+00:00",
+    "environment_selection": "inherited",
+    "environments": null,
+    "source": "confirmed automation service response",
+    "continuous_execution_claim": false,
+    "future_execution_guaranteed": false,
+    "notification_policy": "verified inversion cost improvement, validated general success, or new actionable access blocker"
+  },
+  "future_run_rules": [
+    "Read this latest durable state and the reviewed prompt before choosing a hypothesis.",
+    "Record an explicit structural difference from prior experiments.",
+    "Use real tools and measured evidence; do not infer activity from a schedule alone.",
+    "Use a fresh finite per-run budget and checkpoint without calling it scientific success.",
+    "Persist new evidence and replace this state with a version guard, retaining lineage.",
+    "Notify only a verified inversion cost improvement, general success, or a new actionable access blocker.",
+    "Do not ask the user to send continue."
+  ]
+}

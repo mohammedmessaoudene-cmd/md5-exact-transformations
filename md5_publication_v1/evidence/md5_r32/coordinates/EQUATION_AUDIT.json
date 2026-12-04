@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "full_MD5_equivalence_checks": 2056,
+  "planted_positive_checks": 8,
+  "domain": "exactly four bytes, unsigned32 little-endian",
+  "logical_proof": "Four state words at step46 agree; all later fixed-message steps are bijections on the state.",
+  "equation_is_a_solver": false,
+  "input_domain_reduced": false
+}

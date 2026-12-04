@@ -1,0 +1,157 @@
+CONTRE-REVUE INDEPENDANTE — R30
+
+Etat final : aucun défaut bloquant observé dans le code, les reçus et les
+conclusions de portée examinés. L'audit confirme un bénéfice constant mesuré
+dans les domaines déclarés ; il ne confirme pas une inversion générale
+pratique ni une réduction du nombre de candidats parcourus.
+
+1. OBJET EXACT
+
+Les six noyaux concernent le MD5 standard complet d'un entier encodé sur
+exactement L octets little-endian, avec L compris entre 1 et 4. Le domaine
+peut être restreint à b bits, sans changer cette longueur. Le padding, l'IV,
+les 64 pas et les 128 bits de validation finale sont préservés.
+
+Seul le mot M0 est inconnu dans ces domaines. Les quinze derniers pas, indices
+49 à 63 inclus, utilisent des mots entièrement connus. L'inversion de ces pas
+à partir du digest permet d'obtenir exactement Q46, Q47, Q48 et Q49.
+
+Les filtres à 43, 44, 45 et 46 pas sont des contraintes nécessaires sur les
+candidats. Pour tout survivant, le programme calcule le MD5 complet et compare
+ses quatre mots au digest cible. Aucun filtre de 32 bits n'est donc traité
+comme une solution suffisante.
+
+2. ABSENCE DE FUITE DANS L'INTERFACE DE RECHERCHE
+
+engine.run reçoit le digest, la longueur, le domaine et les bornes publiques.
+La préparation inverse le suffixe à partir de ces données uniquement. Le code
+de recherche ne reçoit pas le x qui a servi à fabriquer la cible. Les bornes
+d'un essai peuvent limiter le domaine ; leur rôle doit rester visible dans les
+reçus et ne doit pas être présenté comme une propriété du MD5 général.
+
+3. VERIFICATIONS INDEPENDANTES EXECUTEES
+
+independent_reference.py est un modèle distinct, qui n'importe aucun fichier
+de l'implémentation expérimentale. Il a contrôlé :
+  - 4 096 inversions de pas sur des états et mots arbitraires ;
+  - 2 054 digests de messages de quatre octets contre hashlib ;
+  - 2 054 états à 49 pas obtenus par retour arrière ;
+  - 2 054 satisfactions des filtres 45 et 46 par leur véritable préimage ;
+  - 8 cibles sur le domaine complet de 4 096 valeurs, toutes encodées sur
+    quatre octets, avec égalité entre l'ensemble des correspondances MD5
+    complètes et celui des correspondances de l'état à 49 pas.
+
+audit_c_kernels.py examine les noyaux réellement exécutés. Ses valeurs de
+filtre attendues proviennent de l'inversion littérale indépendante des pas,
+et non des expressions simplifiées de l'auteur. Il a contrôlé :
+  - 1 040 digests C contre hashlib, pour L=1,2,3,4 ;
+  - 168 exécutions avec vérification de tous les compteurs, des premières
+    correspondances, du checksum et des conditions d'arrêt ;
+  - 12 intervalles limites, dont un intervalle vide et la valeur 2^32-1.
+
+Les essais incluent des fenêtres au début et à la fin du domaine, des cibles
+présentes et absentes de la fenêtre lorsque celle-ci ne couvre pas tout le
+domaine, ainsi que stop_at_first activé et désactivé. Les versions examinées
+sont identifiées par SHA256 dans c_kernel_audit_receipt.json.
+
+4. CONFIRMATION DES TEMPS ET INTEGRITE
+
+audit_campaign_receipts.py a relu les 54 reçus du pilote et les 90 reçus de
+confirmation. Il a recalculé la sélection à partir des observations brutes :
+la coupure 43 est bien le minimum du score annoncé. Les six cibles de
+confirmation sont distinctes des trois cibles du pilote. Chaque cible a été
+soumise aux trois méthodes 43, 61 et 64, cinq fois par méthode, en parcourant
+exactement 2^24 candidats à chaque fois.
+
+Les six rapports de médianes temps61/temps43 sont compris entre 1,369415 et
+1,459097 ; leur médiane est 1,422322. Cela représente environ 30 % de temps
+économisé par rapport à la référence cut61 dans ces essais. Pour chacune des
+six cibles, le temps maximal observé avec cut43 reste inférieur au temps
+minimal observé avec cut61. La préparation et la validation C complète des
+survivants sont incluses dans ces durées.
+
+Les empreintes des sources concordent avec la politique figée. Le binaire
+concorde également avec celui de la première contre-vérification. L'ordre du
+code, les fichiers et leur date de modification étayent une génération interne
+des cibles après gel de la politique ; il ne s'agit pas d'un essai externe en
+aveugle ni d'un horodatage fourni par un tiers indépendant.
+
+Les essais sont scalaires, sur un hôte partagé, avec vectorisation désactivée
+de façon identique. Ils ne démontrent pas une supériorité sur les meilleurs
+programmes SIMD ou GPU.
+
+5. POINTS A PRESERVER DANS L'INTERPRETATION DES TEMPS
+
+La référence cut61 est essentielle : un MD5 standard permet déjà un rejet
+anticipé après 61 pas grâce au premier mot du digest. Une comparaison à cut64
+seulement rendrait le gain moins informatif. cut64 appelle full_L non inline,
+tandis que les préfixes sont inline ; le résultat principal doit donc inclure
+le rapport à cut61, qui partage cette organisation avec les filtres étudiés.
+
+Les temps de préparation sont inclus par engine.run dans total_seconds.
+La mesure des variantes doit rester séquentielle, répétée et dans un ordre
+équilibré ou mélangé. Le nombre de candidats visités doit être identique dans
+les scans complets comparés. Les expériences de confirmation doivent utiliser
+des cibles fraîches après sélection de la variante.
+
+Pour cut64, stage_survivors représente les correspondances finales, tandis que
+full_checks représente tous les candidats : ces deux colonnes ne doivent pas
+être interverties. Pour les variantes filtrées, stage_survivors et full_checks
+comptent les candidats passant le filtre et ensuite rehachés entièrement.
+
+Le nombre forward_step_calls mesure seulement des pas MD5 en sens direct.
+Il ne compte ni toutes les opérations des expressions inverses, ni toutes
+les lectures, comparaisons ou écritures. Le temps total mesuré est donc la
+métrique de coût principale ; un rapport de pas n'est pas un rapport de temps.
+
+6. VALIDATION EXHAUSTIVE DU DOMAINE 32 BITS
+
+audit_full32_receipts.py a contrôlé les deux parcours complets, sans les
+réexécuter. Pour chaque méthode, les 16 intervalles sont disjoints, contigus
+et couvrent exactement [0,2^32). Les compteurs donnent chacun 4 294 967 296
+candidats visités. L'arrêt anticipé sur la solution est désactivé.
+
+La méthode 43 conserve deux candidats au préfiltre, dont un seul possède le
+digest MD5 cible complet. La référence 61 en conserve cinq, dont ce même
+vainqueur. Les deux méthodes trouvent :
+
+    x = 2 219 610 779
+    octets little-endian = 9b924c84
+    MD5 = 70f63b2fcbb454c2c87bcf42e6f15f4f
+
+Le rehash indépendant du vainqueur concorde. Le code de recherche reçoit
+uniquement le digest et les domaines publics, et cette nouvelle cible est
+distincte de celles du pilote et des confirmations R30.
+
+Les durées écoulées, incluant la création du groupe de processus, sont
+59,799700 s pour cut43 et 83,902140 s pour cut61, soit un rapport observé de
+1,403053. Cette mesure utilise quatre processus, une cible, un essai par
+méthode et un ordre fixe. Elle sert principalement à confirmer la couverture
+32 bits ; la comparaison statistique principale reste celle des six cibles
+de 24 bits.
+
+Les sommes des durées murales des tâches sont respectivement 235,728209 s et
+333,176126 s. Ce ne sont pas des mesures du temps CPU. Le placement des tâches
+peut faire partager temporairement un coeur ; aucune attribution matérielle
+plus forte ne doit être déduite de ces deux durées.
+
+Les deux méthodes parcourent à elles seules 8 589 934 592 candidats au total.
+Ce total ne représente ni des messages distincts de 128 bits, ni une réduction
+de l'exposant, ni une nouveauté scientifique.
+
+7. CONCLUSION DE PORTEE
+
+Le mécanisme est réellement applicable aux contraintes entre inconnues du
+MD5 complet dans le domaine déclaré. Un gain de temps confirmé serait un
+bénéfice réel de cette application locale. Il serait cependant un facteur
+constant, obtenu en économisant du travail par candidat.
+
+Tous les x de la fenêtre continuent d'être visités. Une forte diminution du
+nombre de digests complets calculés ne diminue donc pas, à elle seule, le nombre
+de possibilités examinées. Le coût du filtre est payé pour chaque candidat.
+
+Cette expérience ne fournit pas une inversion générale pratique du MD5,
+ne réduit pas l'exposant de recherche démontré, ne s'applique pas directement
+à des messages arbitraires de 1000 bits et ne prouve aucune nouveauté
+cryptographique. Elle ne doit pas être présentée comme la condition de succès
+total demandée par l'utilisateur.

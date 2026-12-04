@@ -1,0 +1,8 @@
+{
+  "sources": {
+    "engine/baseline/PROTOCOL.json": "bac6af08e581c6b8650932d2dbd1772d2ffca153a2219f72264a91580ece85dc",
+    "engine/baseline/exact.py": "bcc3130e86efdac45af8f3832a84e1a002c4f5f530a2e1c6e462ea4dd5b8155a",
+    "engine/baseline/run.py": "d56925629900d31754943528d6ed70e89d130f50e131707f4ddd58c68df06e43"
+  },
+  "note": "Hashes of the immutable source snapshots used by the pilot; snapshot was copied after pilot and before any adaptation edits."
+}

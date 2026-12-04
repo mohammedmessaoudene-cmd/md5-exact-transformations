@@ -1,0 +1,85 @@
+\section{Finite Certificates for Restricted Residual Identities}
+\label{sec:certificates}
+
+This section studies whether the residual equations admit particular separations of the input bits. The arguments use elementary cancellation, linear algebra, and modular arithmetic; we state them to make the certificates and their limits explicit, rather than to claim new algebraic principles. Fix a target $Y$, a cut $c\in\{43,44,45,46\}$, and a four-byte message $x$. Write
+\begin{align}
+R_{\oplus}(x)&=Q_c(x)\oplus b_c(x;Y),\\
+R_{-}(x)&=Q_c(x)-b_c(x;Y)\pmod{2^{32}}.
+\end{align}
+The underlying words have the same zero set in both representations. A zero of one such residual is a necessary condition for the complete digest, not a sufficient validation of all 128 output bits.
+
+\subsection{Rectangle tests}
+
+Partition the original input positions into nonempty sets $U,V$, and write $x=(u,v)$ by placing the bits back in their original positions. A rectangle consists of the four inputs $(u_0,v_0)$, $(u_1,v_0)$, $(u_0,v_1)$, and $(u_1,v_1)$. Define its two differences by
+\begin{align}
+D_{\oplus}={}&R_{\oplus}(u_0,v_0)\oplus R_{\oplus}(u_1,v_0)\nonumber\\
+&\oplus R_{\oplus}(u_0,v_1)\oplus R_{\oplus}(u_1,v_1),\label{eq:rectangle-xor}\\
+D_{-}={}&R_{-}(u_0,v_0)-R_{-}(u_1,v_0)\nonumber\\
+&-R_{-}(u_0,v_1)+R_{-}(u_1,v_1)\pmod{2^{32}}.
+\label{eq:rectangle-add}
+\end{align}
+
+\begin{proposition}[Certificates for two restricted classes]
+\label{prop:rectangle-certificates}
+For a fixed target, residual, and partition, suppose that the recorded vectors $D_{\oplus}$ span $\mathbb{F}_2^{32}$. There is no nonzero mask $\lambda$ and no pair of functions $A,B$ such that
+\begin{equation}
+\langle\lambda,R_{\oplus}(u,v)\rangle=A(u)\oplus B(v)
+\label{eq:xor-separation}
+\end{equation}
+for every input. If one recorded $D_{-}$ is odd, there is no nonzero $\alpha\in\mathbb{Z}/2^{32}\mathbb{Z}$ and no pair of functions $A,B$ such that
+\begin{equation}
+\alpha R_{-}(u,v)=A(u)+B(v)\pmod{2^{32}}
+\label{eq:add-separation}
+\end{equation}
+for every input. The functions in either statement may otherwise be arbitrary.
+\end{proposition}
+
+\begin{proof}
+In~\eqref{eq:xor-separation}, each value of $A$ and $B$ appears twice around a rectangle. Thus $\langle\lambda,D_{\oplus}\rangle=0$. Full span makes the common orthogonal space trivial, forcing $\lambda=0$. In~\eqref{eq:add-separation}, cancellation gives $\alpha D_{-}=0$. An odd $D_{-}$ is invertible modulo $2^{32}$, so $\alpha=0$.
+\end{proof}
+
+The first certificate also excludes every nonzero linear output map whose components separate in this way: at least one matrix row would provide a prohibited mask. An added affine constant cancels in the same rectangles. The second certificate applies after natural reduction modulo $2^k$, for every $1\leq k\leq32$, with nonzero scalars in the reduced ring, because the odd difference remains a unit. Neither statement excludes arbitrary nonlinear output transformations. Random sampling may find the witnesses, but verification of their exact values and rank makes the resulting exclusion deterministic.
+
+\subsection{Covering every bit partition with a connected graph}
+
+For positions $i\ne j$, use rectangles
+\begin{equation}
+x,\quad x\oplus2^i,\quad x\oplus2^j,\quad x\oplus2^i\oplus2^j.
+\end{equation}
+Whenever $i$ and $j$ lie on opposite sides of a partition, these are valid rectangles for that partition. Place an edge between $i,j$ when this pair has both certificates from Proposition~\ref{prop:rectangle-certificates}. If the resulting graph is connected, every nontrivial partition cuts an edge. Its certificates then exclude both classes for that partition. A spanning tree therefore suffices; testing all pairs is unnecessary for this implication.
+
+The archived R31 extension checks all $\binom{32}{2}=496$ pairs for one target,
+\begin{equation}
+Y=\mathtt{aa83be210812f6d3464889da73259dfb},
+\end{equation}
+and the residual at cut 43. Each pair has XOR rank 32 and an odd additive difference. The retained star $(0,j)$, $1\leq j\leq31$, uses 992 XOR witness rows and the associated additive evidence. These rows belong to 31 separate rank-32 tests; they are not 992 independent vectors in a 32-dimensional space. The conclusion covers $2^{31}-1$ unordered nontrivial partitions. This is a combinatorial consequence of connectivity, not that many executed experiments.
+
+The full construction records 16,706 rectangles and 66,823 distinct prefix evaluations. A separate initial series covers three other targets, four cuts, and three specified partitions, giving 36 configurations. These scopes must remain separate: the all-partitions conclusion is for the single displayed target and cut, not every digest or all four cuts. A separate program recomputes the witnesses using literal reverse steps and recalculates rank. Such implementation diversity provides a reproducibility check; it is not an external replication or a proof of all software components.
+
+\subsection{Residual identities are stronger than zero-set equivalence}
+
+The distinction is essential for interpreting an unsuccessful separation. For $u,v\in\{0,\ldots,65535\}$, define a 32-bit function
+\begin{equation}
+R(u,v)=
+\begin{cases}
+0,&u=v,\\
+2^{u-1},&1\leq u\leq32\text{ and }v=u+32,\\
+1,&\text{otherwise}.
+\end{cases}
+\label{eq:easy-zero-counterexample}
+\end{equation}
+Its zeros are exactly $u=v$, so the keys $A(u)=u$ and $B(v)=v$ identify them immediately. Nevertheless, for $i=0,\ldots,31$, the rectangle with corners $(0,0)$, $(i+1,0)$, $(0,i+33)$, and $(i+1,i+33)$ has XOR difference $2^i$. These vectors have rank 32. Its additive difference is $2^i-2$, which is $-1$ at $i=0$ and hence odd. Both exclusion criteria hold although the zero set has a direct parametrization.
+
+Consequently, the MD5 certificates do not exclude alternative equations with the same zeros, nonlinear input coordinates, conditional separations after fixing parameters, different residuals, or meet-in-the-middle constructions using additional internal variables. They establish no lower bound on general MD5 preimage complexity. Their operational use is narrower: they prevent a search from repeatedly pursuing the exact identities already contradicted by the witnesses.
+
+% Optional supplementary material: this subsection may be moved to an appendix.
+\subsection{A related congruence obstruction}
+\label{sec:odd-unit-obstruction}
+
+For completeness, an elementary observation also limits one class of zero-preserving transformations. If $G(x)=U(x)R(x)$ modulo $2^n$ and $U(x)$ is odd everywhere, then
+\begin{equation}
+G(x)\equiv0\pmod{2^k}\quad\Longleftrightarrow\quad R(x)\equiv0\pmod{2^k}
+\end{equation}
+for every $k\leq n$, by invertibility of $U(x)$ modulo $2^k$. Suppose $R(x_*)=0$, $a=x_*\bmod2^k$, and $R(a)\not\equiv0\pmod{2^k}$. No such multiplication can make $G$ agree everywhere with a polynomial in $\mathbb{Z}[x]$: congruence preservation would imply $G(a)\equiv G(x_*)\equiv0\pmod{2^k}$, a contradiction.
+
+The R32 archive verifies twelve MD5 witnesses of this form. They concern the specified residues and the original integer coordinate. They do not exclude Boolean multivariate polynomials, integer-valued polynomials with rational coefficients, different input coordinates, or every function sharing the same zeros. In particular, multiplication by an odd factor may still help a method that does not rely on these congruence tests. The obstruction is a direct application of elementary ring properties, not a claimed new general theorem about MD5.

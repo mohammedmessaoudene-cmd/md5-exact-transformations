@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-04",
+  "review_type": "Internal software-agent citation and prior-art review, not external peer review",
+  "bibliography_sha256": "fcefd4b7200f10d1d8c03d5ceeb29ec664022417d9aaecd09b2480694d7132c4",
+  "bibliography_entries": 20,
+  "unique_bibliography_keys": 20,
+  "metadata_entries": 20,
+  "duplicate_keys": [],
+  "missing_citation_keys": [],
+  "bib_metadata_key_difference": [],
+  "unused_inventory_keys": [
+    "demoura2008z3",
+    "henshall2008affine",
+    "jovanovic2005logical",
+    "king2008congruence",
+    "massacci2000logical",
+    "zaikin2026preimage",
+    "zanuttini2002affine"
+  ],
+  "missing_local_evidence_paths": [],
+  "files": [
+    {
+      "path": "manuscript/main.tex",
+      "sha256": "4dbabdb25973f104c6c936c8ce296bef1f4d5f60662e8b8830a1d9b173cbb8de",
+      "citation_occurrences": []
+    },
+    {
+      "path": "manuscript/sections/01_introduction.tex",
+      "sha256": "deb6d02f290298e5a8f67489d172430116bdc01bee1e5a9e8a96c9fd6ddc46e6",
+      "citation_occurrences": [
+        {
+          "line": 14,
+          "keys": [
+            "rivest1992md5"
+          ],
+          "context": "advantage.  MD5 provides a concrete setting for examining this issue. Its specification is public and elementary at the word level: modular additions, Boolean functions, rotations, and a fixed message schedule~\\cite{rivest1992md5}. Each step can be inverted with respect to its oldest state word when the other inputs are known. Across the complete computation, however, the same "
+        },
+        {
+          "line": 51,
+          "keys": [
+            "hashcat712"
+          ],
+          "context": " can be distinguished from development data.  No new general MD5 inversion algorithm is claimed. The early-rejection condition was found to match a published Hashcat implementation during the publication audit~\\cite{hashcat712}. Accordingly, its timing results are reported as a local comparison between declared scalar implementations. The formal arguments use standard algebr"
+        },
+        {
+          "line": 60,
+          "keys": [
+            "sasaki2009preimages"
+          ],
+          "context": "Relation to existing work} Preimage cryptanalysis of MD5 predates this study. Sasaki and Aoki developed a full-MD5 attack using meet-in-the-middle techniques and a conversion from pseudo-preimages to preimages~\\cite{sasaki2009preimages}. More recent work by Guo et al.\\ develops a rule-based dual-syncopation framework for ARX designs and reports improved theoretical results, including"
+        },
+        {
+          "line": 63,
+          "keys": [
+            "guo2026dual"
+          ],
+          "context": "mages to preimages~\\cite{sasaki2009preimages}. More recent work by Guo et al.\\ develops a rule-based dual-syncopation framework for ARX designs and reports improved theoretical results, including full-step MD5~\\cite{guo2026dual}. These attacks address settings and costs different from exhaustive scans of short-message domains. The historical security discussion in RFC 6151 sh"
+        },
+        {
+          "line": 66,
+          "keys": [
+            "turner2011md5"
+          ],
+          "context": "26dual}. These attacks address settings and costs different from exhaustive scans of short-message domains. The historical security discussion in RFC 6151 should therefore not be read as a current record table~\\cite{turner2011md5}.  SAT-based inversion is also established. De, Kumarasubramanian, and Venkatesan studied inversion attacks on hash functions using SAT solvers~\\cite{"
+        },
+        {
+          "line": 70,
+          "keys": [
+            "de2007logical"
+          ],
+          "context": "erefore not be read as a current record table~\\cite{turner2011md5}.  SAT-based inversion is also established. De, Kumarasubramanian, and Venkatesan studied inversion attacks on hash functions using SAT solvers~\\cite{de2007logical}. The use of XOR equations and Gaussian elimination in cryptographic solving is developed by Soos, Nohl, and Castelluccia~\\cite{soos2009sat} and discu"
+        },
+        {
+          "line": 72,
+          "keys": [
+            "soos2009sat"
+          ],
+          "context": "tesan studied inversion attacks on hash functions using SAT solvers~\\cite{de2007logical}. The use of XOR equations and Gaussian elimination in cryptographic solving is developed by Soos, Nohl, and Castelluccia~\\cite{soos2009sat} and discussed alongside other preprocessing techniques by Biere, J\\\"arvisalo, and Kiesl~\\cite{biere2021preprocessing}. Our propagation experiment bel"
+        },
+        {
+          "line": 73,
+          "keys": [
+            "biere2021preprocessing"
+          ],
+          "context": "uations and Gaussian elimination in cryptographic solving is developed by Soos, Nohl, and Castelluccia~\\cite{soos2009sat} and discussed alongside other preprocessing techniques by Biere, J\\\"arvisalo, and Kiesl~\\cite{biere2021preprocessing}. Our propagation experiment belongs to this general family of reasoning methods; its status as a new implementation within a research project does no"
+        },
+        {
+          "line": 80,
+          "keys": [
+            "dechter1999bucket"
+          ],
+          "context": "tive to that literature.  Variable elimination provides a complementary view. Its cost depends on the scopes and representations of intermediate relations, rather than just on the number of remaining variables~\\cite{dechter1999bucket}. Affine relations and sound approximations have a long history in program analysis~\\cite{karr1976affine,cousot1977abstract}. These connections motiva"
+        },
+        {
+          "line": 82,
+          "keys": [
+            "karr1976affine",
+            "cousot1977abstract"
+          ],
+          "context": " and representations of intermediate relations, rather than just on the number of remaining variables~\\cite{dechter1999bucket}. Affine relations and sound approximations have a long history in program analysis~\\cite{karr1976affine,cousot1977abstract}. These connections motivate both the implementation and its controls. They also identify the relevant comparators for a future evaluation: optimized "
+        }
+      ]
+    },
+    {
+      "path": "manuscript/sections/02_model.tex",
+      "sha256": "e38ec9850191141a78ed4fb30860d6caf5c7ddc6e43f1e2bc67003d5efb59fe9",
+      "citation_occurrences": []
+    },
+    {
+      "path": "manuscript/sections/03_filter.tex",
+      "sha256": "34e5a138942706489a61dc89c57a2ade8a61588f530ce236455e330456c2daaa",
+      "citation_occurrences": [
+        {
+          "line": 79,
+          "keys": [
+            "hashcat712"
+          ],
+          "context": ". A match of the 32-bit filter alone is never accepted as a preimage.  \\subsection{Attribution and the comparator} This calculation is already present in the single-target optimized MD5 kernel of Hashcat 7.1.2~\\cite{hashcat712}. That implementation reverses the known suffix, handles the varying word at step 49, partially reverses steps 48 and 47, and compares the resulting v"
+        }
+      ]
+    },
+    {
+      "path": "manuscript/sections/04_certificates.tex",
+      "sha256": "3fe7d9d88e8fe49df98c861b128c54b7aa8c11c261d85a41b5f4c19d475d59ce",
+      "citation_occurrences": []
+    },
+    {
+      "path": "manuscript/sections/05_affine.tex",
+      "sha256": "363cbcae094652e5c7aa360524bb166dd7622f954114c82ebc6414cc54fdb972",
+      "citation_occurrences": []
+    },
+    {
+      "path": "manuscript/sections/06_results.tex",
+      "sha256": "1403f0704a49190cfb9020ec555fb55ffbe8059412a88005f1c2af6ce32621aa",
+      "citation_occurrences": []
+    },
+    {
+      "path": "manuscript/sections/07_discussion.tex",
+      "sha256": "afe716132088d2025c0dac90eb0eaadc13fe4801392d0348281aff4eb0fb88b4",
+      "citation_occurrences": []
+    },
+    {
+      "path": "manuscript/sections/08_reproducibility.tex",
+      "sha256": "78f2e612d2e26ea6209a831d690bf7110cf9f7dda00d029c3c4ee4d8e86da2b0",
+      "citation_occurrences": [
+        {
+          "line": 27,
+          "keys": [
+            "shell2015ieeetran",
+            "acm2020artifacts"
+          ],
+          "context": "rces, a versioned bibliography, build instructions, and draft citation and deposition metadata. No DOI, public repository address, or acceptance status is invented. The manuscript uses IEEEtran for typesetting~\\cite{shell2015ieeetran,acm2020artifacts}, which does not imply IEEE endorsement or publication. The artifact's provenance and review logs are intended to make the study inspectable; they do "
+        }
+      ]
+    },
+    {
+      "path": "manuscript/sections/09_conclusion.tex",
+      "sha256": "f90b26abdb674c010aed2b866a8148b833516692db603df02d1f57bef06283c7",
+      "citation_occurrences": []
+    }
+  ],
+  "note": "Citation placement and claim support require the accompanying manual review. This file records the exact source snapshot and mechanical checks only."
+}

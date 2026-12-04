@@ -1,0 +1,7 @@
+{
+  "motivation": "QF_BV pilot created161759SATvariables for boundary46; test omission of solve-eqs",
+  "pilot": "same16bit target, boundary46,30s",
+  "fresh32_trigger": "at least2x fewer SATvariables, or verified pilot",
+  "fresh32_seconds": 60,
+  "maximum_additional_budget_seconds": 90
+}

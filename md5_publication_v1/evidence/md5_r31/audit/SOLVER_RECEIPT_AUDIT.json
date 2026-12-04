@@ -1,0 +1,120 @@
+{
+  "status": "PASS",
+  "initial_queries_reconstructed": 5,
+  "distinct_initial_targets": 3,
+  "initial_records": [
+    {
+      "label": "pilot16",
+      "mode": "full64",
+      "status": "UNKNOWN",
+      "budget_seconds": 30,
+      "actual_total_seconds": 30.23053071000004,
+      "query_hash_verified": true,
+      "input_bits": 16,
+      "attempts": 1
+    },
+    {
+      "label": "pilot16",
+      "mode": "boundary46",
+      "status": "UNKNOWN",
+      "budget_seconds": 30,
+      "actual_total_seconds": 30.12620005200006,
+      "query_hash_verified": true,
+      "input_bits": 16,
+      "attempts": 1
+    },
+    {
+      "label": "pilot16",
+      "mode": "filter43",
+      "status": "UNKNOWN",
+      "budget_seconds": 30,
+      "actual_total_seconds": 30.093576600000233,
+      "query_hash_verified": true,
+      "input_bits": 16,
+      "attempts": 1
+    },
+    {
+      "label": "confirm24",
+      "mode": "boundary46",
+      "status": "UNKNOWN",
+      "budget_seconds": 60,
+      "actual_total_seconds": 60.124529320999955,
+      "query_hash_verified": true,
+      "input_bits": 24,
+      "attempts": 1
+    },
+    {
+      "label": "confirm32",
+      "mode": "boundary46",
+      "status": "UNKNOWN",
+      "budget_seconds": 60,
+      "actual_total_seconds": 60.11229706999984,
+      "query_hash_verified": true,
+      "input_bits": 32,
+      "attempts": 1
+    }
+  ],
+  "frozen_source_hashes_verified": [
+    "campaign.py",
+    "native_z3.py",
+    "queries.py",
+    "run_case.py"
+  ],
+  "verified_preimages": 0,
+  "adaptation_receipts_seen": [
+    {
+      "file": "adaptive_pilot16.json",
+      "status": "UNKNOWN",
+      "query_hash_verified": true,
+      "target_hex": "5c26b43793dc76093184300ae91c5e4c",
+      "total_seconds": 30.01608877100034
+    },
+    {
+      "file": "adaptive32.json",
+      "status": "UNKNOWN",
+      "query_hash_verified": true,
+      "target_hex": "2348a3d6f16d7295aad5107445ac8279",
+      "total_seconds": 60.01666956000008
+    }
+  ],
+  "elapsed_seconds": 0.0017563820001669228,
+  "adaptation_frozen_sources_verified": [
+    "run_tactic.py",
+    "adaptation.py",
+    "run_case.py",
+    "campaign.py",
+    "audit_models.py",
+    "tactic_solver.py",
+    "queries.py",
+    "native_z3.py"
+  ],
+  "all_searches_checked": 7,
+  "all_distinct_targets": 4,
+  "all_searches_summed_seconds": 300.71989208400055,
+  "post_search_enumeration_baselines_rehashed": [
+    {
+      "label": "pilot16",
+      "target_hex": "5c26b43793dc76093184300ae91c5e4c",
+      "x": 63191,
+      "seconds": 0.003317548999802966,
+      "stop_at_first": true,
+      "validated": true
+    },
+    {
+      "label": "confirm24",
+      "target_hex": "08df05b4532bb0f4ce70b5423be1ed73",
+      "x": 8680503,
+      "seconds": 0.4654898510007115,
+      "stop_at_first": true,
+      "validated": true
+    }
+  ],
+  "bounds": [
+    "No solver rerun in this audit",
+    "UNKNOWN is not UNSAT",
+    "Solver decisions are not counts of complete candidate messages",
+    "Z3 max-memory and num-allocs may be process cumulative",
+    "Reported total_seconds is sampled before solver.close()",
+    "No speed benefit asserted for a failed search"
+  ]
+}

@@ -1,0 +1,132 @@
+R32 — CONTRE-REVUE DU CONTRÔLEUR ET DU PROTOCOLE
+4 décembre 2026
+
+Verdict du logiciel : PASS sur les 12 scénarios d'intégration documentés.
+Verdict scientifique : mission OPEN, aucune inversion générale acquise.
+
+1. Défauts corrigés dans controller/closed_loop.py
+
+- Une modification du seul nom d'un travail provoquait sa réexécution.
+  Le fingerprint ignore désormais l'identifiant d'affichage. Le calcul, ses
+  sources, ses paramètres et ses critères de sortie restent pris en compte.
+- Les tentatives UNKNOWN et FAILED n'étaient pas conservées pour la reprise.
+  Toutes les tentatives possèdent désormais un reçu et une entrée persistante.
+  Une reprise identique après échec ou timeout exige une revue du plan ; elle
+  n'est pas relancée automatiquement avec les mêmes paramètres.
+- Une sortie invalide levait une erreur avant la sauvegarde du diagnostic.
+  Le reçu INVALID est maintenant écrit et enregistré avant le blocage.
+- Un arrêt entre l'écriture du reçu et celle du checkpoint pouvait provoquer
+  une nouvelle exécution. Le reçu canonique indexé par fingerprint est maintenant
+  récupéré après vérification de ses entrées, sorties, identité et journaux.
+- Un RUNNING abandonné ne distinguait pas un job enfant encore actif.
+  Le job enregistre son PID et son identifiant de naissance Linux. Un enfant
+  observé encore actif bloque la reprise. Il hérite aussi du descripteur du
+  verrou, pour empêcher une reprise locale concurrente pendant son existence.
+- Les journaux stdout/stderr font maintenant partie des fichiers revérifiés.
+  Les identifiants de travaux ne peuvent plus servir de chemins sortants.
+
+Le contrôleur n'a aucun chemin de transition vers GENERAL_SUCCESS. Une sortie
+de programme réussie signifie COMPLETED pour le travail enregistré, tandis que
+la recherche reste OPEN. UNKNOWN n'est jamais converti en UNSAT. Une sortie
+scientifique qui ne correspond pas au protocole devient INVALID.
+
+2. Tests effectivement exécutés
+
+Commande : python3 md5_r32/audit/controller_adversarial_tests.py
+Reçu : CONTROLLER_TESTS.json. Douze scénarios passent, environ 0,45 seconde
+sur l'exécution enregistrée. Tous utilisent des jobs synthétiques temporaires :
+ce ne sont ni des recherches de préimage ni des mesures de coût cryptographique.
+
+Les scénarios couvrent la déduplication après renommage ; les modifications de
+preuve, de reçu et de source ; le timeout ; l'arrêt en erreur ; un code retour
+zéro accompagné d'une fausse déclaration de succès ; un ancien RUNNING ; un reçu
+commis avant le checkpoint ; un enfant encore vivant, y compris lors d'une
+seconde tentative ; un verrou concurrent ; un identifiant de fichier sortant.
+
+Les tests vérifient réellement qu'un job déjà achevé n'incrémente pas son compteur
+une deuxième fois et qu'un job ayant dépassé son délai n'est pas relancé. Le reçu
+de tests contient les SHA-256 du contrôleur et du programme de tests.
+
+3. Ce que le contrôleur garantit et ce qu'il ne décide pas
+
+Il ordonnance un plan fini explicitement fourni, vérifie les fichiers déclarés,
+borne l'attente de chaque processus à 60 secondes au maximum, conserve ses reçus
+et distingue les états techniques. Les opérations d'entrée/sortie et le coût
+du contrôleur existent en plus de cette attente ; il n'implémente pas un budget
+scientifique infini ni une garantie de délai total de la campagne.
+
+Le verrou s'applique au même fichier local. Il ne constitue pas un verrou distribué
+entre machines ni entre deux copies indépendantes d'un dossier. Une reprise
+programmée doit utiliser le dernier état durable et éviter les copies concurrentes.
+
+Le fingerprint ne démontre pas l'équivalence mathématique de deux programmes.
+L'identification de pistes redondantes, la qualité d'une preuve, la provenance des
+métadonnées et l'utilité d'un nouveau calcul demeurent des décisions du superviseur
+et de la contre-revue. Ce contrôleur exécute des commandes revues ; ce n'est pas un
+bac à sable pour du code non fiable ni une preuve automatique d'inversion MD5.
+
+Le contrôle SHA-256 relie les fichiers au checkpoint de confiance. Il ne remplace
+pas une signature externe ni la conservation durable de ce checkpoint. Les scripts
+scientifiques doivent être inspectés : constater un JSON attendu ne démontre pas
+à lui seul que son contenu constitue une découverte.
+
+4. Revue des prompts
+
+Les trois modules décrivent les rôles des agents réellement disponibles, sans
+comité humain fictif ni affiliation DARPA. Ils distinguent l'objectif demandé,
+les preuves, l'exécution réelle, les checkpoints et les limites de ressources.
+Ils n'affirment ni calcul illimité ni garantie de découverte. Le critère de succès
+exige le MD5 complet, une portée étayée et un coût total praticable démontré.
+
+Une clarification a été apportée : les sources de contrôle sont séparées de
+l'algorithme de recherche ; cette séparation ne constitue pas un aveugle organisé
+par un tiers. Le feed-forward est celui de l'état d'entrée de chaque compression.
+Q2 non injectif est identifié comme déjà établi dans R4, et non comme nouveauté R32.
+
+Le superviseur conserve l'autorisation de poursuivre sans redemander « continuer ».
+Les limites, les refus d'accès et les annulations restent applicables. Le texte
+ne permet pas de rebaptiser une limite de session en succès scientifique.
+
+5. Reprise programmée
+
+Cette revue n'a créé aucune automatisation. La réussite d'une création devra être
+vérifiée dans la réponse de la capacité correspondante avant toute annonce.
+Une programmation horaire confirmée signifie des reprises périodiques demandées,
+pas une activité ininterrompue ni une garantie que tous les outils seront disponibles
+à chaque occurrence. La préférence de notification du prompt est une consigne à
+la reprise ; elle ne prouve pas à elle seule le comportement du service externe.
+
+6. Contre-revue des résultats mathématiques
+
+CROSS_REVIEW.json confirme les deux branches initiales dans leurs domaines exacts.
+La paire historique R4 qE^8 / Og<Z a été relue dans son rapport et recalculée avec
+le modèle actuel : Q2 = 29 772 783 pour les deux, mais leurs MD5 complets diffèrent.
+C'est la vérification de ce témoin précis, pas une reproduction de toute R4.
+
+WIDTH_REVIEW.json vérifie la comptabilité des trois ordres initiaux, plus les
+12 956 appartenances aux facteurs et les 130 assignations fixées pour le témoin
+R30 déjà connu. Aucune nouvelle préimage n'y est recherchée.
+
+La sonde porte sur les scopes : les 9 918 pivots min-degree sont simulés, sans
+tables jointes calculées ni candidats d'entrée éliminés. Les budgets de frontière
+18 et de 2^22 assignations denses sont des choix de réalisation. Les largeurs des
+ordres testés ne sont pas des bornes inférieures sur la largeur optimale de tous
+les ordres. Des supports creux ou une propagation de valeurs restent hors de la
+conclusion. Les valeurs des bits cibles ne modifient pas cette simulation de scopes
+une fois que les variables fixées ont été retirées.
+
+Une unique extension diagnostique des scopes a été exécutée pour distinguer l'arrêt
+au budget initial d'une croissance effective de la frontière. Son protocole fixe
+une frontière maximale de 64, un plafond de 2^256 assignations symboliques cumulées
+et cinq secondes au plus par ordre. Les préfixes de la sonde initiale sont identiques
+et ses fichiers restent inchangés. La simulation s'arrête effectivement aux
+frontières 66, 65 et 65 après 41, 188 et 14 929 pivots respectivement ; aucune limite
+de temps n'est atteinte. Les jointures suivantes auraient 67, 66 et 66 bits dans
+cette représentation dense. Ces assignations ne sont pas énumérées : aucune table
+de supports n'est construite et aucune préimage n'est recherchée.
+
+WIDTH_REVIEW.json vérifie ces comptes, les préfixes communs, les scopes et le
+manifeste de l'extension. La conclusion porte sur ces ordres et cette simulation
+conservatrice ; elle ne fournit ni largeur optimale, ni impossibilité générale,
+ni bénéfice d'inversion. Cette extension diagnostique a une motivation distincte
+et ne justifie pas une suite automatique d'augmentations de budgets.

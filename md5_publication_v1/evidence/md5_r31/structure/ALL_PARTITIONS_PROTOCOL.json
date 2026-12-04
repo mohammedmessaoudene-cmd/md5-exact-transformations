@@ -1,0 +1,11 @@
+{
+  "cut": 43,
+  "length": 4,
+  "input_bits": 32,
+  "input_bit_pairs": 496,
+  "rectangle_trial_limit_per_pair": 256,
+  "seed": 310003,
+  "source_sha256": "7c4dd9d5514ab56d5a195bb453984057b00b4d6f9b4ad7e64285aa2477eba2c7",
+  "target_generation": "one fresh random32bit source after this policy file is written",
+  "scope": "all bipartitions of the original32bit positions; residual identity only"
+}

@@ -1,0 +1,6 @@
+{"label": "pilot16", "mode": "full64", "status": "UNKNOWN", "total_seconds": 30.23053071000004, "x": null}
+{"label": "pilot16", "mode": "boundary46", "status": "UNKNOWN", "total_seconds": 30.12620005200006, "x": null}
+{"label": "pilot16", "mode": "filter43", "status": "UNKNOWN", "total_seconds": 30.093576600000233, "x": null}
+{"label": "confirm24", "mode": "boundary46", "status": "UNKNOWN", "total_seconds": 60.124529320999955, "x": null}
+{"label": "confirm32", "mode": "boundary46", "status": "UNKNOWN", "total_seconds": 60.11229706999984, "x": null}
+CAMPAIGN_FINISHED

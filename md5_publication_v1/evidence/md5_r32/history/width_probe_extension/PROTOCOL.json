@@ -1,0 +1,22 @@
+{
+  "purpose_declared_before_run": "Distinguish the initial small 2^22 dense-assignment budget stop from observed frontier growth under the same three orders.",
+  "extensions_authorized": 1,
+  "orders": [
+    "creation",
+    "reverse",
+    "min_degree"
+  ],
+  "frontier_cap": 64,
+  "cumulative_dense_joint_assignment_cap": 115792089237316195423570985008687907853269984665640564039457584007913129639936,
+  "per_order_seconds": 5,
+  "scope_only": true,
+  "large_support_tables_allocated": false,
+  "target_digest": "70f63b2fcbb454c2c87bcf42e6f15f4f",
+  "target_is_historical": true,
+  "same_md5_graph": "R25 exact 64-step standard MD5, four bytes little-endian, 32 unknown input bits, 128 fixed output bits.",
+  "initial_probe_source_sha256": "f07b49b4d393992eb7f224b73e4a846b34c177380086a1906ffc08afc1be3562",
+  "initial_receipt_sha256": "d320133b21b7177a0dc7bcc4eb63a8ab516e76b4af91b0e8ad33aab74f30eb71",
+  "extension_source_sha256": "9de39ef90d54ce5fb7c108d541167e9ec632eb325aafbd1e77d8e48216a01f07",
+  "memory_design": "Only adjacency sets, heap entries, and pivot records. Before elimination any pivot with more than 64 neighbors is stopped. No dense factor table is materialized.",
+  "interpretation": "Results describe only executed prefixes of these orders. No optimality, treewidth lower bound, sparse-support cost or preimage claim."
+}

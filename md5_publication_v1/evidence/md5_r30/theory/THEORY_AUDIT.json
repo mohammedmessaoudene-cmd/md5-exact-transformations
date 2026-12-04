@@ -1,0 +1,360 @@
+{
+  "purpose": "Independent arithmetic audit, not blind preimage experiment",
+  "seed_hex": "0xA1300626",
+  "random_messages_full_digest_matches_hashlib": 1760,
+  "boundary_matches": 1760,
+  "last_variable_step_affine_relations": 1760,
+  "formulas_43_44_45_checked": 128,
+  "last_occurrence_by_message_word": [
+    49,
+    56,
+    63,
+    54,
+    61,
+    52,
+    59,
+    50,
+    57,
+    64,
+    55,
+    62,
+    53,
+    60,
+    51,
+    58
+  ],
+  "domains": [
+    {
+      "length_bytes": 1,
+      "last_variable_step": 49,
+      "boundary_first_check": 46,
+      "affine_first_check": 45
+    },
+    {
+      "length_bytes": 2,
+      "last_variable_step": 49,
+      "boundary_first_check": 46,
+      "affine_first_check": 45
+    },
+    {
+      "length_bytes": 3,
+      "last_variable_step": 49,
+      "boundary_first_check": 46,
+      "affine_first_check": 45
+    },
+    {
+      "length_bytes": 4,
+      "last_variable_step": 49,
+      "boundary_first_check": 46,
+      "affine_first_check": 45
+    },
+    {
+      "length_bytes": 5,
+      "last_variable_step": 56,
+      "boundary_first_check": 53,
+      "affine_first_check": 52
+    },
+    {
+      "length_bytes": 6,
+      "last_variable_step": 56,
+      "boundary_first_check": 53,
+      "affine_first_check": 52
+    },
+    {
+      "length_bytes": 7,
+      "last_variable_step": 56,
+      "boundary_first_check": 53,
+      "affine_first_check": 52
+    },
+    {
+      "length_bytes": 8,
+      "last_variable_step": 56,
+      "boundary_first_check": 53,
+      "affine_first_check": 52
+    },
+    {
+      "length_bytes": 9,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 10,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 11,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 12,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 13,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 14,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 15,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 16,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 17,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 18,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 19,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 20,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 21,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 22,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 23,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 24,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 25,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 26,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 27,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 28,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 29,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 30,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 31,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 32,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 33,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 34,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 35,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 36,
+      "last_variable_step": 63,
+      "boundary_first_check": 60,
+      "affine_first_check": 59
+    },
+    {
+      "length_bytes": 37,
+      "last_variable_step": 64,
+      "boundary_first_check": 61,
+      "affine_first_check": 60
+    },
+    {
+      "length_bytes": 38,
+      "last_variable_step": 64,
+      "boundary_first_check": 61,
+      "affine_first_check": 60
+    },
+    {
+      "length_bytes": 39,
+      "last_variable_step": 64,
+      "boundary_first_check": 61,
+      "affine_first_check": 60
+    },
+    {
+      "length_bytes": 40,
+      "last_variable_step": 64,
+      "boundary_first_check": 61,
+      "affine_first_check": 60
+    },
+    {
+      "length_bytes": 41,
+      "last_variable_step": 64,
+      "boundary_first_check": 61,
+      "affine_first_check": 60
+    },
+    {
+      "length_bytes": 42,
+      "last_variable_step": 64,
+      "boundary_first_check": 61,
+      "affine_first_check": 60
+    },
+    {
+      "length_bytes": 43,
+      "last_variable_step": 64,
+      "boundary_first_check": 61,
+      "affine_first_check": 60
+    },
+    {
+      "length_bytes": 44,
+      "last_variable_step": 64,
+      "boundary_first_check": 61,
+      "affine_first_check": 60
+    },
+    {
+      "length_bytes": 45,
+      "last_variable_step": 64,
+      "boundary_first_check": 61,
+      "affine_first_check": 60
+    },
+    {
+      "length_bytes": 46,
+      "last_variable_step": 64,
+      "boundary_first_check": 61,
+      "affine_first_check": 60
+    },
+    {
+      "length_bytes": 47,
+      "last_variable_step": 64,
+      "boundary_first_check": 61,
+      "affine_first_check": 60
+    },
+    {
+      "length_bytes": 48,
+      "last_variable_step": 64,
+      "boundary_first_check": 61,
+      "affine_first_check": 60
+    },
+    {
+      "length_bytes": 49,
+      "last_variable_step": 64,
+      "boundary_first_check": 61,
+      "affine_first_check": 60
+    },
+    {
+      "length_bytes": 50,
+      "last_variable_step": 64,
+      "boundary_first_check": 61,
+      "affine_first_check": 60
+    },
+    {
+      "length_bytes": 51,
+      "last_variable_step": 64,
+      "boundary_first_check": 61,
+      "affine_first_check": 60
+    },
+    {
+      "length_bytes": 52,
+      "last_variable_step": 64,
+      "boundary_first_check": 61,
+      "affine_first_check": 60
+    },
+    {
+      "length_bytes": 53,
+      "last_variable_step": 64,
+      "boundary_first_check": 61,
+      "affine_first_check": 60
+    },
+    {
+      "length_bytes": 54,
+      "last_variable_step": 64,
+      "boundary_first_check": 61,
+      "affine_first_check": 60
+    },
+    {
+      "length_bytes": 55,
+      "last_variable_step": 64,
+      "boundary_first_check": 61,
+      "affine_first_check": 60
+    }
+  ],
+  "source": "RFC1321 and arithmetic derivation in suffix_theory.txt",
+  "passed": true
+}

@@ -1,0 +1,54 @@
+PROTOCOLE DE CONTRE-VERIFICATION — MD5, FILTRE DE BORD
+
+Périmètre
+Entrée : entier x encodé sur exactement quatre octets little-endian.
+Sortie : les 128 bits du MD5 standard, avec IV et padding standard.
+Une expérience restreinte à b bits parcourt 0 <= x < 2^b mais conserve la
+longueur de quatre octets. Elle n'est pas une attaque générale de 128 bits.
+
+Critères d'exactitude
+1. La préparation de cible ne reçoit que le digest, la longueur et le domaine.
+2. Soustraire les quatre mots IV séparément modulo 2^32 avant inversion.
+3. Les pas 49..63 (indices partant de zéro) utilisent des mots connus lorsque
+   seul M0 est inconnu. Leur inversion donne exactement l'état après 49 pas.
+4. Comparer l'état cible à une implémentation indépendante sur des messages frais.
+5. Chaque filtre 32 bits est nécessaire seulement. Rehacher les survivants
+   avec MD5 complet et ne déclarer gagnant qu'un digest complet égal à la cible.
+6. Vérifier indépendamment tous les vainqueurs avec hashlib et un modèle scalaire.
+7. Faire varier les cibles et inclure les frontières 0, 255, 256, 2^31 et 2^32-1.
+8. Conserver une trace de tous les essais, y compris les échecs et incidents.
+
+Références de coût
+Le noyau naïf 64 pas est informatif mais insuffisant comme seule référence.
+Un rejet standard est possible après 61 pas en comparant le premier registre
+du digest, après soustraction de l'IV. Il faut donc comparer aussi early61.
+L'inversion du suffixe permet un rejet après 46 pas. L'inversion locale du
+dernier pas qui utilise M0 permet la relation nécessaire Q45(x)+x=C(Y) et
+un rejet après 45 pas. Les survivants demandent une vérification complète.
+
+Mesure
+Employer mêmes constantes, générateur, compilateur, options, types et protocole
+pour les noyaux C. Hashlib sert d'oracle de validation et ne doit pas être la
+référence chronométrique d'un noyau C artisanal. Préparation, compilation et
+précalcul doivent être séparément déclarés ; le coût par cible comprend la
+préparation. Les scans complets doivent parcourir le même domaine et ne pas
+s'arrêter différemment selon l'algorithme. Compter les candidats effectivement
+visités, les survivants du filtre et les vérifications complètes. Protéger le
+calcul contre l'élimination par le compilateur à l'aide d'une sortie observée.
+
+Répéter les scans dans un ordre équilibré ou aléatoire, relever les temps
+individuels, comparer des médianes et déclarer la dispersion. Ne pas inférer une
+accélération précise depuis un essai trop court ou une différence de quelques
+pourcents noyée dans le bruit. Ne pas tester simultanément plusieurs noyaux
+concurrents lors de la comparaison chronométrée.
+
+Interprétation
+Un moindre nombre de pas par candidat peut donner un vrai facteur constant.
+Le nombre de x visités reste 2^b et l'exposant de recherche n'est pas réduit.
+Une baisse des vérifications complètes n'est pas une baisse identique du travail
+total : le filtre de 45 ou 46 pas a lui-même un coût par candidat.
+Ne pas annoncer une nouveauté cryptographique sans étude d'antériorité.
+Ne pas extrapoler ce facteur à tous messages ni au coût générique 2^128.
+Le bénéfice spécifique demandé doit être qualifié : application réelle d'une
+inversion locale aux contraintes du vrai hash complet sur un domaine déclaré,
+pas résolution du mécanisme général de préimage à coût raisonnable.

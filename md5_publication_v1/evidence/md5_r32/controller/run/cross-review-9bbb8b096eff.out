@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "Q1_constant_algebra_checked": true,
+  "internal_noninjectivity_cross_checked": [
+    2,
+    3
+  ],
+  "R4_existing_Q2_counterexample_checked_in_current_model": [
+    {
+      "message_hex": "71455e38",
+      "Q2": 29772783,
+      "full_md5": "d0d88811bb0afe3622429db150198ffc"
+    },
+    {
+      "message_hex": "4f673c5a",
+      "Q2": 29772783,
+      "full_md5": "d8b387c22bc9dc90202874b89506bdbd"
+    }
+  ],
+  "scope_review": {
+    "coordinate_equation": "Exact equivalence of four state words; not a root solver.",
+    "coordinate_separation": "Specific residual identities after four named coordinates, two targets.",
+    "odd_units": "All odd multipliers preserve every modulo-2^k zero test.",
+    "integer_polynomial_barrier": "Fixed certified residuals, integer coefficients, original input coordinate.",
+    "no_general_impossibility_inference": true,
+    "no_new_full_md5_preimage_claim": true,
+    "no_new_inversion_speedup_claim": true,
+    "Q2_noninjectivity_not_new_in_this_project": true
+  },
+  "general_success": false
+}

@@ -1,0 +1,202 @@
+{
+  "status": "PASS",
+  "checks": 18,
+  "synthetic_fixtures_only": true,
+  "not_a_general_inverse_verifier": true,
+  "cases": [
+    {
+      "name": "local receipt has no general scope",
+      "expected": "LOCAL_BENEFIT_CANDIDATE",
+      "actual": {
+        "decision": "LOCAL_BENEFIT_CANDIDATE",
+        "errors": [],
+        "general_success": false,
+        "limit": "metadata declarations need provenance checks; finite timings do not establish a general inverse"
+      }
+    },
+    {
+      "name": "self-claimed generality never auto-passes",
+      "expected": "GENERAL_REVIEW_REQUIRED",
+      "actual": {
+        "decision": "GENERAL_REVIEW_REQUIRED",
+        "errors": [],
+        "general_success": false,
+        "limit": "metadata declarations need provenance checks; finite timings do not establish a general inverse"
+      }
+    },
+    {
+      "name": "known witness cannot convert timeout to success",
+      "expected": "NO_PREIMAGE_EVIDENCE",
+      "actual": {
+        "decision": "NO_PREIMAGE_EVIDENCE",
+        "errors": [
+          "status is not VERIFIED"
+        ],
+        "general_success": false
+      }
+    },
+    {
+      "name": "wrong witness",
+      "expected": "INVALID",
+      "actual": {
+        "decision": "INVALID",
+        "errors": [
+          "witness is not a preimage of the full MD5 digest"
+        ],
+        "general_success": false
+      }
+    },
+    {
+      "name": "truncated digest",
+      "expected": "INVALID",
+      "actual": {
+        "decision": "INVALID",
+        "errors": [
+          "invalid full digest or message encoding"
+        ],
+        "general_success": false
+      }
+    },
+    {
+      "name": "wrong length",
+      "expected": "INVALID",
+      "actual": {
+        "decision": "INVALID",
+        "errors": [
+          "witness outside the declared byte length"
+        ],
+        "general_success": false
+      }
+    },
+    {
+      "name": "wrong numeric domain",
+      "expected": "INVALID",
+      "actual": {
+        "decision": "INVALID",
+        "errors": [
+          "witness outside the declared integer domain"
+        ],
+        "general_success": false
+      }
+    },
+    {
+      "name": "unaccounted preprocessing",
+      "expected": "WITNESS_ONLY",
+      "actual": {
+        "decision": "WITNESS_ONLY",
+        "errors": [
+          "total omits declared work"
+        ],
+        "general_success": false
+      }
+    },
+    {
+      "name": "unfair stop criterion",
+      "expected": "WITNESS_ONLY",
+      "actual": {
+        "decision": "WITNESS_ONLY",
+        "errors": [
+          "baseline stopping rule differs"
+        ],
+        "general_success": false
+      }
+    },
+    {
+      "name": "missing stop criterion on both sides",
+      "expected": "WITNESS_ONLY",
+      "actual": {
+        "decision": "WITNESS_ONLY",
+        "errors": [
+          "missing or unsupported stopping rule"
+        ],
+        "general_success": false
+      }
+    },
+    {
+      "name": "wrong baseline target",
+      "expected": "WITNESS_ONLY",
+      "actual": {
+        "decision": "WITNESS_ONLY",
+        "errors": [
+          "baseline target differs"
+        ],
+        "general_success": false
+      }
+    },
+    {
+      "name": "wrong baseline domain",
+      "expected": "WITNESS_ONLY",
+      "actual": {
+        "decision": "WITNESS_ONLY",
+        "errors": [
+          "baseline domain differs"
+        ],
+        "general_success": false
+      }
+    },
+    {
+      "name": "NaN time",
+      "expected": "WITNESS_ONLY",
+      "actual": {
+        "decision": "WITNESS_ONLY",
+        "errors": [
+          "missing or invalid cost: total_charged_seconds"
+        ],
+        "general_success": false
+      }
+    },
+    {
+      "name": "negative time",
+      "expected": "WITNESS_ONLY",
+      "actual": {
+        "decision": "WITNESS_ONLY",
+        "errors": [
+          "missing or invalid cost: search_seconds"
+        ],
+        "general_success": false
+      }
+    },
+    {
+      "name": "missing memory evidence",
+      "expected": "WITNESS_ONLY",
+      "actual": {
+        "decision": "WITNESS_ONLY",
+        "errors": [
+          "additional evidence required: memory_accounted"
+        ],
+        "general_success": false
+      }
+    },
+    {
+      "name": "training target reused",
+      "expected": "WITNESS_ONLY",
+      "actual": {
+        "decision": "WITNESS_ONLY",
+        "errors": [
+          "additional evidence required: fresh_targets_after_freeze"
+        ],
+        "general_success": false
+      }
+    },
+    {
+      "name": "no independent reproduction",
+      "expected": "WITNESS_ONLY",
+      "actual": {
+        "decision": "WITNESS_ONLY",
+        "errors": [
+          "additional evidence required: independent_reproduction"
+        ],
+        "general_success": false
+      }
+    },
+    {
+      "name": "correct but slower",
+      "expected": "NO_COST_BENEFIT",
+      "actual": {
+        "decision": "NO_COST_BENEFIT",
+        "errors": [],
+        "general_success": false
+      }
+    }
+  ]
+}

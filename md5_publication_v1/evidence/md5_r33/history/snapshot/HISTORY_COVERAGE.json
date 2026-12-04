@@ -1,0 +1,474 @@
+{
+  "date": "2026-12-04",
+  "scope": "Reports R3 through R31 plus two unnumbered numerical annexes; current R32 compared separately",
+  "numbered_reports_read": 29,
+  "unnumbered_reports_read": 2,
+  "all_R3_through_R31_reports_read": true,
+  "all_historical_attachment_contents_read": false,
+  "all_historical_experiments_reproduced": false,
+  "R1_R2": "No report with those labels in the supplied catalog; their existence/content is not inferred.",
+  "identity_incident": "Earlier batched report materialization returned a global mismatch;12 unique reports were nevertheless present locally. Missing generic RAPPORT.md IDs were not substituted or retried. Unique archive/title references were refreshed.",
+  "rows": [
+    {
+      "campaign": "R3",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R3/RAPPORT_R3.md",
+        "sha256": "fc05f00bc00cfb91ad60669f722958f13e8211f2cb5f4ad82da07896a7c31e84",
+        "bytes": 11956,
+        "lines": 199
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "local report already present, identified by its title; no Library transfer receipt assumed",
+      "family": "Exact encoding, arithmetic MD5, primitive synthesis, finite interpolation, linear recurrence and matrix composition",
+      "reported_conclusion": "Exact direct function; stated interpolation/fusion classes fail; no new global simplification"
+    },
+    {
+      "campaign": "R4",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R4/RAPPORT_R4.md",
+        "sha256": "eb7fad6f0bb1c8de0264ea80ebdc81ec9ed33da574db5507758f44dd410628ae",
+        "bytes": 14374,
+        "lines": 244
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "local report already present, identified by its title; no Library transfer receipt assumed",
+      "family": "Two-step additive split, rational interpolation, rank/ANF/OBDD, rotation grammars",
+      "reported_conclusion": "Local identity has no full-hash speed gain; restricted classes excluded; Q2 noninjectivity already witnessed"
+    },
+    {
+      "campaign": "R5",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R5/RAPPORT_R5.md",
+        "sha256": "f72d870c9fe18e17c281ea92978c57373df817cf61628c2561f17c35fa2cf6f7",
+        "bytes": 12614,
+        "lines": 241
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "local report already present, identified by its title; no Library transfer receipt assumed",
+      "family": "Three-step split by noncontiguous character pairs, difference-cardinality certificate",
+      "reported_conclusion": "Three steps reconstructed; four-step additive extension fails; one rotation family excluded; timing gain unconfirmed"
+    },
+    {
+      "campaign": "R6",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R6/RAPPORT_R6.md",
+        "sha256": "3c3eb16048ee3e3bf711eb3e8a0e48461f9b56976158fa33de7c06c6d03f3358",
+        "bytes": 13380,
+        "lines": 152
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "local report already present, identified by its title; no Library transfer receipt assumed",
+      "family": "Low-rank rational interaction factors at step4, global output recurrence, masked synthesis",
+      "reported_conclusion": "Exact local rank7/10 factors; full-hash timings unfavorable; output recurrences fail reserve"
+    },
+    {
+      "campaign": "R7",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R7/RAPPORT_R7.md",
+        "sha256": "3fab12ec10c058b7fef5fd8ddf638d8af82ccbcb809f6e553a68ead801f5367d",
+        "bytes": 11921,
+        "lines": 216
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "local report already present, identified by its title; no Library transfer receipt assumed",
+      "family": "Finite inverse interpolation, inverse steps, H16, direct/inverse/eliminated SMT",
+      "reported_conclusion": "256 prepared inverse pairs; H16 invertible; three tiny full-MD5 targets; no general inverse"
+    },
+    {
+      "campaign": "R8",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R8/RAPPORT_R8.md",
+        "sha256": "3c4eeab3edd4aacca395d27f376d87cb1c42fded25a51af818cc2b4a993c1004",
+        "bytes": 10769,
+        "lines": 195
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "local report already present, identified by its title; no Library transfer receipt assumed",
+      "family": "H21 analytic window, fixed-point and boundary formulations, known suffix elimination",
+      "reported_conclusion": "Reduced H21 success; four tiny standard preimages; exhaustive baseline faster"
+    },
+    {
+      "campaign": "R9",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R9/RAPPORT_R9.md",
+        "sha256": "2648364245ffa0cd04e629103482ae4bb9687fa57aff78bd0a2d76ebcf8f6ac1",
+        "bytes": 11469,
+        "lines": 199
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "local report already present, identified by its title; no Library transfer receipt assumed",
+      "family": "H23/H24 masks, cyclic congruences, reuse CEGAR, carry-save/prefix adders, MILP",
+      "reported_conclusion": "Reduced successes; relaxed models fail full rehash; complete new methods inconclusive"
+    },
+    {
+      "campaign": "R10",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R10/RAPPORT_R10.md",
+        "sha256": "7a5ada5d0c9a8e8bfe287b75bec63582d227eaa9bb806f3771b704b65a0d3311",
+        "bytes": 11898,
+        "lines": 210
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "local report already present, identified by its title; no Library transfer receipt assumed",
+      "family": "Exact cyclic/report equations and translated-rotation root solver",
+      "reported_conclusion": "Local root solver exact with known translations; tiny full-MD5 successes slower than scan"
+    },
+    {
+      "campaign": "R11",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R11/RAPPORT_R11.md",
+        "sha256": "9ebf4c34b08874c8ab4b640fa046a50a4fef0bc5a4407c867e5fc69c86930087",
+        "bytes": 17879,
+        "lines": 145
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "local report already present, identified by its title; no Library transfer receipt assumed",
+      "family": "Common bidirectional word graph and local inverse plugin across seven hashes",
+      "reported_conclusion": "Local integration gains only against generic solver; rotation plugin zero activation in full graphs"
+    },
+    {
+      "campaign": "R12",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R12/RAPPORT_R12.md",
+        "sha256": "f6f36d6bdbbe196e596bab52e3c71645ccb740dbc10f0ccbaaed5fe8b08d50f1",
+        "bytes": 11648,
+        "lines": 212
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "local report already present, identified by its title; no Library transfer receipt assumed",
+      "family": "Symbolic inverse pivots and redundant inverse constraints with unknown boundaries",
+      "reported_conclusion": "Exact symbolic applicability; no confirmed large-domain inversion advantage"
+    },
+    {
+      "campaign": "R13",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R13/RAPPORT_R13.md",
+        "sha256": "9b413331844d2beb3913e55ea926b2e4ba52b39052a4ff4ac5aac995d033887d",
+        "bytes": 13178,
+        "lines": 223
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "local report already present, identified by its title; no Library transfer receipt assumed",
+      "family": "Signed relations, supports, constructive disjunction and conflict minimization",
+      "reported_conclusion": "Conditional pairs excluded after n−1 hypotheses; no scalable benefit"
+    },
+    {
+      "campaign": "R14",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R14/RAPPORT_R14(1).md",
+        "sha256": "8960153600eb9c86ffb2f95519bd13d6bedbfa99fe978a488e071335ea49c654",
+        "bytes": 9316,
+        "lines": 165
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "local report already present, identified by its title; no Library transfer receipt assumed",
+      "family": "General XOR plus exact dense Boolean polynomials and XL contradictions",
+      "reported_conclusion": "1024-message conditional cubes rejected, but cost exceeds enumeration and remains exponential in free bits"
+    },
+    {
+      "campaign": "R15",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R15/RAPPORT_R15.md",
+        "sha256": "9406feb2a81b6e93a48211c5b6abc6542ae40defb672c79996f666be50df4887",
+        "bytes": 10637,
+        "lines": 181
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "fresh title lookup and official materialization; selected original-thread report",
+      "family": "Shared XOR/AND circuit, bounded cuts, UNSAT core generalization",
+      "reported_conclusion": "Sparse representation; one cube grows16→256 after120 hypotheses; no cost gain"
+    },
+    {
+      "campaign": "R16",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R16_from_archive/RAPPORT.md",
+        "sha256": "01b6b915d7877e5e32c703130c48db9dd4dc05f3f0297f21551b34cf151616e8",
+        "bytes": 8413,
+        "lines": 161
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "report extracted from freshly resolved uniquely named archive",
+      "family": "Implicit sparse high-degree relations and repeatedly fitted local binary Jacobian",
+      "reported_conclusion": "Declared supports full rank; synthetic inverse controls pass; no full-hash preimages"
+    },
+    {
+      "campaign": "R17",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R17_from_archive/RAPPORT.md",
+        "sha256": "e35c7ef53447ae09b594086def893ca2cd48ec41a58c65aa097c7cdead330cea",
+        "bytes": 11437,
+        "lines": 111
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "report extracted from freshly resolved uniquely named archive",
+      "family": "Learned affine output coordinates, triangular inversion, component-degree certificates",
+      "reported_conclusion": "Constructed triangular controls invert; stated affine classes excluded for hashes"
+    },
+    {
+      "campaign": "R18",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R18_from_archive/RAPPORT.md",
+        "sha256": "e45dbc0c2d12323f3a8f8dac58067d999842a8d08cf994950a81aadfbaa0cec8",
+        "bytes": 10532,
+        "lines": 190
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "report extracted from freshly resolved uniquely named archive",
+      "family": "Mixed input-output bilinear/quadratic equations and nonlinear coordinate maps",
+      "reported_conclusion": "Finite-field inverse control learned; named MD5/SHA supports full rank; no hash inverse learned"
+    },
+    {
+      "campaign": "R19",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R19_from_archive/RAPPORT.md",
+        "sha256": "c1a371fafdd161ccaa21379ca00b4e161f30339b01f8b883c8b8e20f551ed8ee",
+        "bytes": 10742,
+        "lines": 117
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "report extracted from freshly resolved uniquely named archive",
+      "family": "Target-dependent orbit recurrences, shared and per-bit quadratic recurrences",
+      "reported_conclusion": "Constructed periodic controls invert; no MD5/SHA preimages; finite prefix fit is not global law"
+    },
+    {
+      "campaign": "R20",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R20_from_archive/RAPPORT.md",
+        "sha256": "8bcfab310107e4e25ce27e5cfaafe1beab8b9f0739b158b18460f4eff25202eb",
+        "bytes": 8688,
+        "lines": 155
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "report extracted from freshly resolved uniquely named archive",
+      "family": "Compact multivalued inverse of two translated rotations",
+      "reported_conclusion": "Arithmetic progressions compress huge root sets; full MD5 coupling remains unresolved"
+    },
+    {
+      "campaign": "R21",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R21_from_archive/RAPPORT.md",
+        "sha256": "cb059ef15b5be53502e3776243f4f9c7b22a69b8989789d34ca02c85f8b68f05",
+        "bytes": 7594,
+        "lines": 129
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "report extracted from freshly resolved uniquely named archive",
+      "family": "Repeated exact boundary projection and Jacobian residual correction",
+      "reported_conclusion": "No large-domain preimages; local projection is not a contraction; two256-choice controls only"
+    },
+    {
+      "campaign": "R22",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R22_from_archive/RAPPORT.md",
+        "sha256": "945784e54825e2ee238bb41c264d241f2bafa43d08877cffb9b51b9faf481739",
+        "bytes": 12674,
+        "lines": 130
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "report extracted from freshly resolved uniquely named archive",
+      "family": "Analytic H31 separation, published MITM components and masked carry compatibility",
+      "reported_conclusion": "Real reduced-domain elimination32bits; fixed-IV full MD5 not solved"
+    },
+    {
+      "campaign": "R23",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R23_from_archive/RAPPORT.md",
+        "sha256": "1534b6b767fbbf16674ae19e5efb7c79f6a3c1fdef8cc0f82fd65fdb31ead047",
+        "bytes": 8851,
+        "lines": 87
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "report extracted from freshly resolved uniquely named archive",
+      "family": "Common affine and selected quadratic separator keys at every cut",
+      "reported_conclusion": "Specified templates/classes excluded exactly; no general separation impossibility"
+    },
+    {
+      "campaign": "R24",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R24_from_archive/RAPPORT.md",
+        "sha256": "5c95f27062b75a7e17821db45dfef3964295f5e97150197164a90a5180baf7f1",
+        "bytes": 11225,
+        "lines": 132
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "report extracted from freshly resolved uniquely named archive",
+      "family": "1000-bit arithmetic, chained-block segmentation, parallelism and Walsh models",
+      "reported_conclusion": "Local large-word inverse; blocks stay coupled; no predictive/full-hash inverse from partial spectrum"
+    },
+    {
+      "campaign": "R25",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R25_from_archive/RAPPORT.md",
+        "sha256": "952661eaef5968a727ada22d8f5ef79e54b9314b2a6f103e53c18e9557d3b02e",
+        "bytes": 9633,
+        "lines": 168
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "report extracted from freshly resolved uniquely named archive",
+      "family": "Loopy factor messages and exact local region joins up to6bits",
+      "reported_conclusion": "Marginals fail to carry useful target information; no large-domain preimage; small exact contractions already tried"
+    },
+    {
+      "campaign": "R26",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R26_from_archive/RAPPORT.md",
+        "sha256": "c66e70fb8e2d3097be1702377f8a9d2d688de7e2699b056e8b3c919ea0fc7b41",
+        "bytes": 9817,
+        "lines": 99
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "report extracted from freshly resolved uniquely named archive",
+      "family": "Single-input exact zero equation after state elimination and digest refinement",
+      "reported_conclusion": "Exact equation, including multiblock; only three one-byte targets solved; no gain"
+    },
+    {
+      "campaign": "R27",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R27_from_archive/RAPPORT.md",
+        "sha256": "aa62406c89b8abacfc4e5d3e4e3bc3fa2e580817179f58f36efd2d7304e988d9",
+        "bytes": 8305,
+        "lines": 146
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "report extracted from freshly resolved uniquely named archive",
+      "family": "SAT translation, join cut choice and2/4-bit input partitions",
+      "reported_conclusion": "No reusable advantage; small backdoor condition formulated but not found"
+    },
+    {
+      "campaign": "R28",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R28_from_archive/RAPPORT_R28.md",
+        "sha256": "7221bd5861ca52174cd91b83c7b2803ef006a0b244437a36fb13ac5bb760fa7e",
+        "bytes": 8044,
+        "lines": 146
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "report extracted from freshly resolved uniquely named archive",
+      "family": "Uniform/adaptive input-bit affine backdoor certificates",
+      "reported_conclusion": "MD5 bounds127of128 and999of1000 within precise linearization class; no inverse-hardness theorem"
+    },
+    {
+      "campaign": "R29",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/R29/RAPPORT_R29.md",
+        "sha256": "d8dd9c98eb24fa61c60a1738a223b3e0911cfe973199c8c22aebebe0101c7adf",
+        "bytes": 9854,
+        "lines": 178
+      },
+      "review_status": "REPORT_AND_LOCAL_PROOF_READ",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "fresh title lookup and official materialization; selected original-thread report",
+      "family": "Exact Boolean existential projection with coefficient solvability/resultants",
+      "reported_conclusion": "All selected MD5 pivots unit-coefficient; general nonunit case inactive; no benefit over substitution"
+    },
+    {
+      "campaign": "R30",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r30/RAPPORT_R30.txt",
+        "sha256": "3648ff77a5e457d0ca36d9921573aeee51c30852622eda1fde9e301628a6cf31",
+        "bytes": 13944,
+        "lines": 233
+      },
+      "review_status": "REPORT_AND_SELECTED_CODE_READ",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "local complete campaign dossier",
+      "family": "Backward-derived early rejection at Q43 and fair native benchmark",
+      "reported_conclusion": "Reported1.422 median constant speedup; candidate exponent unchanged; full32 scan remains enumeration"
+    },
+    {
+      "campaign": "R31",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r31/BILAN_R31.txt",
+        "sha256": "ed549860543c9c2cb6c3e76fa49c1c70f1d4d2666f02376619cc64d88df76c02",
+        "bytes": 12696,
+        "lines": 225
+      },
+      "review_status": "REPORT_AND_SELECTED_CODE_READ",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "local complete campaign dossier",
+      "family": "Residual separation certificates, naive2-adic lifting, exact SMT variants",
+      "reported_conclusion": "Scoped exclusions and invalid naive lifting; seven searches unknown; smaller SAT encoding did not solve"
+    },
+    {
+      "campaign": "MD5_NUMERIQUE",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/MD5_NUMERIQUE/RAPPORT.md",
+        "sha256": "85f4639cb3b8fa4236bb4b17f06cb9e8cc1d23ffbe9fdacdf5abd83ec2b4ec51",
+        "bytes": 4805,
+        "lines": 99
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "Report from fresh uniquely named archive; these are unnumbered November4/5 annexes, not assumed R1/R2"
+    },
+    {
+      "campaign": "MD5_FONCTION_GLOBALE_VERIFIEE",
+      "source": {
+        "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/MD5_FONCTION_GLOBALE_VERIFIEE/RAPPORT.md",
+        "sha256": "4d62bb657d76e66e3afa560ab69480559f35b364fc45cdc21724d8f622dd0e3b",
+        "bytes": 4257,
+        "lines": 91
+      },
+      "review_status": "REPORT_ONLY",
+      "historical_results_reproduced_in_this_review": false,
+      "provenance": "Report from fresh uniquely named archive; these are unnumbered November4/5 annexes, not assumed R1/R2"
+    }
+  ],
+  "current_R32_reviewed": [
+    {
+      "path": "/workspace/scratch/c17db004cd0b/md5_r32/coordinates/PROOF_AND_RESULT.md",
+      "sha256": "745e75cdc3b72cc04e6d3cf36bbcbb3f0c2e6bf34c19ea652dd4c0a3f13e5e48",
+      "bytes": 8407,
+      "lines": 85
+    },
+    {
+      "path": "/workspace/scratch/c17db004cd0b/md5_r32/zeros/PREUVE_UNITES.md",
+      "sha256": "255d9cd96970b36902de886b0762be0a2938cf4fba427c3a2eb38d443baad663",
+      "bytes": 8790,
+      "lines": 122
+    }
+  ],
+  "current_new_scope_probe": {
+    "path": "/workspace/scratch/c17db004cd0b/md5_r32/history/width_probe/SUMMARY.json",
+    "sha256": "d320133b21b7177a0dc7bcc4eb63a8ab516e76b4af91b0e8ad33aab74f30eb71",
+    "bytes": 2852,
+    "lines": 102
+  },
+  "current_probe_preimage_searches": 0,
+  "R25_source_reused_for_current_probe": {
+    "compilation": "four-byte full-MD5 factor graph",
+    "source_code_inspected": [
+      "src/model.py",
+      "src/regions.py"
+    ],
+    "quick_controls": "three hashlib traces and 38,868 factor memberships",
+    "historical_R25_campaign_rerun": false
+  },
+  "important_rediscovery": "Q2 noninjectivity was already reported in R4 section7; R32 corrected to call its Q2 witness a recheck."
+}

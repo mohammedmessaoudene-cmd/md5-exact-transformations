@@ -1,0 +1,93 @@
+R33 — CONTRAT DE PREUVE ET DE COÛT POUR LES SUPPORTS EXACTS
+
+Le rôle de ce texte est de définir ce que la nouvelle expérience doit démontrer.
+Il ne revendique aucune préimage MD5 ni aucune accélération avant les reçus.
+
+1. Relation globale et réduction exacte
+
+Chaque facteur est une relation finie R_i sur un sous-ensemble de variables
+booléennes. Les solutions sont les affectations satisfaisant simultanément tous
+les facteurs, les domaines et les 128 bits du digest. Les occurrences répétées du
+message ne sont pas indépendantes : elles utilisent les mêmes variables.
+
+Éliminer z signifie joindre tous les facteurs qui mentionnent z, puis projeter
+existentiellement z. Si F = H(u,w) AND R(u,z), avec z absent de H, alors
+
+    EXISTS z F = H(u,w) AND [R(u,0) OR R(u,1)].
+
+Les choix de z conservés permettent de reconstruire les solutions dans l'ordre
+inverse. Cette preuve concerne la relation entière : conserver quelques lignes
+du support après une interruption ne produit pas une projection exacte.
+Une opération incomplète doit être annulée ou conservée comme calcul inachevé,
+sans supprimer des possibilités du problème courant.
+
+2. Propagation locale et satisfaisabilité globale
+
+Une valeur absente de toutes les lignes admissibles d'un facteur conjonctif peut
+être retirée du domaine de la variable. Aucune solution globale ne la contient.
+Le point fixe de cette propagation n'est cependant pas une preuve de solution.
+Par exemple, x=y, y=z et x différent de z sont localement compatibles avec les
+domaines {0,1} mais globalement contradictoires. Un solveur doit distinguer cette
+absence de conclusion d'un témoin complet effectivement reconstruit.
+
+La propagation des constantes et du suffixe connu doit être comparée aux
+réductions analytiques déjà obtenues en R30. Retrouver ces réductions dans un
+nouvel encodage n'est pas un nouveau bénéfice de préimage.
+
+3. Affinité exacte et enveloppe affine
+
+Pour un support non vide R, fixer r0 dans R et former V, l'espace vectoriel engendré
+par les différences r XOR r0. On a R inclus dans r0+V. Si R est un ensemble de
+lignes distinctes, il est exactement affine si et seulement si |R|=2^dim(V).
+Dans ce cas seulement, son système complet d'équations linéaires peut remplacer R.
+
+Sinon, ses équations affines sont des conséquences utiles mais ne représentent
+pas toutes les contraintes. Les retenir en supprimant R serait une relaxation.
+Une substitution doit aussi transporter les contraintes non linéaires restantes,
+les domaines et les règles de reconstruction. Le coût de ce transport compte.
+
+4. Comptabilité d'une jointure creuse
+
+Pour deux supports A et B partageant les variables T, grouper les lignes selon leur
+clé T donne un travail de combinaison proportionnel à
+
+    somme_sur_les_cles_t |A_t| * |B_t|,
+
+en plus de la construction des index, de la manipulation des tuples et de la
+déduplication. Ce nombre peut être grand même lorsque la projection finale est
+petite. Compter uniquement le nombre de lignes finales ne mesure donc pas le coût.
+Une jointure n'est pas « gratuite » parce qu'elle est exécutée dans une table
+de hachage. Les limites sur les lignes essayées et les lignes stockées restent
+distinctes. Un dépassement est un résultat de ressources, pas une contradiction.
+
+5. Niveaux de résultat distincts
+
+ENCODAGE_EXACT : les opérations et relations sont correctes.
+SIMPLIFICATION_EXACTE : une relation équivalente plus compacte est obtenue.
+PREIMAGE_RESTREINTE : le solveur produit un message validé dans un domaine déclaré.
+BENEFICE_MESURE : cette tâche est accomplie à un coût total favorable contre une
+référence pertinente, avec confirmation indépendante.
+SUCCES_GENERAL : la méthode et son coût praticable sont étayés au-delà de ces
+cas restreints, sans données cachées ni hypothèse non démontrée.
+
+Le niveau supérieur n'est pas déduit automatiquement du précédent. Le nombre
+de variables internes supprimées n'est pas le nombre de bits d'entrée obtenus.
+Le nombre de branches ou de lignes éliminées n'est pas une économie réelle
+si le coût de démontrer leur exclusion dépasse leur traitement direct.
+
+6. Sources et provenance
+
+Spécification primaire : R. Rivest, RFC 1321, The MD5 Message-Digest Algorithm,
+https://www.rfc-editor.org/rfc/rfc1321.html. La spécification sert à vérifier
+les opérations, le padding, l'IV et le format du digest, pas à reprendre comme
+actualité ses anciennes conjectures de sécurité.
+
+Cadre classique de comparaison : R. Dechter, Bucket elimination: A unifying
+framework for reasoning, Artificial Intelligence 113 (1999), 41–85,
+https://ics.uci.edu/~dechter/publications/r76A.pdf. L'élimination de variables
+est un cadre classique dont le coût dépend de la structure et de l'ordre ;
+son utilisation ne constitue pas à elle seule une nouveauté cryptographique.
+
+Les identités booléennes et les distinctions de ce contrat sont explicitées
+pour la présente réalisation. La correction de son code et de ses reçus requiert
+encore les contrôles indépendants définis dans les prompts.

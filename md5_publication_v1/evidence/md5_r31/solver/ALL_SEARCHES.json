@@ -1,0 +1,64 @@
+{
+  "searches": [
+    {
+      "record": "pilot16_boundary46.json",
+      "mode": "boundary46",
+      "bits": 16,
+      "status": "UNKNOWN",
+      "seconds": 30.12620005200006,
+      "attempts": 1
+    },
+    {
+      "record": "pilot16_filter43.json",
+      "mode": "filter43",
+      "bits": 16,
+      "status": "UNKNOWN",
+      "seconds": 30.093576600000233,
+      "attempts": 1
+    },
+    {
+      "record": "pilot16_full64.json",
+      "mode": "full64",
+      "bits": 16,
+      "status": "UNKNOWN",
+      "seconds": 30.23053071000004,
+      "attempts": 1
+    },
+    {
+      "record": "confirm24_boundary46.json",
+      "mode": "boundary46",
+      "bits": 24,
+      "status": "UNKNOWN",
+      "seconds": 60.124529320999955,
+      "attempts": 1
+    },
+    {
+      "record": "confirm32_boundary46.json",
+      "mode": "boundary46",
+      "bits": 32,
+      "status": "UNKNOWN",
+      "seconds": 60.11229706999984,
+      "attempts": 1
+    },
+    {
+      "record": "adaptive_pilot16.json",
+      "mode": "boundary46",
+      "bits": 16,
+      "status": "UNKNOWN",
+      "seconds": 30.01608877100034,
+      "attempts": 1
+    },
+    {
+      "record": "adaptive32.json",
+      "mode": "boundary46",
+      "bits": 32,
+      "status": "UNKNOWN",
+      "seconds": 60.01666956000008,
+      "attempts": 1
+    }
+  ],
+  "completed_searches": 7,
+  "distinct_targets": 4,
+  "all_unknown": true,
+  "summed_wall_seconds": 300.71989208400055
+}

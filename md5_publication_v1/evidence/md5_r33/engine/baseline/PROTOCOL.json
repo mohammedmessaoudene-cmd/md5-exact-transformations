@@ -1,0 +1,41 @@
+{
+  "protocol_id": "r33-supports-pilot-v1",
+  "campaign_status_at_write": "before all control and MD5 campaign runs",
+  "question": "Can target-aware exact propagation, binary parity substitution, and sparse bucket joins complete four-byte MD5 inversion within the frozen resource allowances?",
+  "input": {
+    "length_bytes": 4,
+    "variable_bits": 32,
+    "target_bits": 128,
+    "md5_steps": 64,
+    "schedule_m0_steps_one_based": [1, 20, 42, 49],
+    "encoding": "uint32 little-endian",
+    "sources": "Two independent random four-byte messages generate targets after freeze. Only digest strings are provided to solver child processes. Original messages are retained separately for post-run audit. This is logical separation, not external blinding."
+  },
+  "control": {
+    "description": "Two nonlinear five-variable factors sharing one pivot. Explicitly eliminate that pivot first. The resulting joint scope has nine variables. Exhaust all 512 full valuations and 256 frontier valuations, verify exact projection, recover a full valid root, and check an exact contradiction and a resource stop.",
+    "run_before_md5": true
+  },
+  "pilot": {
+    "fresh_targets": 2,
+    "configurations_per_target": 1,
+    "factorization": "R25 Boolean network with R32 word layout, same M0 variable shared at all four uses, and all 64 steps including feed-forward.",
+    "propagation": "Exact support-based unary domain propagation to fixpoint; remove fixed columns; detect exact two-variable equality or negation factors; substitute and repeat. General affine substitution is outside this pilot.",
+    "order": "Minimum current primal degree; ties by ascending bit variable ID. Join starts at smallest support; next factor minimizes rows times two to the number of current columns absent from the factor, ties by scope width then lexicographic scope.",
+    "first_stop": "Keep the exact diagnostic of the first failed allocation, operation debit, or deadline. A computed but unmaterialized exact join cardinality is reported as such. Incomplete projections are never installed. Any timeout or budget stop is UNKNOWN.",
+    "r30_comparator": "Separately compute and check the target-derived Q46…Q64 words against available root propagation, using the public padding and steps 50…64. R30 descriptive comparison only unless a complete MD5 preimage is reconstructed.",
+    "limits": {
+      "internal_seconds_per_configuration": 15,
+      "hard_subprocess_seconds_per_configuration": 20,
+      "address_space_bytes_per_configuration": 536870912,
+      "max_rows_per_relation": 131072,
+      "max_accounted_resident_support_entries": 800000,
+      "max_charged_work_units": 28000000
+    }
+  },
+  "success_criteria": {
+    "correctness": "Exhaustive control matches, reconstruction satisfies all original factors and target domains, and a reconstructed MD5 candidate rehashes to the entire target independently. A known-existing pilot target cannot be UNSAT.",
+    "diagnostic": "Record original and reduced scopes, fixed bits by role, indexed row scans, exact pair counts including refused joins whose exact count completed, materialized support rows, projection work, wall time, and peak RSS. Root support shrinkage and degree comparisons alone remain simplification diagnostics.",
+    "gain": "Require a complete and independently validated MD5 preimage plus lower elapsed end-to-end time than R30 for the same four-byte target and stopping objective, then freeze before testing independent confirmation. A budget stop, partial contraction, or internal-variable reduction cannot qualify."
+  },
+  "followup": "At most one separately predeclared diagnostic adaptation, retaining the first receipt and requiring a concrete measured obstacle. No renewed portfolio, budget-only increase, or unrecorded exploratory target."
+}

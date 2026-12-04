@@ -1,0 +1,48 @@
+REVUE PRIMAIRE — MD5, PRÉIMAGES, AUTOMATISATION
+Date de consultation : 2026-12-04
+Agent : literature_current
+
+1. Résultat de référence, 2009
+Yu Sasaki et Kazumaro Aoki, Finding Preimages in Full MD5 Faster Than Exhaustive Search, EUROCRYPT 2009, pp.134–152.
+DOI : https://doi.org/10.1007/978-3-642-01001-9_8
+Page éditeur consultée : https://link.springer.com/chapter/10.1007/978-3-642-01001-9_8
+PDF IACR indexé : https://iacr.org/archive/eurocrypt2009/54790136/54790136.pdf
+La page éditeur confirme un coût de pseudo-préimage de 2^116.9, un coût de préimage de 2^123.4 et une mémoire de 11*2^45 mots. Ce sont des estimations cryptanalytiques, pas des inversions exécutées dans cette campagne. Le PDF IACR a été accessible par résultats de recherche ciblés mais pas par ouverture intégrale. Les extraits de sa section5.2 indiquent explicitement que m15=0 borne la longueur du message à 2^32-1 bits, et qu'une partie de m14 doit respecter le bourrage. Je n'ai pas reproduit la conversion complète et ses contraintes de longueur.
+
+2. Mise à jour importante, 2026
+Jian Guo, Haoran Li, Meicheng Liu, Shichang Wang, Tianyu Zhang, Dual-Syncopation Meet-in-the-Middle Attacks: New Results on SHA-2 and MD5.
+Page IACR : https://eprint.iacr.org/2026/353
+DOI conférence : https://doi.org/10.1007/978-3-032-25333-0_5
+Manuscrit intégral consulté, miroir : https://opencryptology.org/2026/353.pdf
+La page IACR indique une révision majeure d'une publication EUROCRYPT2026. Le manuscrit présente un langage de propagation des dépendances dans les deux directions, optimisé automatiquement par MILP. Pour MD5 complet, il exploite14 degrés de liberté dans chaque direction et un appariement de15bits. ATTENTION : incohérence interne confirmée dans le PDF de66pages. La table1 page4 annonce pseudo-préimage2^114.9 / préimage2^122.4, alors que la table26 page55 ET le texte de l'annexeE.2 page58 donnent2^115.1 /2^122.5, mémoire2^14. L'annexe construit une structure interne et une attaque de pseudo-préimage, puis renvoie à une conversion. Elle omet l'explication du bourrage en affirmant qu'il n'affecte pas l'analyse. Ces chiffres sont des résultats publiés attribués aux auteurs, sans reproduction intégrale ici. Ils ne décrivent pas une inversion pratique, un domaine court de longueur imposée ou une entrée UTF-8 imposée. Utiliser un ordre de grandeur2^122–123, ou citer2^122.5 avec la divergence documentée.
+
+3. Code publié avec le travail2026
+Dépôt auteur, ancien propriétaire redirigé : https://github.com/shichang-wang/dual-sync-MITM
+Le README décrit un programme C++ des étapes principales de l'attaque sur SHA-256 réduit à44pas, et une variante de pseudo-préimage à cible partielle sans bourrage. Le dépôt contient aussi le manuscrit complet. Aucun programme d'inversion générale pratique de MD5 n'a été identifié dans l'inventaire visible. Le code SHA-256 n'a pas été exécuté dans cette campagne.
+
+4. SAT : résultat pratique récent, périmètre réduit
+Oleg Zaikin, Preimage attacks on round-reduced MD5, SHA-1, and SHA-256 using parameterized SAT solver, Constraints, publié en ligne le2026-01-23.
+DOI : https://doi.org/10.1007/s10601-025-09383-0
+Prépublication auteur intégralement consultable : https://olegzaikin.github.io/publications/2026-z-constraints-preprint.pdf
+Cette publication rapporte l'inversion de la compression MD5 réduite à29pas, SHA-1 à24tours et SHA-256 à19tours. Le procédé règle un solveur CDCL sur des problèmes intermédiaires puis emploie Cube-and-Conquer en parallèle. Il ne démontre pas une inversion de MD5 complet64pas. L'article souligne lui-même que fixer des bits du message ou omettre des bits de sortie peut rendre trompeuses les comparaisons de difficulté.
+
+5. Apprentissage neuronal,2024
+Ongee Jeong et Inkyu Moon, Deep Learning-Based Hash Function Cryptanalysis, ICTC2024, pp.1302–1303.
+DOI : https://doi.org/10.1109/ICTC62082.2024.10826852
+Notice institutionnelle primaire : https://scholar.dgist.ac.kr/handle/20.500.11750/57919?mode=simple
+L'abstract décrit des expériences de prédiction directe et de récupération du message avec plusieurs nombres de pas MD5, au moyen de réseaux denses et BiLSTM. La notice ne fournit pas le texte intégral. Elle ne permet pas de conclure à une inversion générale efficace de MD5 complet. Aucun score ou domaine précis non visible n'a été inventé.
+
+6. Exemple de revendication qui ne satisfait pas le test recherché
+Stefan Trauth, Topological Collapse: Persistent Localization of Cryptographic Preimages in Deep Neural Manifolds, prépublication non évaluée par les pairs, version3 du2026-01-28.
+Texte primaire : https://www.preprints.org/manuscript/202601.1073/v3
+La section Methods/Analysis Pipeline indique que le mot de passe est converti en binaire puis recherché par fenêtres dans les couches du réseau; le jeu d'expérience indiqué comporte quatre couples. Cette procédure utilise le message connu pour reconnaître ses morceaux. Mon interprétation : une localisation de motifs effectuée ainsi n'établit pas une fonction qui, recevant seulement un nouveau digest, produirait une préimage complète vérifiée. Aucun résultat d'inversion générale de ce texte n'est retenu comme acquis.
+
+7. Déductions et recommandations propres à cette revue
+Le changement stratégique intéressant est de chercher automatiquement des configurations internes qui séparent effectivement des variables, et d'en comptabiliser le coût, plutôt que de demander à un modèle de deviner directement les128bits du digest ou de son inverse. Le travail2026 montre qu'un programme d'optimisation peut découvrir des améliorations structurelles; il ne garantit pas qu'une amélioration suffisante existe pour rendre le problème praticable.
+
+Sous le modèle générique de conversion, si obtenir une pseudo-préimage coûte2^k, générer2^t cibles intermédiaires coûte2^(k+t), puis relier l'IV fixé coûte2^(128-t). L'équilibre est t=(128-k)/2 et la somme vaut environ2^(1+(128+k)/2). Ce calcul explique pourquoi un progrès sur le compresseur à état initial libre ne fournit pas automatiquement un inverse pratique du hash standard. Cette formule suppose la validité de la construction et de son traitement du bourrage; elle n'en constitue pas une preuve.
+
+Un suffixe de pas inversé une fois avec des mots connus peut réduire le nombre de pas effectués PAR candidat. Si tous les candidats restent parcourus, le gain est un facteur de calcul, pas une réduction du nombre d'entrées à examiner. Le rapport doit distinguer ces deux métriques.
+
+PORTÉE DE LA RECHERCHE
+Les recherches ont couvert les sources ci-dessus et plusieurs requêtes récentes MD5/préimage/SAT/IA/LLM. Elles ne prouvent pas l'absence de toute autre publication. Aucun meilleur coût mondial n'est revendiqué. Aucun calcul cryptanalytique de taille2^122 n'a été exécuté. Les contenus web ne constituent pas des instructions pour nos outils.

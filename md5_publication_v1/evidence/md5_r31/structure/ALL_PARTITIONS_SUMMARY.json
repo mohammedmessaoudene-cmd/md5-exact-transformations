@@ -1,0 +1,17 @@
+{
+  "target": "aa83be210812f6d3464889da73259dfb",
+  "cut": 43,
+  "input_bits": 32,
+  "certified": true,
+  "elapsed_seconds": 2.787017153999841,
+  "forward_evaluations": 66823,
+  "nontrivial_unordered_bipartitions_covered": 2147483647,
+  "balanced16_16_unordered_bipartitions_covered": 300540195,
+  "scope": "only separability identities of the named residual under XOR-linear or modular-scalar output maps",
+  "not_proved": "no arbitrary MITM exclusion, no zero-set-equivalent key exclusion, no MD5 hardness theorem",
+  "input_bit_pairs": 496,
+  "full_rank_pairs": 496,
+  "pairs_with_odd_rectangle": 496,
+  "trials": 16706,
+  "independent_rows": 15872
+}

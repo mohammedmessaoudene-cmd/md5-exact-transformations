@@ -1,0 +1,16 @@
+{
+  "audit/soundness_checks.py": "35a467fd639eeae9e589650a86200e9d427a3075291c80e019530f9a505085aa",
+  "audit/synthetic_cert_checks.py": "f4b28694ab6b1541fdd5f7322272dcfeec7a1d9a4c7fd8c8be117fc1de070c74",
+  "engine/affine.py": "29fcdd23b377c5913aa2a12224145f4e4de56a282beb4c9f5e0736a3e2cb43fe",
+  "engine/control.py": "ce740f1782e6f3c71eebe35f6737ce84d383a7d44ff60925cec1e2f23a008585",
+  "engine/run.py": "0c554b9693654262da282d480ea42ab2b192b625f288a302bc8148fae0dd2332",
+  "reference/r30/src/engine.py": "b7bbb3a3602760a47555e41733e9add8ea3878b2e6b2bd7e0f21e6cd0205f1a1",
+  "reference/r30/src/md5_model.py": "94b803d6528882e7597be5da16ed12742af5938aa26975ea913da1851a7b8252",
+  "reference/r33/exact.py": "6fde887902c96eb17197765e62d068dcb1bf1fef94ba06ac79b4e3af72f378e2",
+  "reference/r33/reference/bitnetwork.py": "46384b7beab1ffa4f5e1e1a3d73383176e7a2b141bb7f1cda5e1b98611a10958",
+  "reference/r33/reference/hash_models.py": "6e4cd04dcecc56e0692ed91971fa06ad44de7732b972983f8572b4948d93b259",
+  "reference/r33/reference/md5_math.py": "c2aa215e5a121907319243d701b3ba79642e07e49aac28c61bd92a8844b45b7f",
+  "reference/r33/reference/r30_md5_model.py": "94b803d6528882e7597be5da16ed12742af5938aa26975ea913da1851a7b8252",
+  "reference/r33/reference/wordgraph.py": "46ada9396685c806285c6b2b1c8303ae89ffcf160f5f0589cf8cd17285052a69",
+  "reference/r33/run.py": "52eadfa4339e77ed825cc2031997f655b7b16e736f3adb302dfa741f87ecb598"
+}

@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "checked_orders": [
+    {
+      "order": "creation",
+      "simulated_pivots": 33,
+      "dense_assignments_count": 2043904,
+      "next_dense_assignments": 8388608,
+      "status": "STOP_FRONTIER"
+    },
+    {
+      "order": "reverse",
+      "simulated_pivots": 17,
+      "dense_assignments_count": 1048568,
+      "next_dense_assignments": 1048576,
+      "status": "STOP_FRONTIER"
+    },
+    {
+      "order": "min_degree",
+      "simulated_pivots": 9918,
+      "dense_assignments_count": 4189824,
+      "next_dense_assignments": 8192,
+      "status": "STOP_DENSE_STATE_BUDGET"
+    }
+  ],
+  "single_scope_extension_checked": [
+    {
+      "order": "creation",
+      "simulated_pivots": 41,
+      "next_frontier_bits": 66,
+      "next_dense_joint_bits": 67,
+      "initial_prefix_reproduced": true
+    },
+    {
+      "order": "reverse",
+      "simulated_pivots": 188,
+      "next_frontier_bits": 65,
+      "next_dense_joint_bits": 66,
+      "initial_prefix_reproduced": true
+    },
+    {
+      "order": "min_degree",
+      "simulated_pivots": 14929,
+      "next_frontier_bits": 65,
+      "next_dense_joint_bits": 66,
+      "initial_prefix_reproduced": true
+    }
+  ],
+  "old_target_factor_membership_checks": 12956,
+  "old_target_fixed_assignments_checked": 130,
+  "known_R30_witness_replayed_only": true,
+  "scope_limits": [
+    "Simulated pivots do not count actual support contractions or input candidates eliminated.",
+    "The frontier and cumulative-assignment thresholds are implementation budgets.",
+    "The observed heuristic widths are not lower bounds on optimum treewidth.",
+    "Dense assignment counts omit factor multiplicities and are not CPU measurements.",
+    "Target bit values do not influence this scope-only fill simulation after the fixed variables are removed.",
+    "Sparse supports, additional propagation, different factorizations and other orders remain outside the conclusion.",
+    "The extension observes growth above 64 frontier bits for these orders only; its huge assignment counts were never enumerated."
+  ],
+  "new_preimage_searches": 0,
+  "general_success": false,
+  "sha256": {
+    "history/width_probe/SUMMARY.json": "d320133b21b7177a0dc7bcc4eb63a8ab516e76b4af91b0e8ad33aab74f30eb71",
+    "history/width_probe/scope_probe.py": "f07b49b4d393992eb7f224b73e4a846b34c177380086a1906ffc08afc1be3562",
+    "history/width_probe/R25/src/model.py": "e5c257bfe0657fe598b816143f07371d14727d0f38c40a2c413b38e10a248d98",
+    "history/width_probe_extension/SUMMARY.json": "510892c263703728360315996deb27a9e3c7e641d6ea93dee7a1d7bb3ce9ffac",
+    "history/width_probe_extension/extend_scopes.py": "9de39ef90d54ce5fb7c108d541167e9ec632eb325aafbd1e77d8e48216a01f07",
+    "NEXT_CRITICAL_EXPERIMENT.txt": "6eb3054b879fd29932a588ba91f453364e9a8b48f522f60dbb69ef82fb6eeedc"
+  }
+}

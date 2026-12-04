@@ -1,0 +1,159 @@
+[
+  {
+    "campaign": 17,
+    "archive": "refreshed/MD5_COORDONNEES_R17.zip",
+    "archive_sha256": "f93553ec4d50f23da6a66d624e6fbc77feb0b33189de6aa0df171cb2a7a9de90",
+    "member": "MD5_COORDONNEES_R17/RAPPORT.md",
+    "report": "R17_from_archive/RAPPORT.md",
+    "report_sha256": "e35c7ef53447ae09b594086def893ca2cd48ec41a58c65aa097c7cdead330cea",
+    "report_bytes": 11437,
+    "code_reproduced_in_this_audit": false
+  },
+  {
+    "campaign": 26,
+    "archive": "refreshed/MD5_ELIMINATION_R26.zip",
+    "archive_sha256": "1b71d3f99a813c8cdef3a939087ccc0559f26a84bab1bebe45e8b54c259b7073",
+    "member": "MD5_ELIMINATION_R26/RAPPORT.md",
+    "report": "R26_from_archive/RAPPORT.md",
+    "report_sha256": "c66e70fb8e2d3097be1702377f8a9d2d688de7e2699b056e8b3c919ea0fc7b41",
+    "report_bytes": 9817,
+    "code_reproduced_in_this_audit": false
+  },
+  {
+    "campaign": 19,
+    "archive": "refreshed/MD5_ORBITES_R19.zip",
+    "archive_sha256": "33e038c335fc4b88ee42791efb8c876baba43629060e655de71973a3b1ac38fa",
+    "member": "MD5_ORBITES_R19/RAPPORT.md",
+    "report": "R19_from_archive/RAPPORT.md",
+    "report_sha256": "c1a371fafdd161ccaa21379ca00b4e161f30339b01f8b883c8b8e20f551ed8ee",
+    "report_bytes": 10742,
+    "code_reproduced_in_this_audit": false
+  },
+  {
+    "campaign": 20,
+    "archive": "refreshed/MD5_R20_INVERSES_COMPACTS.zip",
+    "archive_sha256": "c5d66c50ec780c38fa7ae58abac52e754eba47c82a2c3e3ecb58be53d9874b8e",
+    "member": "MD5_R20_INVERSES_COMPACTS/RAPPORT.md",
+    "report": "R20_from_archive/RAPPORT.md",
+    "report_sha256": "8bcfab310107e4e25ce27e5cfaafe1beab8b9f0739b158b18460f4eff25202eb",
+    "report_bytes": 8688,
+    "code_reproduced_in_this_audit": false
+  },
+  {
+    "campaign": 21,
+    "archive": "refreshed/MD5_R21_COMPATIBILITE.zip",
+    "archive_sha256": "6d267a5d0a6a46c43b9d5859f121aeec3c19bc494b841bc446a7614168d58a3f",
+    "member": "MD5_R21_COMPATIBILITE/RAPPORT.md",
+    "report": "R21_from_archive/RAPPORT.md",
+    "report_sha256": "cb059ef15b5be53502e3776243f4f9c7b22a69b8989789d34ca02c85f8b68f05",
+    "report_bytes": 7594,
+    "code_reproduced_in_this_audit": false
+  },
+  {
+    "campaign": 22,
+    "archive": "refreshed/MD5_R22_SEPARATION.zip",
+    "archive_sha256": "cb1cdf74de75d2ad4326ed0c7c8ca85a64a3976a5f3ebdea4c940f45d232c341",
+    "member": "MD5_R22_SEPARATION/RAPPORT.md",
+    "report": "R22_from_archive/RAPPORT.md",
+    "report_sha256": "945784e54825e2ee238bb41c264d241f2bafa43d08877cffb9b51b9faf481739",
+    "report_bytes": 12674,
+    "code_reproduced_in_this_audit": false
+  },
+  {
+    "campaign": 23,
+    "archive": "refreshed/MD5_R23_JONCTIONS.zip",
+    "archive_sha256": "f6160aa5be7dd061f9a4c3fed70f3c40740b5b5cfa1ec250ac6fe6fef9b45325",
+    "member": "MD5_R23_JONCTIONS/RAPPORT.md",
+    "report": "R23_from_archive/RAPPORT.md",
+    "report_sha256": "1534b6b767fbbf16674ae19e5efb7c79f6a3c1fdef8cc0f82fd65fdb31ead047",
+    "report_bytes": 8851,
+    "code_reproduced_in_this_audit": false
+  },
+  {
+    "campaign": 25,
+    "archive": "refreshed/MD5_R25_MESSAGES_BIDIRECTIONNELS.zip",
+    "archive_sha256": "9f7d04b31cd719044225cb9073b010d7f72b0fad3f0494c84e89af5eb20c1c9e",
+    "member": "MD5_R25_MESSAGES_BIDIRECTIONNELS/RAPPORT.md",
+    "report": "R25_from_archive/RAPPORT.md",
+    "report_sha256": "952661eaef5968a727ada22d8f5ef79e54b9314b2a6f103e53c18e9557d3b02e",
+    "report_bytes": 9633,
+    "code_reproduced_in_this_audit": false
+  },
+  {
+    "campaign": 27,
+    "archive": "refreshed/MD5_R27_COUT_CONTROLE.zip",
+    "archive_sha256": "581c5305f86640475e21b3c73a6ec7f27e1d8938dfc88a7e47a0932e6b641047",
+    "member": "MD5_R27_COUT_CONTROLE/RAPPORT.md",
+    "report": "R27_from_archive/RAPPORT.md",
+    "report_sha256": "aa62406c89b8abacfc4e5d3e4e3bc3fa2e580817179f58f36efd2d7304e988d9",
+    "report_bytes": 8305,
+    "code_reproduced_in_this_audit": false
+  },
+  {
+    "campaign": 28,
+    "archive": "refreshed/MD5_R28_STRUCTURE_VERIFIABLE.zip",
+    "archive_sha256": "b5b00de323e25c100637ada1b88ef891a38a642c71f26d9025e2c39b9c34986d",
+    "member": "MD5_R28_STRUCTURE_VERIFIABLE/RAPPORT_R28.md",
+    "report": "R28_from_archive/RAPPORT_R28.md",
+    "report_sha256": "7221bd5861ca52174cd91b83c7b2803ef006a0b244437a36fb13ac5bb760fa7e",
+    "report_bytes": 8044,
+    "code_reproduced_in_this_audit": false
+  },
+  {
+    "campaign": 18,
+    "archive": "refreshed/MD5_RELATIONS_R18.zip",
+    "archive_sha256": "95b4011595eac509109bc262ad2caf1f30d4ea52a361c096eb25c6cf62f1c52d",
+    "member": "MD5_RELATIONS_R18/RAPPORT.md",
+    "report": "R18_from_archive/RAPPORT.md",
+    "report_sha256": "e45dbc0c2d12323f3a8f8dac58067d999842a8d08cf994950a81aadfbaa0cec8",
+    "report_bytes": 10532,
+    "code_reproduced_in_this_audit": false
+  },
+  {
+    "campaign": 16,
+    "archive": "refreshed/MD5_RELATION_GLOBALE_R16.zip",
+    "archive_sha256": "11f0d9047fe5d43a5c940fc9e89782ea6cef61973c4a8228095c0c1976365062",
+    "member": "MD5_RELATION_GLOBALE_R16/RAPPORT.md",
+    "report": "R16_from_archive/RAPPORT.md",
+    "report_sha256": "01b6b915d7877e5e32c703130c48db9dd4dc05f3f0297f21551b34cf151616e8",
+    "report_bytes": 8413,
+    "code_reproduced_in_this_audit": false
+  },
+  {
+    "campaign": 24,
+    "archive": "refreshed/MD5_SEGMENTATION_SIGNAL_R24.zip",
+    "archive_sha256": "c7cf7751697272bb71b122d751227dc5d932e075597e49cdb68fd882d7aadb01",
+    "member": "MD5_SEGMENTATION_SIGNAL_R24/RAPPORT.md",
+    "report": "R24_from_archive/RAPPORT.md",
+    "report_sha256": "5c95f27062b75a7e17821db45dfef3964295f5e97150197164a90a5180baf7f1",
+    "report_bytes": 11225,
+    "code_reproduced_in_this_audit": false
+  },
+  {
+    "campaign": 15,
+    "report": "R15/RAPPORT_R15.md",
+    "report_sha256": "9406feb2a81b6e93a48211c5b6abc6542ae40defb672c79996f666be50df4887",
+    "source_title": "RAPPORT_R15(1).md",
+    "source_library_id": "libfile_38262a43e6188191a3c911cbfe01c3ab",
+    "source_file_id": "file_00000000d9ac821084ae41d2630e66d2",
+    "code_reproduced_in_this_audit": false
+  },
+  {
+    "campaign": "MD5_NUMERIQUE",
+    "archive": "refreshed/MD5_NUMERIQUE.zip",
+    "archive_sha256": "2199ea04c202f54f6e1276be30ef7ea979577dfb166dd8885f4a2bc997276c59",
+    "member": "MD5_NUMERIQUE/RAPPORT.md",
+    "report": "MD5_NUMERIQUE/RAPPORT.md",
+    "report_sha256": "85f4639cb3b8fa4236bb4b17f06cb9e8cc1d23ffbe9fdacdf5abd83ec2b4ec51",
+    "code_reproduced_in_this_audit": false
+  },
+  {
+    "campaign": "MD5_FONCTION_GLOBALE_VERIFIEE",
+    "archive": "refreshed/MD5_FONCTION_GLOBALE_VERIFIEE.zip",
+    "archive_sha256": "a5cb84017a0113509bdaf27a0fe8bd8ff42e0ec4f0791baef06a66c80d6a13f1",
+    "member": "MD5_FONCTION_GLOBALE_VERIFIEE/RAPPORT.md",
+    "report": "MD5_FONCTION_GLOBALE_VERIFIEE/RAPPORT.md",
+    "report_sha256": "4d62bb657d76e66e3afa560ab69480559f35b364fc45cdc21724d8f622dd0e3b",
+    "code_reproduced_in_this_audit": false
+  }
+]

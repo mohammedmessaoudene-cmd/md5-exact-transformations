@@ -1,0 +1,34 @@
+\section{Artifact and Reproducibility}\label{sec:reproducibility}
+The companion package separates the manuscript, derived tables and
+figures, preserved experiment evidence, and review records. Original
+scientific receipts are copied without modification and identified by a
+provenance manifest. Compiled libraries, caches, and selected operational
+automation files are excluded. Historical campaign manifests describe the
+original campaign packages; the publication manifest identifies the
+curated release.
+
+The analysis script reconstructs the manuscript tables from the raw
+receipts. It preserves the target as the experimental unit in R30, and
+keeps the two native references visible in R35. The claim ledger maps
+reported quantities to source paths and transformations. A separate
+verification script checks the evidence inventory and selected algebraic
+controls without rerunning the entire 32-bit timing experiment.
+
+Reproduction is offered in layers. The first rebuilds tables, figures, and
+the PDF from archived evidence. The second reruns selected correctness
+checks and one preserved propagation case in a temporary directory.
+The third allows a reader to rerun the original benchmark programs with
+their declared budgets. Fresh timings are expected to depend on the
+hardware and load; they must not overwrite the archived measurements.
+
+The release includes the LaTeX sources, a versioned bibliography, build
+instructions, and draft citation and deposition metadata. No DOI, public
+repository address, or acceptance status is invented. The manuscript
+uses IEEEtran for typesetting~\cite{shell2015ieeetran}, which does not imply IEEE
+endorsement or publication. The artifact's provenance and review logs
+are intended to make the study inspectable; they do not replace external
+assessment of its scientific contribution. In the terminology used by ACM's
+artifact policy, internal repeatability is distinct from results reproduced
+by another team~\cite{acm2020artifacts}. This package claims neither an
+external reproduction nor an awarded artifact badge.
+

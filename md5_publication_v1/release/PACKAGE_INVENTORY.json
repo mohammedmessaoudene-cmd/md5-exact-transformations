@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "archive_root": "md5_publication_v1",
+  "payload_files_excluding_manifest_and_inventory": 555,
+  "payload_bytes_excluding_manifest_and_inventory": 30806314,
+  "preserved_evidence_files": 434,
+  "paper_sha256": "eb652f106cf9fc298cf172d92303506b524c9c06d0217dae505598244ee9f340",
+  "excluded": [
+    "build/",
+    "__pycache__/",
+    ".pytest_cache/",
+    ".git/",
+    ".venv/",
+    "*.pyc",
+    "*.pyo",
+    "*.o",
+    "*.so"
+  ],
+  "meaning": "Integrity inventory; not a certificate of scientific truth."
+}

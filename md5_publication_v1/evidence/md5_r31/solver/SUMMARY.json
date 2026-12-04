@@ -1,0 +1,134 @@
+{
+  "records": [
+    {
+      "target_hex": "5c26b43793dc76093184300ae91c5e4c",
+      "input_bits": 16,
+      "input_bytes": 4,
+      "mode": "full64",
+      "budget_seconds": 30,
+      "prep_seconds": 0.04815442199969766,
+      "total_seconds": 30.23053071000004,
+      "status": "UNKNOWN",
+      "reason": "timeout",
+      "x": null,
+      "attempts": [
+        {
+          "status": "UNKNOWN",
+          "solver_seconds": 30.18216410900004,
+          "statistics": "(:max-memory              420.55\n :memory                  108.30\n :num-allocs              26757538542.00\n :rlimit-count            55072513\n :sat-backjumps           977\n :sat-conflicts           977\n :sat-decisions           3030\n :sat-del-clause          806433\n :sat-elim-bool-vars-res  164282\n :sat-elim-clauses        1367\n :sat-elim-literals       16236\n :sat-minimized-lits      357317\n :sat-mk-clause-2ary      469108\n :sat-mk-clause-3ary      205996\n :sat-mk-clause-nary      1311891\n :sat-mk-var              316221\n :sat-probing-assigned    50\n :sat-propagations-2ary   12097069\n :sat-propagations-nary   35097612\n :sat-restarts            80\n :sat-scc-elim-vars       217\n :sat-subs-resolution     14817\n :sat-subs-resolution-dyn 294\n :sat-subsumed            166338\n :sat-units               153\n :solve-eqs-elim-vars     64\n :solve-eqs-steps         2218\n :time                    30.18)",
+          "reason": "timeout"
+        }
+      ],
+      "smt_sha256": "586b89bd1c544e3cb7952af2ba5cc9ac781457fed8f504b800e0f9165e6291db",
+      "smt_bytes": 11355,
+      "z3_version": "4.13.3.0",
+      "enumeration_loop": false,
+      "label": "pilot16"
+    },
+    {
+      "target_hex": "5c26b43793dc76093184300ae91c5e4c",
+      "input_bits": 16,
+      "input_bytes": 4,
+      "mode": "boundary46",
+      "budget_seconds": 30,
+      "prep_seconds": 0.0019440440000835224,
+      "total_seconds": 30.12620005200006,
+      "status": "UNKNOWN",
+      "reason": "timeout",
+      "x": null,
+      "attempts": [
+        {
+          "status": "UNKNOWN",
+          "solver_seconds": 30.12407698900006,
+          "statistics": "(:max-memory              420.55\n :memory                  58.82\n :num-allocs              63288498268.00\n :rlimit-count            75213675\n :sat-backjumps           2358\n :sat-conflicts           2358\n :sat-decisions           4536\n :sat-del-clause          412914\n :sat-elim-bool-vars-res  83335\n :sat-elim-clauses        1287\n :sat-elim-literals       3565\n :sat-minimized-lits      945211\n :sat-mk-clause-2ary      239470\n :sat-mk-clause-3ary      104650\n :sat-mk-clause-nary      669437\n :sat-mk-var              161759\n :sat-probing-assigned    134\n :sat-propagations-2ary   18401111\n :sat-propagations-nary   52301926\n :sat-restarts            103\n :sat-scc-elim-vars       135\n :sat-subs-resolution     2344\n :sat-subs-resolution-dyn 743\n :sat-subsumed            88873\n :sat-units               169\n :solve-eqs-elim-vars     46\n :solve-eqs-steps         1787\n :time                    30.12)",
+          "reason": "timeout"
+        }
+      ],
+      "smt_sha256": "c282993eaa0dacb562a5c0d195a7fe8c63cdf5a762ef191dd6134d520dc6617b",
+      "smt_bytes": 8558,
+      "z3_version": "4.13.3.0",
+      "enumeration_loop": false,
+      "label": "pilot16"
+    },
+    {
+      "target_hex": "5c26b43793dc76093184300ae91c5e4c",
+      "input_bits": 16,
+      "input_bytes": 4,
+      "mode": "filter43",
+      "budget_seconds": 30,
+      "prep_seconds": 0.001683000999946671,
+      "total_seconds": 30.093576600000233,
+      "status": "UNKNOWN",
+      "reason": "timeout",
+      "x": null,
+      "attempts": [
+        {
+          "status": "UNKNOWN",
+          "solver_seconds": 30.09172031700018,
+          "statistics": "(:max-memory              420.55\n :memory                  57.08\n :num-allocs              106999709576.00\n :rlimit-count            93898660\n :sat-backjumps           15402\n :sat-conflicts           15402\n :sat-decisions           23835\n :sat-del-clause          362838\n :sat-elim-bool-vars-res  73226\n :sat-elim-clauses        838\n :sat-elim-literals       1878\n :sat-minimized-lits      1048943\n :sat-mk-clause-2ary      210278\n :sat-mk-clause-3ary      93541\n :sat-mk-clause-nary      600601\n :sat-mk-var              142179\n :sat-probing-assigned    62\n :sat-propagations-2ary   24611861\n :sat-propagations-nary   68081173\n :sat-restarts            1862\n :sat-scc-elim-vars       32\n :sat-subs-resolution     995\n :sat-subs-resolution-dyn 5734\n :sat-subsumed            79290\n :sat-units               76\n :solve-eqs-elim-vars     43\n :solve-eqs-steps         1742\n :time                    30.09)",
+          "reason": "timeout"
+        }
+      ],
+      "smt_sha256": "bb161d5cd27b40d7ff82c258321c770a34747cceb3a5c68c15f287620b93c38a",
+      "smt_bytes": 7886,
+      "z3_version": "4.13.3.0",
+      "enumeration_loop": false,
+      "label": "pilot16"
+    },
+    {
+      "target_hex": "08df05b4532bb0f4ce70b5423be1ed73",
+      "input_bits": 24,
+      "input_bytes": 4,
+      "mode": "boundary46",
+      "budget_seconds": 60,
+      "prep_seconds": 0.0017517050000606105,
+      "total_seconds": 60.124529320999955,
+      "status": "UNKNOWN",
+      "reason": "timeout",
+      "x": null,
+      "attempts": [
+        {
+          "status": "UNKNOWN",
+          "solver_seconds": 60.1225834830002,
+          "statistics": "(:max-memory              420.55\n :memory                  59.06\n :num-allocs              172471536730.00\n :rlimit-count            145592948\n :sat-backjumps           5092\n :sat-conflicts           5092\n :sat-decisions           10266\n :sat-del-clause          428644\n :sat-elim-bool-vars-res  87688\n :sat-elim-clauses        175\n :sat-elim-literals       7971\n :sat-minimized-lits      1978079\n :sat-mk-clause-2ary      243846\n :sat-mk-clause-3ary      116975\n :sat-mk-clause-nary      687164\n :sat-mk-var              165010\n :sat-probing-assigned    29\n :sat-propagations-2ary   32404520\n :sat-propagations-nary   108940579\n :sat-restarts            296\n :sat-scc-elim-vars       135\n :sat-subs-resolution     7806\n :sat-subs-resolution-dyn 2009\n :sat-subsumed            93985\n :sat-units               43\n :solve-eqs-elim-vars     46\n :solve-eqs-steps         1787\n :time                    60.12)",
+          "reason": "timeout"
+        }
+      ],
+      "smt_sha256": "2a7be90d3a16e69effba861652576d00a9c2c680ad4952d23e25dc8332eac92a",
+      "smt_bytes": 8551,
+      "z3_version": "4.13.3.0",
+      "enumeration_loop": false,
+      "label": "confirm24"
+    },
+    {
+      "target_hex": "55339f9736bff4ac35250327e215773a",
+      "input_bits": 32,
+      "input_bytes": 4,
+      "mode": "boundary46",
+      "budget_seconds": 60,
+      "prep_seconds": 0.0019506849998833786,
+      "total_seconds": 60.11229706999984,
+      "status": "UNKNOWN",
+      "reason": "timeout",
+      "x": null,
+      "attempts": [
+        {
+          "status": "UNKNOWN",
+          "solver_seconds": 60.1099291280002,
+          "statistics": "(:max-memory              420.55\n :memory                  59.33\n :num-allocs              258458362417.00\n :rlimit-count            160028975\n :sat-backjumps           6575\n :sat-conflicts           6575\n :sat-decisions           13475\n :sat-del-clause          426777\n :sat-elim-bool-vars-res  86261\n :sat-elim-clauses        48\n :sat-elim-literals       1224\n :sat-minimized-lits      1885368\n :sat-mk-clause-2ary      248134\n :sat-mk-clause-3ary      107790\n :sat-mk-clause-nary      699171\n :sat-mk-var              167881\n :sat-probing-assigned    9\n :sat-propagations-2ary   40041707\n :sat-propagations-nary   115981668\n :sat-restarts            442\n :sat-scc-elim-binary     1\n :sat-scc-elim-vars       135\n :sat-subs-resolution     1176\n :sat-subs-resolution-dyn 3394\n :sat-subsumed            92486\n :sat-units               13\n :solve-eqs-elim-vars     46\n :solve-eqs-steps         1785\n :time                    60.11)",
+          "reason": "timeout"
+        }
+      ],
+      "smt_sha256": "47c158eb426d67bab32c60e47d99bc731ccde0d5b1a9eed00090b112caa53427",
+      "smt_bytes": 8411,
+      "z3_version": "4.13.3.0",
+      "enumeration_loop": false,
+      "label": "confirm32"
+    }
+  ],
+  "selected_mode": "boundary46",
+  "elapsed_seconds": 210.7033437770001,
+  "verified_preimages": 0,
+  "general_inverse_found": false,
+  "interpretation": "No conclusion of hardness from UNKNOWN. Solver statistics count internal decisions, not enumerated complete inputs."
+}

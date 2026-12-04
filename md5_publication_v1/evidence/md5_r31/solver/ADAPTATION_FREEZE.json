@@ -1,0 +1,16 @@
+{
+  "old_vars": 161759,
+  "new_vars": 25236,
+  "fresh32_activated": true,
+  "source_sha256": {
+    "run_tactic.py": "eeea2d1a4a2c0183c7fa29b7f052216ebaa2436c5d741c5af6cf5d3932450e6d",
+    "adaptation.py": "41235521d11ff33068bd74a83e69fe4e5a206067e33e77579aa6c2def6091cea",
+    "run_case.py": "21bd74aff1fb9cd541317800a95f623b20d874ff3b634287ae04003a7d8a1920",
+    "campaign.py": "ea1c390bc95fdd2e1f299aa9e65f99500b09380d9aad195bb2abf7fd5c7c3a3d",
+    "audit_models.py": "f9d0de8b38ebaf6a1f8e36f0e7a61fc24cd66b02e19b7b0718ff14af2d56931a",
+    "tactic_solver.py": "5bf2ca4e96028d36b5fbdaf0e611848aa6f9469ddaffb3b732063e77ea8b0b4d",
+    "queries.py": "a500b4e873004229025a67ab39b44eafad7e699c0d803b38dea53dc2b608064e",
+    "native_z3.py": "3762dcda533b5797a5292f86f0eb7612508773eb34027ad11432f181bad2ef59"
+  },
+  "time_unix": 1796345435.7693639
+}

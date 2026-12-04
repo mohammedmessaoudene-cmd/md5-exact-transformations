@@ -1,0 +1,157 @@
+{
+  "status": "PASS",
+  "known_witness_and_wrong_target_checks": 18,
+  "checks": [
+    {
+      "bits": 16,
+      "mode": "full64",
+      "known_x": 7318,
+      "target": "68955c389f2cdf3ccfec8294bb57ded6",
+      "expected": "SAT",
+      "obtained": "SAT"
+    },
+    {
+      "bits": 16,
+      "mode": "full64",
+      "known_x": 7318,
+      "target": "69955c389f2cdf3ccfec8294bb57ded6",
+      "expected": "UNSAT",
+      "obtained": "UNSAT"
+    },
+    {
+      "bits": 16,
+      "mode": "boundary46",
+      "known_x": 7318,
+      "target": "68955c389f2cdf3ccfec8294bb57ded6",
+      "expected": "SAT",
+      "obtained": "SAT"
+    },
+    {
+      "bits": 16,
+      "mode": "boundary46",
+      "known_x": 7318,
+      "target": "69955c389f2cdf3ccfec8294bb57ded6",
+      "expected": "UNSAT",
+      "obtained": "UNSAT"
+    },
+    {
+      "bits": 16,
+      "mode": "filter43",
+      "known_x": 7318,
+      "target": "68955c389f2cdf3ccfec8294bb57ded6",
+      "expected": "SAT",
+      "obtained": "SAT"
+    },
+    {
+      "bits": 16,
+      "mode": "filter43",
+      "known_x": 7318,
+      "target": "69955c389f2cdf3ccfec8294bb57ded6",
+      "expected": "UNSAT",
+      "obtained": "UNSAT"
+    },
+    {
+      "bits": 24,
+      "mode": "full64",
+      "known_x": 12220021,
+      "target": "89b46b5b6d5c120ce645175528a67bc5",
+      "expected": "SAT",
+      "obtained": "SAT"
+    },
+    {
+      "bits": 24,
+      "mode": "full64",
+      "known_x": 12220021,
+      "target": "88b46b5b6d5c120ce645175528a67bc5",
+      "expected": "UNSAT",
+      "obtained": "UNSAT"
+    },
+    {
+      "bits": 24,
+      "mode": "boundary46",
+      "known_x": 12220021,
+      "target": "89b46b5b6d5c120ce645175528a67bc5",
+      "expected": "SAT",
+      "obtained": "SAT"
+    },
+    {
+      "bits": 24,
+      "mode": "boundary46",
+      "known_x": 12220021,
+      "target": "88b46b5b6d5c120ce645175528a67bc5",
+      "expected": "UNSAT",
+      "obtained": "UNSAT"
+    },
+    {
+      "bits": 24,
+      "mode": "filter43",
+      "known_x": 12220021,
+      "target": "89b46b5b6d5c120ce645175528a67bc5",
+      "expected": "SAT",
+      "obtained": "SAT"
+    },
+    {
+      "bits": 24,
+      "mode": "filter43",
+      "known_x": 12220021,
+      "target": "88b46b5b6d5c120ce645175528a67bc5",
+      "expected": "UNSAT",
+      "obtained": "UNSAT"
+    },
+    {
+      "bits": 32,
+      "mode": "full64",
+      "known_x": 2117497818,
+      "target": "111a8b92b3f1050fa20c021860ea132c",
+      "expected": "SAT",
+      "obtained": "SAT"
+    },
+    {
+      "bits": 32,
+      "mode": "full64",
+      "known_x": 2117497818,
+      "target": "101a8b92b3f1050fa20c021860ea132c",
+      "expected": "UNSAT",
+      "obtained": "UNSAT"
+    },
+    {
+      "bits": 32,
+      "mode": "boundary46",
+      "known_x": 2117497818,
+      "target": "111a8b92b3f1050fa20c021860ea132c",
+      "expected": "SAT",
+      "obtained": "SAT"
+    },
+    {
+      "bits": 32,
+      "mode": "boundary46",
+      "known_x": 2117497818,
+      "target": "101a8b92b3f1050fa20c021860ea132c",
+      "expected": "UNSAT",
+      "obtained": "UNSAT"
+    },
+    {
+      "bits": 32,
+      "mode": "filter43",
+      "known_x": 2117497818,
+      "target": "111a8b92b3f1050fa20c021860ea132c",
+      "expected": "SAT",
+      "obtained": "SAT"
+    },
+    {
+      "bits": 32,
+      "mode": "filter43",
+      "known_x": 2117497818,
+      "target": "101a8b92b3f1050fa20c021860ea132c",
+      "expected": "UNSAT",
+      "obtained": "UNSAT"
+    }
+  ],
+  "model_blocking_control": {
+    "first": 7,
+    "second": 8199,
+    "distinct": true
+  },
+  "elapsed_seconds": 0.14648440800010576,
+  "not_inversion_experiments": true
+}

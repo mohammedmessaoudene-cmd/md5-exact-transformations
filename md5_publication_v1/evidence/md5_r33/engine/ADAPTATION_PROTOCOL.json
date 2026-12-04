@@ -1,0 +1,20 @@
+{
+  "adaptation_id": "r33-affine-witness-storage-v1",
+  "frozen_before_execution": true,
+  "trigger": "Both pilot targets stopped at 800000 accounted resident entries; reconstruction tables account for roughly 399000 entries each.",
+  "change": "Fit an exact GF(2) affine expression only to each completed Choice table. If all its supported rows agree, retain mask and constant in place of its dictionary. Do not modify projected factors. If inconsistent, retain the full dictionary.",
+  "proof_requirement": "Reverse contraction guarantees a supported frontier valuation. Agreement of the compressed expression on every supported row suffices to preserve valid reconstruction. Equality outside that support is neither required nor claimed.",
+  "work_accounting": "Charge scans, row widths and Gaussian XOR widths in the existing work-unit system. Charge reconstruction mask evaluation. The cap counts support entries plus witness dictionary entries, or two stored integers for a compressed witness; it is not a byte estimate. Peak RSS and 512MiB address-space ceiling remain recorded.",
+  "unchanged_limits": {
+    "internal_seconds_per_configuration": 15,
+    "hard_subprocess_seconds_per_configuration": 20,
+    "address_space_bytes_per_configuration": 536870912,
+    "max_rows_per_relation": 131072,
+    "max_accounted_resident_support_entries": 800000,
+    "max_charged_work_units": 28000000
+  },
+  "targets": "The same two pilot targets; exploratory adaptation, not independent confirmation.",
+  "additional_configurations": 2,
+  "baseline_snapshot": "baseline/",
+  "success": "A smaller trace is only a storage improvement. Inversion success still requires a completed independently rehashed full 128-bit preimage, and inversion benefit requires the existing R30 comparison. No general success from compression alone."
+}

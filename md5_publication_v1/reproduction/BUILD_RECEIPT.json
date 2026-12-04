@@ -1,0 +1,20 @@
+{
+  "engine": "MiKTeX XeLaTeX and BibTeX",
+  "source_directory": "manuscript",
+  "build_directory": "build/miktex",
+  "commands": [
+    "xelatex -no-shell-escape -disable-installer -interaction=nonstopmode -halt-on-error -output-directory=<build_directory> main.tex",
+    "bibtex main (from build directory, BIBINPUTS and BSTINPUTS include manuscript)",
+    "repeat the same xelatex command twice from manuscript"
+  ],
+  "pdf": "MD5_Exact_Transformations_Research_Report.pdf",
+  "sha256": "eb652f106cf9fc298cf172d92303506b524c9c06d0217dae505598244ee9f340",
+  "bytes": 204923,
+  "pages": 11,
+  "extracted_words_pymupdf": 8706,
+  "review_flags": [],
+  "underfull_box_notices": 5,
+  "author_block_checked": true,
+  "mailto_target_checked": true,
+  "external_peer_review": false
+}

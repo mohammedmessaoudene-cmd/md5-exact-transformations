@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "verified_as_of": "2026-12-04",
+  "purpose": "Map claims to literature or local evidence and record the exact inference boundary.",
+  "claims": [
+    {
+      "id": "C01",
+      "claim": "The implemented relation includes full standard MD5 semantics.",
+      "citation_keys": [
+        "rivest1992md5"
+      ],
+      "scope": "Definitions only; mathematical equivalence and implementation checks must be supplied by this project's proofs and receipts.",
+      "local_support": [
+        "evidence/md5_r30/theory/suffix_theory.txt",
+        "evidence/md5_r30/audit/independent_reference_receipt.json"
+      ]
+    },
+    {
+      "id": "C02",
+      "claim": "Collision attacks and preimage attacks address different tasks; a short-domain search is not an unrestricted inversion result.",
+      "citation_keys": [
+        "turner2011md5",
+        "sasaki2009preimages",
+        "guo2026dual"
+      ],
+      "scope": "Use RFC 6151 historically. The finite-domain versus unrestricted distinction follows from the stated experiment domain."
+    },
+    {
+      "id": "C03",
+      "claim": "Sasaki and Aoki provided a historical full-MD5 preimage attack; later full-MD5 improvements exist.",
+      "citation_keys": [
+        "sasaki2009preimages",
+        "guo2026dual"
+      ],
+      "scope": "Never describe 2^123.4 as the current best bound. Attribute, rather than reproduce, external theoretical attack claims."
+    },
+    {
+      "id": "C04",
+      "claim": "The R30 step-43 predicate has an exact source-code antecedent in Hashcat.",
+      "citation_keys": [
+        "hashcat712"
+      ],
+      "scope": "The algebraic correspondence is established by primary source inspection and the mapping document, not by a Hashcat benchmark.",
+      "local_support": [
+        "bibliography/HASHCAT_712_MAPPING.md",
+        "bibliography/HASHCAT_712_SOURCE_VERIFICATION.json"
+      ]
+    },
+    {
+      "id": "C05",
+      "claim": "Cryptographic relations, including hashes, have long been encoded for SAT solving.",
+      "citation_keys": [
+        "massacci2000logical",
+        "jovanovic2005logical",
+        "de2007logical"
+      ],
+      "scope": "Do not conflate the general encoding method with practical unrestricted preimage recovery."
+    },
+    {
+      "id": "C06",
+      "claim": "XOR-aware reasoning and coordinated encoding/solver optimization are established techniques.",
+      "citation_keys": [
+        "soos2009sat",
+        "king2008congruence"
+      ],
+      "scope": "These references give methodological lineage, not evidence that the project's MD5 configuration succeeds."
+    },
+    {
+      "id": "C07",
+      "claim": "A smaller internal formula does not by itself establish a faster solve.",
+      "citation_keys": [
+        "biere2021preprocessing"
+      ],
+      "scope": "The chapter states the distinction explicitly. Timing and decisions for R31 must come from local receipts."
+    },
+    {
+      "id": "C08",
+      "claim": "The symbolic experiment uses Z3.",
+      "citation_keys": [
+        "demoura2008z3"
+      ],
+      "scope": "Record exact implementation version, parameters and timeouts separately; a timeout is not an impossibility result."
+    },
+    {
+      "id": "C09",
+      "claim": "Elimination cost depends on intermediate scopes and induced width.",
+      "citation_keys": [
+        "dechter1999bucket"
+      ],
+      "scope": "A tested ordering is not the optimal ordering. An unfavorable ordering supplies no general lower bound."
+    },
+    {
+      "id": "C10",
+      "claim": "Affine relations and sound abstract fixed-point reasoning predate this project.",
+      "citation_keys": [
+        "karr1976affine",
+        "cousot1977abstract"
+      ],
+      "scope": "Cite general lineage; prove the exact Boolean implementation's soundness independently."
+    },
+    {
+      "id": "C11",
+      "claim": "The affine hull of an explicit Boolean relation yields its strongest affine consequences.",
+      "citation_keys": [
+        "zanuttini2002affine",
+        "henshall2008affine"
+      ],
+      "scope": "An affine relaxation can admit assignments outside the nonlinear relation. Polynomial cost in an explicit table is not a polynomial MD5 inversion algorithm."
+    },
+    {
+      "id": "C12",
+      "claim": "A consistent affine relaxation justifies UNKNOWN, not a full SAT witness.",
+      "citation_keys": [
+        "cousot1977abstract",
+        "zanuttini2002affine"
+      ],
+      "scope": "The one-sided inference follows from the project's soundness invariant; exact nonlinear tables and full digest validation remain relevant.",
+      "local_support": [
+        "evidence/md5_r35/theory/HYPOTHESE_R35.md",
+        "evidence/md5_r35/audit/soundness_checks.py"
+      ]
+    },
+    {
+      "id": "C13",
+      "claim": "The artifact contains internal reruns, independent implementations and software-agent reviews.",
+      "citation_keys": [
+        "acm2020artifacts"
+      ],
+      "scope": "Do not call software agents independent human researchers, claim external replication, or display unawarded ACM badges."
+    },
+    {
+      "id": "C14",
+      "claim": "The manuscript is formatted with IEEEtran.",
+      "citation_keys": [
+        "shell2015ieeetran"
+      ],
+      "scope": "Formatting only. It does not imply acceptance, affiliation, endorsement or journal-specific compliance."
+    },
+    {
+      "id": "C15",
+      "claim": "R30 measured a constant-factor speedup on the declared scalar comparisons.",
+      "citation_keys": [],
+      "scope": "Empirical claim supported by the archived measurements, not by a literature citation. Preserve tested domains, paired-target structure and shared-host limitations.",
+      "local_support": [
+        "evidence/md5_r30/results/confirmation_summary.json",
+        "evidence/md5_r30/results/full32_summary.json"
+      ]
+    },
+    {
+      "id": "C16",
+      "claim": "R31 certificates exclude the stated direct separability classes for the specified residues, targets and partitions.",
+      "citation_keys": [],
+      "scope": "Project-specific finite certificate claim. It excludes neither all equivalent zero-set formulations nor all MITM methods.",
+      "local_support": [
+        "evidence/md5_r31/structure/COMPACT_STAR_CERTIFICATE.json",
+        "evidence/md5_r31/audit/COST_AND_SCOPE.txt"
+      ]
+    },
+    {
+      "id": "C17",
+      "claim": "R35's MD5 trials excluded no input group despite internal propagation.",
+      "citation_keys": [],
+      "scope": "Project-specific result under fixed budgets and one target. The synthetic example is a positive control, not an MD5 speedup.",
+      "local_support": [
+        "evidence/md5_r35/RAPPORT_R35.md",
+        "evidence/md5_r35/engine/receipts/ADAPTATION_SUMMARY.json"
+      ]
+    },
+    {
+      "id": "C18",
+      "claim": "Recent SAT cryptanalysis includes parameterized Cube-and-Conquer results on reduced MD5 compression functions.",
+      "citation_keys": [
+        "zaikin2026preimage"
+      ],
+      "scope": "The reported 29-step compression-function experiment is not directly comparable to complete MD5 restricted to three- or four-byte messages. R31 timeouts cannot exclude this method family."
+    }
+  ]
+}

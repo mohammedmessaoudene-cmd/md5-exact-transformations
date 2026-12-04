@@ -1,0 +1,25 @@
+{
+  "target_hex": "5c26b43793dc76093184300ae91c5e4c",
+  "input_bits": 16,
+  "input_bytes": 4,
+  "mode": "boundary46",
+  "budget_seconds": 30,
+  "prep_seconds": 0.021575934000338748,
+  "total_seconds": 30.01608877100034,
+  "status": "UNKNOWN",
+  "reason": "timeout",
+  "x": null,
+  "attempts": [
+    {
+      "status": "UNKNOWN",
+      "solver_seconds": 29.99438412299969,
+      "statistics": "(:max-memory              50.13\n :memory                  19.21\n :num-allocs              362200688\n :rlimit-count            173559903\n :sat-backjumps           38290\n :sat-conflicts           38290\n :sat-decisions           70123\n :sat-del-clause          66409\n :sat-elim-bool-vars-res  11631\n :sat-elim-clauses        1691\n :sat-elim-literals       3448\n :sat-gc-clause           9808\n :sat-minimized-lits      4628288\n :sat-mk-clause-2ary      39261\n :sat-mk-clause-3ary      20759\n :sat-mk-clause-nary      123606\n :sat-mk-var              25236\n :sat-probing-assigned    116\n :sat-propagations-2ary   41574368\n :sat-propagations-nary   132887712\n :sat-restarts            3570\n :sat-scc-elim-binary     489\n :sat-scc-elim-vars       1793\n :sat-subs-resolution     62\n :sat-subs-resolution-dyn 38434\n :sat-subsumed            12114\n :sat-units               602\n :time                    29.99)",
+      "reason": "timeout"
+    }
+  ],
+  "smt_sha256": "c282993eaa0dacb562a5c0d195a7fe8c63cdf5a762ef191dd6134d520dc6617b",
+  "smt_bytes": 8558,
+  "z3_version": "4.13.3.0",
+  "enumeration_loop": false,
+  "pipeline": "simplify -> bit-blast -> sat"
+}

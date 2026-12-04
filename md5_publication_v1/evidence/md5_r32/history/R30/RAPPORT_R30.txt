@@ -1,0 +1,233 @@
+R30 — CE QUI MANQUE ET CE QUI EST MAINTENANT DÉMONTRÉ
+4 décembre 2026 — recherche pour Mohammed Messaoudene
+
+RÉSULTAT PRINCIPAL
+La méthode générale permettant de retrouver rapidement une entrée à partir d'un
+MD5 arbitraire n'est pas obtenue. Ce qui manque est un moyen de résoudre les
+relations internes ou de générer leurs solutions sans examiner tout le domaine.
+La fonction directe exacte, ses sous-fonctions et plusieurs relations inverses
+locales sont déjà disponibles. Leur existence ne fournit pas ce générateur.
+
+Un bénéfice local concret a toutefois été construit, exécuté et confirmé :
+sur les domaines numériques annoncés, une contrainte obtenue en remontant MD5
+permet de rejeter les candidats plus tôt. Le gain de temps total mesuré sur six
+cibles nouvelles est de 1.369 à 1.459 par rapport au comparateur anticipé 61,
+avec une médiane des six rapports égale à 1.422. Cela correspond à environ
+27.0 à 31.5 % de temps économisé.
+
+L'expérience supplémentaire parcourt effectivement tout le domaine de 32 bits :
+4 294 967 296 valeurs, pour une nouvelle cible. Notre filtre trouve la préimage
+en 59.800 s avec 4 processus ;
+le comparateur 61 effectue le même parcours en 83.902 s.
+Les deux parcourent TOUTES les valeurs, même après la découverte de la préimage.
+L'accélération ne correspond donc pas à une réduction du nombre initial de x.
+Ce n'est pas une revendication de nouveauté, de record ou d'inversion générale.
+
+1. LA PIÈCE EXACTEMENT MANQUANTE
+Une relation telle que R_Y(x)=0 peut être plus économique à tester que MD5(x)=Y.
+Mais, si sa résolution se fait en calculant R_Y(x) pour chacun des 2^n x, le coût
+reste proportionnel à 2^n. La pièce manquante serait un algorithme qui construit
+directement un petit ensemble Gamma(Y), comprenant une préimage lorsqu'elle existe
+dans le domaine visé, à un coût total inférieur à l'examen de tous ces x.
+
+Il faut donc simultanément :
+- une relation exacte avec le MD5 complet, padding et IV compris ;
+- une manière peu coûteuse de produire les solutions candidates ;
+- une vérification 128 bits et un bilan construction+recherche+mémoire+validation.
+Notre nouveau filtre satisfait la première condition et rend la troisième
+mesurable ; il ne satisfait pas la génération rapide générale de la deuxième.
+
+L'idée x→y=f(x) est correcte. Nous avons ici utilisé ses sous-fonctions pour
+obtenir une vraie relation inverse utile. L'étape encore ouverte est algorithmique :
+résoudre cette relation efficacement lorsque beaucoup de bits restent libres.
+
+2. DOMAINE ET CONVENTION
+L'entrée numérique x est encodée en x.to_bytes(L,'little'), sur exactement L octets.
+Le digest complet est un nombre de 128 bits, affiché en hexadécimal. Ce ne sont pas
+les caractères de la notation décimale de x qui sont hachés. Les octets du message
+peuvent être non textuels ; aucune restriction UTF-8 n'est imposée.
+
+La confirmation répétée comprend trois cibles de 3 octets avec 24 bits libres,
+puis trois cibles de 4 octets dont seuls 24 bits sont libres. Dans le second cas,
+l'octet de poids fort est zéro. L'expérience supplémentaire utilise 4 octets et
+les 32 bits libres. Tous ces messages utilisent le vrai MD5 avec son bloc rempli,
+ses 64 mises à jour, son IV standard et ses quatre additions finales.
+
+3. COMMENT L'INVERSE LOCAL DEVIENT UN FILTRE
+Notons Q_i le nouveau mot interne au pas i (numérotation 1..64).
+Une étape s'écrit, modulo 2^32 :
+ Q_i=Q_(i-1)+ROL_s(Q_(i-4)+phi(Q_(i-1),Q_(i-2),Q_(i-3))+M_g+T_i).
+Elle s'inverse exactement sur le plus ancien mot :
+ Q_(i-4)=ROR_s(Q_i-Q_(i-1))-phi(Q_(i-1),Q_(i-2),Q_(i-3))-M_g-T_i.
+
+Pour L<=4, seul M0 varie. Son dernier usage a lieu au pas 49. Les mots des pas 50
+à 64 sont connus grâce à la longueur et au padding. À partir du digest cible Y,
+on soustrait l'IV mot par mot puis on remonte ces 15 pas une fois par cible.
+On obtient q46,q47,q48,q49 sans connaître x.
+
+Le pas 49, où M0 est inconnu, devient :
+             Q45(x)+M0(x)=C49(Y) modulo 2^32.
+ C49=ROR6(q49-q48)-I(q48,q47,q46)-T49.
+Cette relation est exactement le type de combinaison d'inversions locales et
+de relations entre inconnues que demandait le projet. Pour la tester, il suffit
+de calculer Q45 au lieu d'achever les 64 pas pour chaque candidat.
+
+L'adaptation exploite ensuite les XOR du troisième tour :
+ A48=ROR23(q48-q47)-M2-T48 ; B48=q47 xor q46 ;
+ A47=ROR16(q47-q46)-M15-T47.
+ b45=C49-M0 ; b44=A48-(B48 xor b45) ;
+ b43=A47-(q46 xor b45 xor b44).
+Le filtre retenu est Q43(x)=b43(x;Y). Le membre droit coûte 6 opérations de mot,
+en plus du calcul direct jusqu'au pas 43 et de la comparaison.
+La préparation cible est incluse dans les chronométrages.
+
+Ces égalités sont des conditions nécessaires. Chaque survivant est vérifié par
+un calcul MD5 complet et une comparaison des 128 bits. Un simple filtre 32 bits
+n'est jamais accepté comme préimage. Aucun tour du vrai hash n'a été supprimé
+de l'équivalence ; le suffixe a été traité rétrogradement.
+
+4. BOUCLE EXÉCUTÉE ET SOURCES GELÉES
+Trois agents logiciels spécialisés ont travaillé avec le coordinateur : preuve,
+revue de la littérature et audit indépendant. Aucun chercheur humain externe,
+service payant, GPU ou ressource institutionnelle n'a été mobilisé.
+
+La boucle a suivi : reprise R29 → preuve du suffixe → relations 45/44/43 → pilote
+de six variantes → sélection du meilleur coût → gel des sources → nouvelles
+cibles → confirmation → examen 32 bits → audit des reçus.
+
+Le pilote compte 54 scans (3 cibles,6 méthodes,3 répétitions). Les méthodes testées
+sont 64,61,46,45,44,43. Le critère de sélection est la médiane des médianes des
+trois cibles pilotes. Il a retenu 43. La politique et les SHA256 des sources sont
+figés dans results/frozen_policy.json avant la génération des six cibles nouvelles.
+La confirmation comporte 90 scans (6 cibles,3 méthodes,5 répétitions).
+Son résultat n'a pas servi à changer la méthode sélectionnée.
+
+5. MESURES RÉPÉTÉES SUR 24 BITS
+Chaque ligne ci-dessous représente les médianes de 5 parcours exhaustifs de 2^24
+valeurs. Les nombres sont en secondes, préparation et validation des survivants
+incluses. La méthode 61 compare le premier mot final dès qu'il est disponible.
+La méthode 64 est une référence sans filtre anticipé.
+
+confirmation_0_L3_n24: 64=1.389033 s; 61=1.256800 s; 43=0.908468 s; rapport 61/43=1.3834.
+confirmation_1_L3_n24: 64=1.390775 s; 61=1.291357 s; 43=0.899727 s; rapport 61/43=1.4353.
+confirmation_2_L3_n24: 64=1.417909 s; 61=1.268193 s; 43=0.926084 s; rapport 61/43=1.3694.
+confirmation_3_L4_n24: 64=1.431054 s; 61=1.290549 s; 43=0.884485 s; rapport 61/43=1.4591.
+confirmation_4_L4_n24: 64=1.412289 s; 61=1.283998 s; 43=0.909814 s; rapport 61/43=1.4113.
+confirmation_5_L4_n24: 64=1.405142 s; 61=1.275700 s; 43=0.890002 s; rapport 61/43=1.4334.
+
+Les six cibles sont nouvelles et différentes de celles du pilote. Toutes les
+méthodes retrouvent une préimage identique pour chaque cible. Pour chacune des
+six cibles, même le plus lent des cinq essais 43 est plus rapide que le plus
+rapide des cinq essais 61. Les données ne sont pas traitées comme 90 cibles
+indépendantes : ce sont six cibles répétées et comparées.
+
+Les tests sont exécutés sur un hôte partagé, avec le processus séquentiel attaché
+à un CPU. Les noyaux proviennent des mêmes opérations et sont compilés avec les
+mêmes options GCC. La vectorisation est désactivée pour la comparaison scalaire.
+Nous ne comparons pas le temps du C spécialisé à celui d'une boucle Python.
+Le comparateur 61 est une référence optimisée explicite, pas le meilleur moteur
+de recherche connu. Ces chiffres ne démontrent pas une supériorité sur les
+implémentations GPU/SIMD ou d'autres optimisations préexistantes.
+
+6. UNE VÉRITABLE CIBLE SUR LE DOMAINE COMPLET 32 BITS
+Digest cible : 70f63b2fcbb454c2c87bcf42e6f15f4f
+Entier retrouvé : 2219610779
+Octets du message little-endian, en hexadécimal : 9b924c84
+Vérification : hashlib.md5(bytes.fromhex('9b924c84')).hexdigest()
+              == '70f63b2fcbb454c2c87bcf42e6f15f4f'
+
+Méthode 43 : 4294967296 candidats visités ; 2 survivants ;
+2 MD5 complets de validation ; 1 préimage.
+Temps écoulé incluant création/fermeture des processus :
+59.799700 s.
+Somme des durées murales des 16 tâches : 235.728209 s.
+
+Méthode 61 : 4294967296 candidats visités ; 5 survivants ;
+5 MD5 complets de validation ; 1 préimage.
+Temps écoulé : 83.902140 s.
+Somme des durées murales des 16 tâches : 333.176126 s.
+
+Le rapport des temps de cet essai est 1.4031.
+Il n'y a qu'une cible et une exécution par méthode, dans l'ordre 43puis61.
+La preuve comparative principale est donc la série répétée24 bits ; cet essai
+32 bits confirme la portée et donne un chronométrage complémentaire.
+Les sommes de durées des tâches NE sont PAS des mesures de temps CPU.
+Les 16 intervalles publics disjoints couvrent [0,2^32) sans trou ni recouvrement.
+Le programme prépare la cible 16 fois (une par tâche), soit 240 pas inverses pour
+la méthode 43, comptés dans le coût.
+
+7. AUDITS ET INTÉGRITÉ
+Les audits sont séparés des temps de recherche. Ils comprennent :
+- oracle Python indépendant :4096 inversions de pas arbitraires ;2054 concordances
+  MD5/hashlib et relations 45/46 ;8 cibles sur un domaine exhaustif de 4096 valeurs ;
+- audit C :1040 digests comparés à hashlib ;168 contrôles de scans/compteurs ;
+  12 intervalles de frontière, dont la valeur 2^32-1 et la borne finale 2^32 ;
+- audit de théorie :1760 messages (32 par longueur 1..55), frontières et équations
+  affines vérifiées ;128 cas pour les trois expressions43/44/45 ;
+- revue des JSONL, du gel, des SHA256 et des préimages de confirmation.
+
+Les états rétrogrades de l'audit C sont obtenus en inversant littéralement les
+pas, sans appeler les expressions simplifiées testées. Les compteurs de filtre
+et de validations sont contrôlés. Les sources des messages sont séparées du
+moteur. Ce cloisonnement n'est ni un aveugle externe ni une sandbox de sécurité.
+
+La compilation, le développement, la recherche de sources et les audits ne sont
+pas dans le temps par cible : ce sont des coûts de construction de l'outil.
+Le pilote et la confirmation automatisée ont pris 111.571 s
+de temps écoulé dans cette exécution. Les deux parcours32 bits sont séparés.
+Nous ne revendiquons pas un avantage de coût pour une unique utilisation qui
+devrait financer tout ce travail de développement.
+
+8. CE QUI SE PASSE QUAND ON ÉLARGIT LE MESSAGE
+Si tous les octets sont inconnus dans un message d'au plus 55 octets :
+  1..4 octets : dernier pas variable 49 ; filtre frontière 46 ; relation affine 45.
+  5..8 octets : dernier pas variable 56 ; filtre frontière 53 ; relation affine 52.
+  9..36 octets : dernier pas variable 63 ; filtre frontière 60 ; relation affine 59.
+  37..55 octets : dernier pas variable 64 ; filtre frontière 61 ; relation affine 60.
+Ces seuils sont prouvés par l'ordre des mots. Ils ne sont pas des benchmarks
+d'inversion sur ces plus grands domaines. Le suffixe gratuitement préparable
+se raccourcit, puis disparaît.
+
+Pour 1000 bits (125 octets), le MD5 rempli contient trois blocs. Le dernier peut
+être connu, mais son état d'entrée H est inconnu. La sortie vaut H+P_bloc(H),
+mot par mot. Inverser la permutation P_bloc lorsque ses arguments sont connus
+ne résout pas l'équation H+P_bloc(H)=Y. Le gain mesuré ici ne s'étend donc pas
+automatiquement à 1000 bits libres.
+
+9. CE QUE LA LITTÉRATURE 2026 CHANGE DANS L'ORIENTATION
+Le travail de Guo et al., EUROCRYPT 2026/ePrint 2026/353, annonce une amélioration
+théorique sur MD5 complet par une recherche automatisée de configurations
+forward/backward. Son annexe détaillée donne environ 2^122.5 pour une préimage.
+Le tableau initial écrit 2^122.4 ; cette divergence du même manuscrit est signalée.
+Il s'agit d'un résultat attribué aux auteurs, non reproduit dans notre expérience.
+Cette approche transforme des dépendances internes en gain d'exposant, mais le
+coût annoncé reste impraticable. Il ne s'applique pas directement à notre domaine
+de 4 octets ou à une longueur de texte imposée.
+
+À titre d'échelle arithmétique,2^122.5≈7.52×10^36. Même en supposant artificiellement
+10^12 unités de ce coût par seconde, cela représente≈2.38×10^17 années. Ce débit
+est une hypothèse illustrative, pas une mesure de notre matériel.
+
+Les sources primaires et la distinction pseudo-préimage/préimage figurent dans
+SOURCES.txt et literature/REVUE_SOURCES.txt. Le code public consulté démontre
+des mécanismesSHA256 à 44 pas ; nous n'avons pas exécuté une inversion MD5 générale.
+
+10. LA DIRECTION SCIENTIFIQUE CONCRÈTE
+Pour dépasser le gain constant, il faut créer une structure qui évite la visite
+de tous les x : familles indépendantes pour un appariement au milieu, invariant
+utile, paramétrisation avec peu de branches, ou système de relations résoluble.
+Une IA peut chercher des supports de bits, des états intermédiaires, des ordres
+d'élimination, puis demander au programme et au vérificateur de tester ses choix.
+L'avantage doit subsister après coût des listes, retenues, compatibilités entre
+les quatre réemplois des mots, padding et conversion vers l'IV réel.
+
+Un filtre qui ne garde que deux candidats après avoir coûté 4,29 milliards
+d'évaluations ne réalise pas encore ce saut. Ce dossier établit précisément
+jusqu'où l'idée locale fonctionne, avec un bénéfice mesuré ; il ne remplace
+pas le mécanisme général encore à découvrir.
+
+STATUT FINAL
+Bénéfice sur le domaine testé : CONFIRMÉ.
+Réduction d'exposant du nombre de candidats par notre méthode : NON ÉTABLIE.
+Méthode générale et pratique MD5→entrée : NON OBTENUE.
+Aucune impossibilité mathématique générale n'est démontrée.

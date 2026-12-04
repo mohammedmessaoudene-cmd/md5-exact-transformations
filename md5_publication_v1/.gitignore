@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.so
+*.o
+build/
+.venv/
+*.synctex.gz
+*.aux
+*.out
+*.log
+!reproduction/LATEX_BUILD.log
+*.blg
+

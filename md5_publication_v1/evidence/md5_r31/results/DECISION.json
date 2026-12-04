@@ -1,0 +1,16 @@
+{
+  "general_inverse_found": false,
+  "new_inversion_cost_benefit": false,
+  "prior_R30_gain_not_recounted": true,
+  "solver_searches": 7,
+  "solver_distinct_targets": 4,
+  "solver_all_unknown": true,
+  "solver_summed_measured_seconds": 300.71989208400055,
+  "structural_certificate_single_target": "aa83be210812f6d3464889da73259dfb",
+  "compact_certificate_edges": 31,
+  "compact_certificate_rectangles": 992,
+  "all_partition_claim_scope": "one target, cut43, stated residual identities only",
+  "lifting_cases": 12,
+  "lifting_wrongly_discards_true_preimages": 12,
+  "no_general_impossibility_claim": true
+}

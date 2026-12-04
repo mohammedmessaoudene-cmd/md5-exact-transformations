@@ -1,0 +1,257 @@
+[
+  {
+    "m": 3,
+    "excluded": {
+      "status": "EXCLUDED",
+      "reason": "affine projection excludes every exact factor row",
+      "excluded": true,
+      "local_empty_factor": {
+        "index": 7,
+        "scope": [
+          9,
+          10,
+          11
+        ],
+        "rows_before": 4,
+        "projected_equations": [
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ]
+      },
+      "stats": {
+        "work_units": 506,
+        "work_validation": 79,
+        "work_equation_insert": 8,
+        "equations_added": 8,
+        "basis_storage_words": 8,
+        "work_local_hull": 244,
+        "hull_cache_misses": 5,
+        "work_gaussian_xor": 20,
+        "gaussian_xors": 20,
+        "work_hull_cache_hits": 5,
+        "initial_affine_rank": 8,
+        "passes_started": 1,
+        "work_factor_visits": 8,
+        "work_projection_columns": 26,
+        "work_normal_form": 18,
+        "work_projection_xor": 14,
+        "work_support_rows": 84,
+        "support_rows_tested": 44
+      },
+      "rank": 8,
+      "residual_factor_rows": 30,
+      "elapsed_seconds": 0.0003027659986400977,
+      "peak_rss_kib": 10496,
+      "compact_proof_trace_produced": false
+    },
+    "retained": {
+      "status": "UNKNOWN_FIXPOINT",
+      "reason": "no new independent affine consequence",
+      "excluded": false,
+      "stats": {
+        "work_units": 667,
+        "work_validation": 79,
+        "work_equation_insert": 19,
+        "equations_added": 9,
+        "basis_storage_words": 9,
+        "work_local_hull": 251,
+        "hull_cache_misses": 6,
+        "work_gaussian_xor": 59,
+        "gaussian_xors": 59,
+        "work_hull_cache_hits": 6,
+        "initial_affine_rank": 8,
+        "passes_started": 2,
+        "work_factor_visits": 16,
+        "work_projection_columns": 52,
+        "work_normal_form": 34,
+        "work_projection_xor": 26,
+        "work_support_rows": 125,
+        "support_rows_tested": 71,
+        "support_rows_deleted": 18,
+        "passes_completed": 2
+      },
+      "rank": 9,
+      "residual_factor_rows": 26,
+      "elapsed_seconds": 0.00032835299862199463,
+      "peak_rss_kib": 10496,
+      "compact_proof_trace_produced": false
+    },
+    "excluded_inputs": 4096
+  },
+  {
+    "m": 8,
+    "excluded": {
+      "status": "EXCLUDED",
+      "reason": "affine projection excludes every exact factor row",
+      "excluded": true,
+      "local_empty_factor": {
+        "index": 17,
+        "scope": [
+          24,
+          25,
+          26
+        ],
+        "rows_before": 4,
+        "projected_equations": [
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ]
+      },
+      "stats": {
+        "work_units": 801,
+        "work_validation": 159,
+        "work_equation_insert": 18,
+        "equations_added": 18,
+        "basis_storage_words": 18,
+        "work_local_hull": 244,
+        "hull_cache_misses": 5,
+        "work_gaussian_xor": 85,
+        "gaussian_xors": 85,
+        "work_hull_cache_hits": 15,
+        "initial_affine_rank": 18,
+        "passes_started": 1,
+        "work_factor_visits": 18,
+        "work_projection_columns": 56,
+        "work_normal_form": 48,
+        "work_projection_xor": 34,
+        "work_support_rows": 124,
+        "support_rows_tested": 84
+      },
+      "rank": 18,
+      "residual_factor_rows": 70,
+      "elapsed_seconds": 0.0004886950009677093,
+      "peak_rss_kib": 10496,
+      "compact_proof_trace_produced": false
+    },
+    "retained": {
+      "status": "UNKNOWN_FIXPOINT",
+      "reason": "no new independent affine consequence",
+      "excluded": false,
+      "stats": {
+        "work_units": 1147,
+        "work_validation": 159,
+        "work_equation_insert": 29,
+        "equations_added": 19,
+        "basis_storage_words": 19,
+        "work_local_hull": 251,
+        "hull_cache_misses": 6,
+        "work_gaussian_xor": 179,
+        "gaussian_xors": 179,
+        "work_hull_cache_hits": 16,
+        "initial_affine_rank": 18,
+        "passes_started": 2,
+        "work_factor_visits": 36,
+        "work_projection_columns": 112,
+        "work_normal_form": 94,
+        "work_projection_xor": 66,
+        "work_support_rows": 205,
+        "support_rows_tested": 151,
+        "support_rows_deleted": 18,
+        "passes_completed": 2
+      },
+      "rank": 19,
+      "residual_factor_rows": 66,
+      "elapsed_seconds": 0.0006300980003288714,
+      "peak_rss_kib": 10496,
+      "compact_proof_trace_produced": false
+    },
+    "excluded_inputs": 134217728
+  },
+  {
+    "m": 32,
+    "excluded": {
+      "status": "EXCLUDED",
+      "reason": "affine projection excludes every exact factor row",
+      "excluded": true,
+      "local_empty_factor": {
+        "index": 65,
+        "scope": [
+          96,
+          97,
+          98
+        ],
+        "rows_before": 4,
+        "projected_equations": [
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ]
+      },
+      "stats": {
+        "work_units": 3610,
+        "work_validation": 543,
+        "work_equation_insert": 101,
+        "equations_added": 66,
+        "basis_storage_words": 100,
+        "work_local_hull": 244,
+        "hull_cache_misses": 5,
+        "work_gaussian_xor": 1625,
+        "gaussian_xors": 1093,
+        "work_hull_cache_hits": 63,
+        "initial_affine_rank": 66,
+        "passes_started": 1,
+        "work_factor_visits": 66,
+        "work_projection_columns": 200,
+        "work_normal_form": 288,
+        "work_projection_xor": 164,
+        "work_support_rows": 316,
+        "support_rows_tested": 276
+      },
+      "rank": 66,
+      "residual_factor_rows": 262,
+      "elapsed_seconds": 0.002634021000631037,
+      "peak_rss_kib": 10496,
+      "compact_proof_trace_produced": false
+    },
+    "retained": {
+      "status": "UNKNOWN_FIXPOINT",
+      "reason": "no new independent affine consequence",
+      "excluded": false,
+      "stats": {
+        "work_units": 6192,
+        "work_validation": 543,
+        "work_equation_insert": 122,
+        "equations_added": 67,
+        "basis_storage_words": 102,
+        "work_local_hull": 251,
+        "hull_cache_misses": 6,
+        "work_gaussian_xor": 3195,
+        "gaussian_xors": 2147,
+        "work_hull_cache_hits": 64,
+        "initial_affine_rank": 66,
+        "passes_started": 2,
+        "work_factor_visits": 132,
+        "work_projection_columns": 400,
+        "work_normal_form": 572,
+        "work_projection_xor": 324,
+        "work_support_rows": 589,
+        "support_rows_tested": 535,
+        "support_rows_deleted": 18,
+        "passes_completed": 2
+      },
+      "rank": 67,
+      "residual_factor_rows": 258,
+      "elapsed_seconds": 0.0027818340004159836,
+      "peak_rss_kib": 10496,
+      "compact_proof_trace_produced": false
+    },
+    "excluded_inputs": 633825300114114700748351602688
+  }
+]

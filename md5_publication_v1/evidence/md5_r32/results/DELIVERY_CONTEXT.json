@@ -1,0 +1,20 @@
+{
+  "history": {
+    "coverage_sentence": "29 rapports numérotés R3–R31 et deux annexes numériques ont été lus, soit 31 rapports. Les 27 rapports R3–R29 ont été récupérés ou identifiés dans les archives propres aux campagnes.",
+    "numbered_reports_read": 29,
+    "unnumbered_reports_read": 2,
+    "all_historical_experiments_reproduced": false,
+    "all_historical_attachments_read": false,
+    "historical_Q2_rediscovery_corrected": true
+  },
+  "history_audit_file": "history/AUDIT_HISTORIQUE.md",
+  "critical_next_action": {
+    "mechanism": "Exact existential elimination of Boolean factors, with witness reconstruction and total join cost.",
+    "initial_test_executed": true,
+    "single_diagnostic_extension_executed": true,
+    "no_support_tables_built": true,
+    "new_preimage_searches": 0,
+    "report_sentence": "La sonde initiale de trois ordres a été exécutée, puis une unique extension diagnostique a vérifié que leurs frontières atteignent effectivement 66, 65 et 65 bits après 41, 188 et 14 929 pivots simulés. Les prochaines jointures denses comporteraient 2^67, 2^66 et 2^66 lignes. Ces lignes n'ont pas été énumérées : seules les tailles ont été calculées. Ce résultat concerne ces ordres et cette représentation conservatrice, sans borne sur l'ordre optimal ni sur des supports creux ou des simplifications de valeurs.",
+    "required_new_evidence_before_retry": "An explicitly better order, an exact value-based simplification, or a sparse-support construction with a justified and measured total cost; merely increasing the same dense budget is not a new mechanism."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "reference/r33/exact.py": {
+    "source": "md5_r33/engine/exact.py",
+    "sha256": "6fde887902c96eb17197765e62d068dcb1bf1fef94ba06ac79b4e3af72f378e2"
+  },
+  "reference/r33/run.py": {
+    "source": "md5_r33/engine/run.py",
+    "sha256": "52eadfa4339e77ed825cc2031997f655b7b16e736f3adb302dfa741f87ecb598"
+  },
+  "reference/r33/reference/md5_math.py": {
+    "source": "md5_r33/engine/reference/md5_math.py",
+    "sha256": "c2aa215e5a121907319243d701b3ba79642e07e49aac28c61bd92a8844b45b7f"
+  },
+  "reference/r33/reference/wordgraph.py": {
+    "source": "md5_r33/engine/reference/wordgraph.py",
+    "sha256": "46ada9396685c806285c6b2b1c8303ae89ffcf160f5f0589cf8cd17285052a69"
+  },
+  "reference/r33/reference/hash_models.py": {
+    "source": "md5_r33/engine/reference/hash_models.py",
+    "sha256": "6e4cd04dcecc56e0692ed91971fa06ad44de7732b972983f8572b4948d93b259"
+  },
+  "reference/r33/reference/r30_md5_model.py": {
+    "source": "md5_r33/engine/reference/r30_md5_model.py",
+    "sha256": "94b803d6528882e7597be5da16ed12742af5938aa26975ea913da1851a7b8252"
+  },
+  "reference/r33/reference/bitnetwork.py": {
+    "source": "md5_r33/engine/reference/bitnetwork.py",
+    "sha256": "46384b7beab1ffa4f5e1e1a3d73383176e7a2b141bb7f1cda5e1b98611a10958"
+  },
+  "reference/r30/src/engine.py": {
+    "source": "md5_r30/src/engine.py",
+    "sha256": "b7bbb3a3602760a47555e41733e9add8ea3878b2e6b2bd7e0f21e6cd0205f1a1"
+  },
+  "reference/r30/src/md5_model.py": {
+    "source": "md5_r30/src/md5_model.py",
+    "sha256": "94b803d6528882e7597be5da16ed12742af5938aa26975ea913da1851a7b8252"
+  },
+  "reference/r30/src/kernels.c": {
+    "source": "md5_r30/src/kernels.c",
+    "sha256": "e6ec8b40f83b7d6a445e5bdb018bcea9242df7ba9b508162bfa0e33eb15ed912"
+  }
+}

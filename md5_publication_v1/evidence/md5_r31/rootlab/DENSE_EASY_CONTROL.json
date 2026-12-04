@@ -1,0 +1,1365 @@
+{
+  "graph": {
+    "width": 32,
+    "all_edges_witnessed": true,
+    "function_calls": 404,
+    "rows": [
+      {
+        "input_bit": 0,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 1739146672,
+            "x_prime": 1739146673,
+            "value": 4137786714,
+            "value_prime": 4163878312,
+            "output_xor": 244195570
+          },
+          {
+            "x": 726816498,
+            "x_prime": 726816499,
+            "value": 1437763068,
+            "value_prime": 2588982133,
+            "output_xor": 3487710857
+          },
+          {
+            "x": 1336946062,
+            "x_prime": 1336946063,
+            "value": 3020446083,
+            "value_prime": 23572787,
+            "output_xor": 3044010160
+          },
+          {
+            "x": 1996212374,
+            "x_prime": 1996212375,
+            "value": 2828369420,
+            "value_prime": 577131012,
+            "output_xor": 2331192328
+          },
+          {
+            "x": 4195068746,
+            "x_prime": 4195068747,
+            "value": 3533546293,
+            "value_prime": 1194347954,
+            "output_xor": 2511203975
+          },
+          {
+            "x": 1704554942,
+            "x_prime": 1704554943,
+            "value": 2777493524,
+            "value_prime": 1535562578,
+            "output_xor": 4262191942
+          }
+        ]
+      },
+      {
+        "input_bit": 1,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 3380738252,
+            "x_prime": 3380738254,
+            "value": 1937070026,
+            "value_prime": 3545281499,
+            "output_xor": 2686837777
+          },
+          {
+            "x": 1313711760,
+            "x_prime": 1313711762,
+            "value": 3059330748,
+            "value_prime": 844230253,
+            "output_xor": 2215133393
+          },
+          {
+            "x": 1536978469,
+            "x_prime": 1536978471,
+            "value": 3563114777,
+            "value_prime": 4038611588,
+            "output_xor": 618169245
+          },
+          {
+            "x": 1971476348,
+            "x_prime": 1971476350,
+            "value": 162631137,
+            "value_prime": 4137063580,
+            "output_xor": 4280752509
+          },
+          {
+            "x": 2993338260,
+            "x_prime": 2993338262,
+            "value": 3263744254,
+            "value_prime": 893087165,
+            "output_xor": 4155745603
+          }
+        ]
+      },
+      {
+        "input_bit": 2,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 2273980850,
+            "x_prime": 2273980854,
+            "value": 469454013,
+            "value_prime": 2266580172,
+            "output_xor": 2632058993
+          },
+          {
+            "x": 1279472915,
+            "x_prime": 1279472919,
+            "value": 579572867,
+            "value_prime": 248187385,
+            "output_xor": 742432122
+          },
+          {
+            "x": 450172698,
+            "x_prime": 450172702,
+            "value": 2135481260,
+            "value_prime": 398418729,
+            "output_xor": 1761065093
+          },
+          {
+            "x": 1207283777,
+            "x_prime": 1207283781,
+            "value": 83084333,
+            "value_prime": 27592305,
+            "output_xor": 89571932
+          },
+          {
+            "x": 2301710728,
+            "x_prime": 2301710732,
+            "value": 777418655,
+            "value_prime": 3225362204,
+            "output_xor": 3999885443
+          }
+        ]
+      },
+      {
+        "input_bit": 3,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 425987351,
+            "x_prime": 425987359,
+            "value": 312745523,
+            "value_prime": 2503338614,
+            "output_xor": 2274489413
+          },
+          {
+            "x": 2197252082,
+            "x_prime": 2197252090,
+            "value": 2408437484,
+            "value_prime": 4071468954,
+            "output_xor": 2099280246
+          },
+          {
+            "x": 3302835188,
+            "x_prime": 3302835196,
+            "value": 899775243,
+            "value_prime": 3461360312,
+            "output_xor": 4226896307
+          },
+          {
+            "x": 770336198,
+            "x_prime": 770336206,
+            "value": 3772636716,
+            "value_prime": 2259304355,
+            "output_xor": 1719132559
+          },
+          {
+            "x": 1184762642,
+            "x_prime": 1184762650,
+            "value": 384225380,
+            "value_prime": 3475830484,
+            "output_xor": 3653904048
+          }
+        ]
+      },
+      {
+        "input_bit": 4,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 159376835,
+            "x_prime": 159376851,
+            "value": 1363373438,
+            "value_prime": 3093191181,
+            "output_xor": 3911006067
+          },
+          {
+            "x": 12799629,
+            "x_prime": 12799645,
+            "value": 1612144026,
+            "value_prime": 1635992260,
+            "output_xor": 26484574
+          },
+          {
+            "x": 3605958889,
+            "x_prime": 3605958905,
+            "value": 984452993,
+            "value_prime": 3756418925,
+            "output_xor": 3846957292
+          },
+          {
+            "x": 2306008132,
+            "x_prime": 2306008148,
+            "value": 1460696466,
+            "value_prime": 2780224117,
+            "output_xor": 4071010279
+          }
+        ]
+      },
+      {
+        "input_bit": 5,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 2553657668,
+            "x_prime": 2553657700,
+            "value": 2155494364,
+            "value_prime": 953712585,
+            "output_xor": 3097642005
+          },
+          {
+            "x": 3157722256,
+            "x_prime": 3157722288,
+            "value": 2976929812,
+            "value_prime": 2301593699,
+            "output_xor": 945803383
+          },
+          {
+            "x": 2593023828,
+            "x_prime": 2593023860,
+            "value": 92202658,
+            "value_prime": 1119482950,
+            "output_xor": 1204228836
+          },
+          {
+            "x": 3070241872,
+            "x_prime": 3070241904,
+            "value": 2282614195,
+            "value_prime": 2772198730,
+            "output_xor": 758221049
+          },
+          {
+            "x": 4106436098,
+            "x_prime": 4106436130,
+            "value": 168184638,
+            "value_prime": 1365757588,
+            "output_xor": 1533117866
+          },
+          {
+            "x": 132741006,
+            "x_prime": 132741038,
+            "value": 1461973216,
+            "value_prime": 3969532307,
+            "output_xor": 3149508979
+          }
+        ]
+      },
+      {
+        "input_bit": 6,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 1586042683,
+            "x_prime": 1586042747,
+            "value": 1905807903,
+            "value_prime": 1639564635,
+            "output_xor": 270636868
+          },
+          {
+            "x": 3779971843,
+            "x_prime": 3779971907,
+            "value": 1641705675,
+            "value_prime": 389277117,
+            "output_xor": 1995019638
+          },
+          {
+            "x": 2386509984,
+            "x_prime": 2386510048,
+            "value": 16233706,
+            "value_prime": 346425441,
+            "output_xor": 340901003
+          },
+          {
+            "x": 3648357129,
+            "x_prime": 3648357193,
+            "value": 358236004,
+            "value_prime": 3445443697,
+            "output_xor": 3624366869
+          },
+          {
+            "x": 1511683985,
+            "x_prime": 1511684049,
+            "value": 2527853111,
+            "value_prime": 1201609943,
+            "output_xor": 3509905120
+          }
+        ]
+      },
+      {
+        "input_bit": 7,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 1167799339,
+            "x_prime": 1167799467,
+            "value": 2918399461,
+            "value_prime": 1781852453,
+            "output_xor": 3351762112
+          },
+          {
+            "x": 2040150619,
+            "x_prime": 2040150747,
+            "value": 1769339387,
+            "value_prime": 2441230253,
+            "output_xor": 4176989782
+          },
+          {
+            "x": 1381078602,
+            "x_prime": 1381078730,
+            "value": 741890636,
+            "value_prime": 2599492211,
+            "output_xor": 3066642495
+          },
+          {
+            "x": 2626212891,
+            "x_prime": 2626213019,
+            "value": 1314354381,
+            "value_prime": 469914309,
+            "output_xor": 1381312008
+          },
+          {
+            "x": 229661779,
+            "x_prime": 229661907,
+            "value": 3556394251,
+            "value_prime": 1882818742,
+            "output_xor": 2747518397
+          }
+        ]
+      },
+      {
+        "input_bit": 8,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 468125830,
+            "x_prime": 468126086,
+            "value": 1024426567,
+            "value_prime": 2537285515,
+            "output_xor": 2855560652
+          },
+          {
+            "x": 2222437517,
+            "x_prime": 2222437773,
+            "value": 696261390,
+            "value_prime": 3330441783,
+            "output_xor": 4009924921
+          },
+          {
+            "x": 1524812952,
+            "x_prime": 1524813208,
+            "value": 2584378069,
+            "value_prime": 1330876718,
+            "output_xor": 3579440123
+          },
+          {
+            "x": 434418327,
+            "x_prime": 434418583,
+            "value": 881276982,
+            "value_prime": 3193965919,
+            "output_xor": 2330408297
+          }
+        ]
+      },
+      {
+        "input_bit": 9,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 982298652,
+            "x_prime": 982299164,
+            "value": 2431505901,
+            "value_prime": 3288622131,
+            "output_xor": 1424601566
+          },
+          {
+            "x": 2403953101,
+            "x_prime": 2403953613,
+            "value": 581079206,
+            "value_prime": 3261382605,
+            "output_xor": 3771084651
+          },
+          {
+            "x": 3609960828,
+            "x_prime": 3609961340,
+            "value": 3147559261,
+            "value_prime": 1443508620,
+            "output_xor": 3985752273
+          },
+          {
+            "x": 2517139471,
+            "x_prime": 2517139983,
+            "value": 3570214546,
+            "value_prime": 2724081462,
+            "output_xor": 1989347748
+          }
+        ]
+      },
+      {
+        "input_bit": 10,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 785451925,
+            "x_prime": 785452949,
+            "value": 3456374331,
+            "value_prime": 1701831331,
+            "output_xor": 2875978904
+          },
+          {
+            "x": 3418237744,
+            "x_prime": 3418238768,
+            "value": 1801900695,
+            "value_prime": 2627216759,
+            "output_xor": 4160681952
+          },
+          {
+            "x": 1376940346,
+            "x_prime": 1376941370,
+            "value": 3689467891,
+            "value_prime": 2048782848,
+            "output_xor": 2717203955
+          },
+          {
+            "x": 2845207004,
+            "x_prime": 2845208028,
+            "value": 1099019766,
+            "value_prime": 3525183064,
+            "output_xor": 2476716974
+          }
+        ]
+      },
+      {
+        "input_bit": 11,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 1628170050,
+            "x_prime": 1628172098,
+            "value": 2043840181,
+            "value_prime": 3540882834,
+            "output_xor": 2866746151
+          },
+          {
+            "x": 3456652857,
+            "x_prime": 3456654905,
+            "value": 2693491726,
+            "value_prime": 2787487066,
+            "output_xor": 112116052
+          },
+          {
+            "x": 2918482172,
+            "x_prime": 2918484220,
+            "value": 940617124,
+            "value_prime": 1110135057,
+            "output_xor": 2050751669
+          },
+          {
+            "x": 3313599801,
+            "x_prime": 3313601849,
+            "value": 1105522426,
+            "value_prime": 2471836480,
+            "output_xor": 3534869946
+          },
+          {
+            "x": 1571803295,
+            "x_prime": 1571805343,
+            "value": 2818202526,
+            "value_prime": 3934386048,
+            "output_xor": 1299950622
+          }
+        ]
+      },
+      {
+        "input_bit": 12,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 3257263880,
+            "x_prime": 3257267976,
+            "value": 782669049,
+            "value_prime": 942085692,
+            "output_xor": 377586373
+          },
+          {
+            "x": 52652978,
+            "x_prime": 52657074,
+            "value": 4078650601,
+            "value_prime": 4269324265,
+            "output_xor": 224654080
+          },
+          {
+            "x": 432621362,
+            "x_prime": 432625458,
+            "value": 789049530,
+            "value_prime": 4222907494,
+            "output_xor": 3568534748
+          },
+          {
+            "x": 1802162021,
+            "x_prime": 1802166117,
+            "value": 3972100895,
+            "value_prime": 2196460604,
+            "output_xor": 1848256291
+          },
+          {
+            "x": 4012098819,
+            "x_prime": 4012102915,
+            "value": 4229488834,
+            "value_prime": 2018187727,
+            "output_xor": 2220095757
+          },
+          {
+            "x": 684379833,
+            "x_prime": 684383929,
+            "value": 328502586,
+            "value_prime": 1648400836,
+            "output_xor": 1909724414
+          }
+        ]
+      },
+      {
+        "input_bit": 13,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 768972672,
+            "x_prime": 768980864,
+            "value": 330278991,
+            "value_prime": 2132262398,
+            "output_xor": 1824003505
+          },
+          {
+            "x": 2470043122,
+            "x_prime": 2470051314,
+            "value": 921152202,
+            "value_prime": 2865081553,
+            "output_xor": 2619475483
+          },
+          {
+            "x": 683446280,
+            "x_prime": 683454472,
+            "value": 1539649861,
+            "value_prime": 1446504747,
+            "output_xor": 234018926
+          },
+          {
+            "x": 3140012691,
+            "x_prime": 3140020883,
+            "value": 549941710,
+            "value_prime": 278025610,
+            "output_xor": 810886212
+          },
+          {
+            "x": 4261659454,
+            "x_prime": 4261667646,
+            "value": 3754199978,
+            "value_prime": 2233741493,
+            "output_xor": 1524677407
+          }
+        ]
+      },
+      {
+        "input_bit": 14,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 3161525706,
+            "x_prime": 3161542090,
+            "value": 2476388785,
+            "value_prime": 903255370,
+            "output_xor": 2790008059
+          },
+          {
+            "x": 3773704497,
+            "x_prime": 3773720881,
+            "value": 411946099,
+            "value_prime": 3155921379,
+            "output_xor": 2761311632
+          },
+          {
+            "x": 2798169927,
+            "x_prime": 2798186311,
+            "value": 2256385616,
+            "value_prime": 2750082677,
+            "output_xor": 630675493
+          },
+          {
+            "x": 2255633378,
+            "x_prime": 2255649762,
+            "value": 3111083878,
+            "value_prime": 3281138153,
+            "output_xor": 2063429263
+          },
+          {
+            "x": 2120457543,
+            "x_prime": 2120473927,
+            "value": 3590530172,
+            "value_prime": 3932269514,
+            "output_xor": 1013092278
+          }
+        ]
+      },
+      {
+        "input_bit": 15,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 1079189497,
+            "x_prime": 1079222265,
+            "value": 3740676125,
+            "value_prime": 3253964955,
+            "output_xor": 520462470
+          },
+          {
+            "x": 731994857,
+            "x_prime": 732027625,
+            "value": 2752421536,
+            "value_prime": 3692376785,
+            "output_xor": 2015079537
+          },
+          {
+            "x": 801200998,
+            "x_prime": 801233766,
+            "value": 2577285231,
+            "value_prime": 1157675198,
+            "output_xor": 3701405905
+          },
+          {
+            "x": 3661040774,
+            "x_prime": 3661073542,
+            "value": 1859275646,
+            "value_prime": 656223894,
+            "output_xor": 1238328808
+          },
+          {
+            "x": 2079659972,
+            "x_prime": 2079692740,
+            "value": 2597944926,
+            "value_prime": 1143094546,
+            "output_xor": 3741008716
+          }
+        ]
+      },
+      {
+        "input_bit": 16,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 2581863363,
+            "x_prime": 2581928899,
+            "value": 2571443365,
+            "value_prime": 2158928560,
+            "output_xor": 434880021
+          },
+          {
+            "x": 4082028493,
+            "x_prime": 4082094029,
+            "value": 2976450701,
+            "value_prime": 2180347003,
+            "output_xor": 815561974
+          },
+          {
+            "x": 1179184384,
+            "x_prime": 1179249920,
+            "value": 1696597691,
+            "value_prime": 1320712088,
+            "output_xor": 731410723
+          },
+          {
+            "x": 3695370866,
+            "x_prime": 3695436402,
+            "value": 2035005607,
+            "value_prime": 206739709,
+            "output_xor": 1964580954
+          },
+          {
+            "x": 4047565909,
+            "x_prime": 4047631445,
+            "value": 1042987667,
+            "value_prime": 3777035992,
+            "output_xor": 3741992011
+          }
+        ]
+      },
+      {
+        "input_bit": 17,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 3040920787,
+            "x_prime": 3041051859,
+            "value": 606506492,
+            "value_prime": 3974240181,
+            "output_xor": 3368327753
+          },
+          {
+            "x": 1934162970,
+            "x_prime": 1934294042,
+            "value": 3562585367,
+            "value_prime": 3313877374,
+            "output_xor": 299727977
+          },
+          {
+            "x": 4053272445,
+            "x_prime": 4053403517,
+            "value": 3800701125,
+            "value_prime": 1829112099,
+            "output_xor": 2408321510
+          },
+          {
+            "x": 3812406381,
+            "x_prime": 3812537453,
+            "value": 93362779,
+            "value_prime": 1522989044,
+            "output_xor": 1599499695
+          },
+          {
+            "x": 2681019394,
+            "x_prime": 2681150466,
+            "value": 2552546510,
+            "value_prime": 3296023743,
+            "output_xor": 1548849265
+          },
+          {
+            "x": 4084781464,
+            "x_prime": 4084912536,
+            "value": 3962566736,
+            "value_prime": 1037152160,
+            "output_xor": 3523106800
+          },
+          {
+            "x": 2923021895,
+            "x_prime": 2923152967,
+            "value": 1694709340,
+            "value_prime": 148463207,
+            "output_xor": 1843030075
+          }
+        ]
+      },
+      {
+        "input_bit": 18,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 1023609413,
+            "x_prime": 1023871557,
+            "value": 3681562646,
+            "value_prime": 3553128151,
+            "output_xor": 146300609
+          },
+          {
+            "x": 3433617619,
+            "x_prime": 3433879763,
+            "value": 285427188,
+            "value_prime": 4162096540,
+            "output_xor": 3910649960
+          },
+          {
+            "x": 3336251040,
+            "x_prime": 3336513184,
+            "value": 4231240412,
+            "value_prime": 224889829,
+            "output_xor": 4048818489
+          },
+          {
+            "x": 3956009622,
+            "x_prime": 3956271766,
+            "value": 1800885535,
+            "value_prime": 2287560815,
+            "output_xor": 3809361264
+          },
+          {
+            "x": 2551839013,
+            "x_prime": 2552101157,
+            "value": 2669657108,
+            "value_prime": 1029851375,
+            "output_xor": 2726163707
+          },
+          {
+            "x": 4002552321,
+            "x_prime": 4002814465,
+            "value": 4133331669,
+            "value_prime": 2826087806,
+            "output_xor": 1580142507
+          },
+          {
+            "x": 3170975836,
+            "x_prime": 3171237980,
+            "value": 1056871554,
+            "value_prime": 671753500,
+            "output_xor": 385135006
+          }
+        ]
+      },
+      {
+        "input_bit": 19,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 2657170829,
+            "x_prime": 2657695117,
+            "value": 1236932653,
+            "value_prime": 2651202278,
+            "output_xor": 3619437259
+          },
+          {
+            "x": 2158425146,
+            "x_prime": 2158949434,
+            "value": 4177779855,
+            "value_prime": 599380016,
+            "output_xor": 3669626047
+          },
+          {
+            "x": 596012359,
+            "x_prime": 596536647,
+            "value": 1813037999,
+            "value_prime": 786559464,
+            "output_xor": 1123103303
+          },
+          {
+            "x": 722716520,
+            "x_prime": 723240808,
+            "value": 3680917244,
+            "value_prime": 368653326,
+            "output_xor": 3466552050
+          },
+          {
+            "x": 31816128,
+            "x_prime": 32340416,
+            "value": 1281344555,
+            "value_prime": 3170850389,
+            "output_xor": 4037055102
+          },
+          {
+            "x": 2359760106,
+            "x_prime": 2360284394,
+            "value": 2578008640,
+            "value_prime": 234070409,
+            "output_xor": 2488986569
+          }
+        ]
+      },
+      {
+        "input_bit": 20,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 2299379989,
+            "x_prime": 2300428565,
+            "value": 375628097,
+            "value_prime": 1873358428,
+            "output_xor": 2043318045
+          },
+          {
+            "x": 2887973861,
+            "x_prime": 2889022437,
+            "value": 4162660520,
+            "value_prime": 3786748972,
+            "output_xor": 430447748
+          },
+          {
+            "x": 2772702191,
+            "x_prime": 2773750767,
+            "value": 139040005,
+            "value_prime": 768012287,
+            "output_xor": 630160122
+          },
+          {
+            "x": 294280592,
+            "x_prime": 295329168,
+            "value": 3320683162,
+            "value_prime": 3213995986,
+            "output_xor": 2054960456
+          },
+          {
+            "x": 815927617,
+            "x_prime": 816976193,
+            "value": 294102171,
+            "value_prime": 4005763281,
+            "output_xor": 4282694730
+          }
+        ]
+      },
+      {
+        "input_bit": 21,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 2437244283,
+            "x_prime": 2439341435,
+            "value": 1981577032,
+            "value_prime": 1407558064,
+            "output_xor": 637130488
+          },
+          {
+            "x": 2169111448,
+            "x_prime": 2171208600,
+            "value": 2742615502,
+            "value_prime": 922352947,
+            "output_xor": 2508259581
+          },
+          {
+            "x": 1738167869,
+            "x_prime": 1740265021,
+            "value": 2353454405,
+            "value_prime": 2876892118,
+            "output_xor": 658456211
+          },
+          {
+            "x": 4026738909,
+            "x_prime": 4028836061,
+            "value": 449485392,
+            "value_prime": 2002641834,
+            "output_xor": 1838643706
+          }
+        ]
+      },
+      {
+        "input_bit": 22,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 1285961173,
+            "x_prime": 1290155477,
+            "value": 2221041429,
+            "value_prime": 1111037652,
+            "output_xor": 3327881665
+          },
+          {
+            "x": 2100253108,
+            "x_prime": 2104447412,
+            "value": 2540962331,
+            "value_prime": 3206512310,
+            "output_xor": 678132909
+          },
+          {
+            "x": 4139149767,
+            "x_prime": 4143344071,
+            "value": 2694851536,
+            "value_prime": 4131149360,
+            "output_xor": 1453096416
+          },
+          {
+            "x": 2929360343,
+            "x_prime": 2933554647,
+            "value": 2731058301,
+            "value_prime": 827169297,
+            "output_xor": 2474983020
+          },
+          {
+            "x": 3920835595,
+            "x_prime": 3925029899,
+            "value": 1285243153,
+            "value_prime": 28125832,
+            "output_xor": 1295412121
+          },
+          {
+            "x": 2167178386,
+            "x_prime": 2171372690,
+            "value": 1130845554,
+            "value_prime": 1601814766,
+            "output_xor": 471766428
+          },
+          {
+            "x": 3107531032,
+            "x_prime": 3111725336,
+            "value": 1346695636,
+            "value_prime": 287087527,
+            "output_xor": 1096313459
+          }
+        ]
+      },
+      {
+        "input_bit": 23,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 3044347885,
+            "x_prime": 3052736493,
+            "value": 129464706,
+            "value_prime": 2580592741,
+            "output_xor": 2657599975
+          },
+          {
+            "x": 2889920611,
+            "x_prime": 2898309219,
+            "value": 2105456409,
+            "value_prime": 2927680754,
+            "output_xor": 3556666347
+          },
+          {
+            "x": 3646940380,
+            "x_prime": 3655328988,
+            "value": 296688521,
+            "value_prime": 4116729110,
+            "output_xor": 3838793375
+          }
+        ]
+      },
+      {
+        "input_bit": 24,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 1789067997,
+            "x_prime": 1805845213,
+            "value": 2672878974,
+            "value_prime": 3947636587,
+            "output_xor": 1948041749
+          },
+          {
+            "x": 3536671393,
+            "x_prime": 3553448609,
+            "value": 3279513276,
+            "value_prime": 3194602958,
+            "output_xor": 2098242418
+          },
+          {
+            "x": 2523322883,
+            "x_prime": 2540100099,
+            "value": 3325047511,
+            "value_prime": 1403957480,
+            "output_xor": 2510193215
+          },
+          {
+            "x": 1051976644,
+            "x_prime": 1068753860,
+            "value": 4271089066,
+            "value_prime": 829133908,
+            "output_xor": 3489149438
+          },
+          {
+            "x": 3235091013,
+            "x_prime": 3251868229,
+            "value": 3802591818,
+            "value_prime": 1606729145,
+            "output_xor": 3177336819
+          },
+          {
+            "x": 772730905,
+            "x_prime": 789508121,
+            "value": 59484766,
+            "value_prime": 4000346875,
+            "output_xor": 3992705189
+          }
+        ]
+      },
+      {
+        "input_bit": 25,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 3117960436,
+            "x_prime": 3151514868,
+            "value": 3690218047,
+            "value_prime": 3087751488,
+            "output_xor": 1677663103
+          },
+          {
+            "x": 1835440299,
+            "x_prime": 1868994731,
+            "value": 3323587778,
+            "value_prime": 1031828300,
+            "output_xor": 4221149070
+          },
+          {
+            "x": 4102079008,
+            "x_prime": 4135633440,
+            "value": 3345560144,
+            "value_prime": 901006721,
+            "output_xor": 4074600401
+          },
+          {
+            "x": 565318304,
+            "x_prime": 598872736,
+            "value": 3016947503,
+            "value_prime": 2489302438,
+            "output_xor": 663571081
+          }
+        ]
+      },
+      {
+        "input_bit": 26,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 1901036115,
+            "x_prime": 1968144979,
+            "value": 3492600305,
+            "value_prime": 1112032183,
+            "output_xor": 2456066630
+          },
+          {
+            "x": 2467480544,
+            "x_prime": 2534589408,
+            "value": 3573225158,
+            "value_prime": 471792589,
+            "output_xor": 3370511627
+          },
+          {
+            "x": 3016753205,
+            "x_prime": 3083862069,
+            "value": 3959498811,
+            "value_prime": 673373633,
+            "output_xor": 3290691066
+          },
+          {
+            "x": 1493364538,
+            "x_prime": 1560473402,
+            "value": 3228330727,
+            "value_prime": 343401477,
+            "output_xor": 3558575842
+          },
+          {
+            "x": 3802288360,
+            "x_prime": 3869397224,
+            "value": 3743661408,
+            "value_prime": 1075103296,
+            "output_xor": 2671213344
+          },
+          {
+            "x": 322849754,
+            "x_prime": 389958618,
+            "value": 2525678109,
+            "value_prime": 3877016474,
+            "output_xor": 1906071943
+          }
+        ]
+      },
+      {
+        "input_bit": 27,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 3540174366,
+            "x_prime": 3674392094,
+            "value": 854599627,
+            "value_prime": 455696430,
+            "output_xor": 702105573
+          },
+          {
+            "x": 2449243487,
+            "x_prime": 2583461215,
+            "value": 3571963342,
+            "value_prime": 2424848310,
+            "output_xor": 1148185208
+          },
+          {
+            "x": 100273336,
+            "x_prime": 234491064,
+            "value": 34947702,
+            "value_prime": 2542137188,
+            "output_xor": 2509286674
+          },
+          {
+            "x": 23602392,
+            "x_prime": 157820120,
+            "value": 4228806530,
+            "value_prime": 294150334,
+            "output_xor": 3984987964
+          },
+          {
+            "x": 1412587220,
+            "x_prime": 1546804948,
+            "value": 4265545742,
+            "value_prime": 1879060433,
+            "output_xor": 2386509791
+          }
+        ]
+      },
+      {
+        "input_bit": 28,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 1850592780,
+            "x_prime": 2119028236,
+            "value": 3758078213,
+            "value_prime": 2759674952,
+            "output_xor": 2072180045
+          },
+          {
+            "x": 8755146,
+            "x_prime": 277190602,
+            "value": 3477587202,
+            "value_prime": 2584240191,
+            "output_xor": 1431283005
+          },
+          {
+            "x": 3940467431,
+            "x_prime": 4208902887,
+            "value": 3974324857,
+            "value_prime": 1502777239,
+            "output_xor": 3044142574
+          },
+          {
+            "x": 1747319393,
+            "x_prime": 2015754849,
+            "value": 3277959835,
+            "value_prime": 4154300571,
+            "output_xor": 888941056
+          }
+        ]
+      },
+      {
+        "input_bit": 29,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 3360016608,
+            "x_prime": 3896887520,
+            "value": 694787076,
+            "value_prime": 3886186781,
+            "output_xor": 3469417753
+          },
+          {
+            "x": 1375401611,
+            "x_prime": 1912272523,
+            "value": 1449035009,
+            "value_prime": 1615213728,
+            "output_xor": 907588001
+          },
+          {
+            "x": 3627011222,
+            "x_prime": 4163882134,
+            "value": 4197580638,
+            "value_prime": 3034824766,
+            "output_xor": 1322401632
+          },
+          {
+            "x": 496307752,
+            "x_prime": 1033178664,
+            "value": 1619028568,
+            "value_prime": 1708536079,
+            "output_xor": 89545559
+          },
+          {
+            "x": 3456536045,
+            "x_prime": 3993406957,
+            "value": 3763691415,
+            "value_prime": 180111016,
+            "output_xor": 3941144895
+          }
+        ]
+      },
+      {
+        "input_bit": 30,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 4911383,
+            "x_prime": 1078653207,
+            "value": 2684152345,
+            "value_prime": 2545498239,
+            "output_xor": 138793574
+          },
+          {
+            "x": 839077731,
+            "x_prime": 1912819555,
+            "value": 2317948052,
+            "value_prime": 1936818060,
+            "output_xor": 4183321368
+          },
+          {
+            "x": 222813283,
+            "x_prime": 1296555107,
+            "value": 75087951,
+            "value_prime": 845987390,
+            "output_xor": 907378289
+          },
+          {
+            "x": 2517689095,
+            "x_prime": 3591430919,
+            "value": 784948575,
+            "value_prime": 3749753984,
+            "output_xor": 4048153055
+          },
+          {
+            "x": 402043544,
+            "x_prime": 1475785368,
+            "value": 167433915,
+            "value_prime": 3224549450,
+            "output_xor": 3385356017
+          },
+          {
+            "x": 3160030856,
+            "x_prime": 4233772680,
+            "value": 2446525158,
+            "value_prime": 465663215,
+            "output_xor": 2316465673
+          },
+          {
+            "x": 778798042,
+            "x_prime": 1852539866,
+            "value": 687615193,
+            "value_prime": 890912488,
+            "output_xor": 501617201
+          }
+        ]
+      },
+      {
+        "input_bit": 31,
+        "covered_output_bits": 4294967295,
+        "witnesses": [
+          {
+            "x": 524196608,
+            "x_prime": 2671680256,
+            "value": 2942319481,
+            "value_prime": 3084402026,
+            "output_xor": 414713363
+          },
+          {
+            "x": 1440871639,
+            "x_prime": 3588355287,
+            "value": 3317762468,
+            "value_prime": 2941491635,
+            "output_xor": 1787990039
+          },
+          {
+            "x": 923193536,
+            "x_prime": 3070677184,
+            "value": 4232964903,
+            "value_prime": 2283889232,
+            "output_xor": 1953270135
+          },
+          {
+            "x": 2013842058,
+            "x_prime": 4161325706,
+            "value": 3843805917,
+            "value_prime": 33175508,
+            "output_xor": 3840009481
+          },
+          {
+            "x": 538987992,
+            "x_prime": 2686471640,
+            "value": 4005828584,
+            "value_prime": 2869489401,
+            "output_xor": 1171061009
+          },
+          {
+            "x": 2089043152,
+            "x_prime": 4236526800,
+            "value": 2038005514,
+            "value_prime": 2513143969,
+            "output_xor": 3971151787
+          }
+        ]
+      }
+    ]
+  },
+  "inversions_checked": 2048,
+  "inverse_cost": "6 Feistel round functions; no candidate scan"
+}

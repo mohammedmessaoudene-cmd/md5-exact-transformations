@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "yaml_json_parse": true,
+  "version_title_creator_description_consistency": true,
+  "fabricated_public_identifiers_inserted": false,
+  "cff_full_schema_validation": false,
+  "zenodo_server_validation": false,
+  "scope": "Local syntax and selected content checks; official ingestion schemas must be checked at the later authorized deposit."
+}

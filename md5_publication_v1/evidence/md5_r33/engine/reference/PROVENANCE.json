@@ -1,0 +1,22 @@
+{
+  "reference/bitnetwork.py": {
+    "source_relative_to_project_workspace": "md5_r32/history/width_probe/R25/reference/bitnetwork.py",
+    "sha256": "46384b7beab1ffa4f5e1e1a3d73383176e7a2b141bb7f1cda5e1b98611a10958"
+  },
+  "reference/hash_models.py": {
+    "source_relative_to_project_workspace": "md5_r32/history/width_probe/R25/reference/hash_models.py",
+    "sha256": "6e4cd04dcecc56e0692ed91971fa06ad44de7732b972983f8572b4948d93b259"
+  },
+  "reference/md5_math.py": {
+    "source_relative_to_project_workspace": "md5_r32/history/width_probe/R25/reference/md5_math.py",
+    "sha256": "c2aa215e5a121907319243d701b3ba79642e07e49aac28c61bd92a8844b45b7f"
+  },
+  "reference/r30_md5_model.py": {
+    "source_relative_to_project_workspace": "md5_r30/src/md5_model.py",
+    "sha256": "94b803d6528882e7597be5da16ed12742af5938aa26975ea913da1851a7b8252"
+  },
+  "reference/wordgraph.py": {
+    "source_relative_to_project_workspace": "md5_r32/history/width_probe/R25/reference/wordgraph.py",
+    "sha256": "46ada9396685c806285c6b2b1c8303ae89ffcf160f5f0589cf8cd17285052a69"
+  }
+}

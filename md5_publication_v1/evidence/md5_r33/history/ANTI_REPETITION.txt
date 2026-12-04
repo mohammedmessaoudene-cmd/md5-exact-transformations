@@ -1,0 +1,67 @@
+# R33 — Anti-répétition : supports exacts et jointures creuses
+
+Date : 4 décembre 2026. Audit de recevabilité d’une piste, sans exécution de solveur ni benchmark.
+
+## Décision
+
+La piste est **admissible comme expérience distincte**, sous une définition opérationnelle étroite : construire effectivement, après fixation des 128 bits du digest et des constantes, des supports de facteurs; propager des domaines/supports par des opérations exactes; extraire et éliminer des relations affines XOR avec preuve de conservation et reconstruction; puis exécuter des jointures creuses réellement bornées en comptant leur coût. Elle ne sera pas nouvelle parce qu’on l’appelle « supports », « propagation », « XOR » ou « sparse join ». Elle sera distincte seulement si ces objets sont calculés sur le problème MD5 cible, et si l’on démontre quelles valuations sont retirées, préservées et reconstruites.
+
+Cette piste n’établit pas que la contraction sera petite ni qu’elle inversera MD5 à coût pratique. Le but immédiat peut être un diagnostic d’activation/rejet, mais un diagnostic ne doit pas être présenté comme une inversion.
+
+## Antécédents pertinents et frontière de nouveauté
+
+| Antécédent lu | Ce qui est déjà fait | Ce qui peut encore différer |
+| --- | --- | --- |
+| R25, `history/R25_from_archive/RAPPORT.md` | Modèle exact en facteurs; propagation de messages probabilistes; regroupements exacts locaux, extensions uniques, support préservé, régions jusqu’à six bits. Aucun avantage sur les domaines plus larges. | Construire les tables/supports joints après substitution des valeurs réelles du digest, faire une propagation déterministe qui retire des valeurs seulement si elles n’ont aucun support, garder les corrélations jointes plutôt que les seules marginales, et compter puis exécuter des jointures creuses au-delà des petites régions déjà faites. Les regroupements identiques ou une nouvelle passe de messages sont redondants. |
+| R29, `history/R29/RAPPORT_R29.md` | Projection booléenne exacte de variables internes, preuve et reconstruction; pivots MD5 retenus tous unitaires, donc substitution fonctionnelle; cas non unitaire inactif dans le modèle essayé. | Une réduction XOR doit être identifiée dans les relations/facteurs effectivement construits, sa projection prouvée équivalente, et son effet mesuré sur domaines/frontières/jointures. Répéter substitution unitaire, compatibilités polynomiales ou projection de variables sans activation nouvelle est redondant. |
+| R32, `history/AUDIT_HISTORIQUE.md`, `NEXT_CRITICAL_EXPERIMENT.txt`, `history/width_probe/SUMMARY.json`, `history/width_probe_extension/SUMMARY.json` | Trois ordres de scopes testés; aucun n’a construit ou évalué les grandes tables. Les ordres d’extension dépassent 64 bits de frontière dans le graphe dense conservateur. Les valeurs du digest n’ont pas servi à propager les supports. | Une contraction/supports réellement calculés après substitution peut découvrir des réductions conditionnées par les valeurs, non vues par les scopes. Le dépassement observé ne réfute pas ce mécanisme. Rejouer les ordres, varier uniquement seuils/délais, ou appeler une table supposée « sparse » sans la construire serait redondant ou non étayé. |
+
+La matrice R32 classe plus largement R11–R13 comme propagation, parités et relations à frontières inconnues; R13 a des exclusions conditionnelles de petits groupes. Si la nouvelle méthode s’appuie sur leurs règles exactes de parité/support, elle doit les citer et montrer une différence mesurable : cible substituée, domaine de facteur calculé, ou type de jointure nouveau. Les rapports complets R11–R15 n’ont pas été relus dans cet audit ciblé; les affirmations les concernant ci-dessus se limitent aux résumés et à la matrice lus dans `CAMPAIGN_MATRIX.md` / `HISTORY_COVERAGE.json`.
+
+## Définition minimale d’une réalisation non redondante
+
+1. **Fixer le problème.** Énoncer longueur, encodage, domaine d’entrée, IV, bourrage, les 64 étapes, digest complet Y et variables réellement libres. Substituer les bits de Y et toutes les constantes publiques avant les réductions dépendant des valeurs. Ne pas injecter le témoin source.
+2. **Matérialiser des supports.** Pour chaque facteur choisi, définir explicitement son scope et son support (valuations satisfaisantes), ou une représentation creuse équivalente. Décrire l’algorithme de construction et compter lignes/termes examinés, taille conservée et mémoire. La seule liste de scopes de R32 ne suffit pas.
+3. **Propager exactement.** Pour chaque valeur candidate d’une variable, retirer cette valeur seulement si aucune valuation du support conjoint incident ne l’étend de façon cohérente. Documenter la consistance utilisée, sa terminaison, les tables de raisons/choix et la preuve que les solutions globales restent inchangées. Une propagation locale ne prétend pas établir la satisfaisabilité globale.
+4. **Éliminer XOR avec preuve.** Convertir uniquement des relations démontrées affines sur GF(2), par exemple des supports dont la représentation XOR est certifiée, en système de parités. Pour chaque élimination, établir équivalence existentielle, conditions de cohérence et reconstruction des bits pivotés. Une parité déduite sur un échantillon, un ANF tronqué, ou un pivot dépendant de la source ne compte pas.
+5. **Joindre réellement et borner.** Exécuter des jointures creuses exactes sur les facteurs restants, avec ordre fixé avant calcul, budget de lignes/termes, tailles intermédiaires, mémoire, temps, choix de reconstruction et critère STOP. Une table de sortie petite ne borne pas le coût de sa construction. Si les limites sont dépassées, statut `STOP_SIZE/UNKNOWN`, jamais UNSAT.
+6. **Valider.** Contrôle positif exhaustif de la projection et reconstruction sur de petits systèmes; vérifier sur de vraies traces MD5 et le digest complet par une voie indépendante. Si une préimage est trouvée, la rehasher. Comparer au coût R30 en incluant construction, propagation, élimination, jointures, reconstruction et vérification.
+
+## Redites à écarter
+
+- Refaire le probe de largeur R32 ou présenter les 12 956 scopes / ordres comme une table de supports.
+- Relancer sum-product/max-product de R25, ou des marginales de bits, comme si elles étaient des domaines exacts.
+- Répéter les contractions régionales identiques de ≤6 bits; une extension n’est distincte que si elle montre une nouvelle réduction par propagation cible-dépendante ou une jointure globale creuse avec compte de coût.
+- Supprimer variables unitaires comme dans R29, avec de nouveaux noms, sans pivot non-unitaire ou résultat de résolution nouveau.
+- Effectuer seulement de l’élimination gaussienne d’équations XOR déjà connues, sans établir leur provenance du support MD5 et l’effet sur les domaines ou coût total.
+- Augmenter arbitrairement budgets, largeur ou délai du même ordre R32. Le test R32 a déjà un diagnostic de dépassement >64 bits pour ses trois ordres; une reprise exige un changement calculé (support réduit, nouvel ordre justifié ou factorisation différente).
+- Employer « exact » pour la représentation sans préciser si l’étape est une simplification nécessaire, une projection équivalente ou une décision globale.
+
+## Portée et vocabulaire des résultats
+
+Un retrait de valeurs par support prouve qu’elles n’appartiennent à aucune solution compatible avec les facteurs considérés; il ne prouve pas à lui seul qu’une solution globale existe. Une contradiction après transformations équivalentes prouve l’absence de solution uniquement dans le domaine déclaré et si la chaîne d’équivalence est vérifiée. Un arrêt de budget est inconnu. Une préimage pour quatre octets ou un domaine restreint est une préimage de ce domaine, non une méthode générale. La formulation sûre à ce stade : « piste distincte à tester; aucune contraction creuse cible-dépendante ni méthode générale pratique établie ».
+
+## Limite de cette revue
+
+Les synthèses, matrices et prompts demandés ont été consultés dans `md5_r32/history/AUDIT_HISTORIQUE.md`, `CAMPAIGN_MATRIX.md`, `HISTORY_COVERAGE.json`, ainsi que dans `md5_r32/NEXT_CRITICAL_EXPERIMENT.txt` et `md5_r32/PROMPTS_ADAPTES_MD5.txt` (ces deux derniers sont à la racine R32, pas dans `history/`). Les rapports ciblés R25 et R29 ont été lus. Aucun nouveau solveur ni benchmark n’a été lancé. La mission fournie dans ce tour est le message qui ordonne cet audit; je n’ai pas accès à un historique de mission externe au contenu transmis ici et ne prétends pas l’avoir relu.
+
+## Mise à jour R33 — exécutions exactes de supports et jointures
+
+Lecture des reçus `engine/receipts/pilot-1.json`, `pilot-2.json`, `affine-1.json` et `affine-2.json` (aucune nouvelle exécution dans cette mise à jour).
+
+- Les deux pilotes ont construit des facteurs après substitution du digest complet et exécuté GAC/supports exacts et jointures creuses. Domaine : quatre octets, 32 bits d’entrée libres; deux cibles. Ils sont tous deux `STOP_SIZE` lorsque 800 000 entrées résidentes sont dépassées (800 252 et 800 182). Plus de 6 500 jointures ont été achevées dans chaque cas; le plus grand bucket achevé a 13 bits. Aucun message n’est reconstruit et `hashlib_verified=false`.
+- Le contrôle analytique du suffixe retrouve les 608/608 bits de mots déjà exploités par R30 (Q46–Q64, 19 mots préparés). Les 4 832/4 844 bits réseau fixés hors suffixe ne sont pas des bits d’entrée; `fixed_input_bits=0` pour les deux cas.
+- Adaptation unique : compression affine exacte des supports témoins. Les deux reçus s’arrêtent à `STOP_OPS` près de 28 000 000 opérations dans l’ajustement (`witness_affine_fit`). Les compteurs déclarent 6 728 et 6 720 buckets completed, mais chacun inclut un bucket pas encore engagé. Buckets engagés calculés comme `simplified.variables - current_active_variables` : 6 727 et 6 719. Les nombres de tables affines/non affines sont 4 127/2 600 et 4 116/2 603; lignes remplacées : 113 806 et 108 712. Le coût d’ajustement ligne par ligne reste élevé (15 543 130 et 15 119 469 opérations). Statut `UNKNOWN`, aucune préimage ni gain d’inversion démontré; `fresh_independent_confirmation=false` et `hashlib_verified=false`.
+
+Cette réalisation est distincte du seul diagnostic de scopes R32, mais n’établit pas une méthode d’inversion efficace. Exclure les reprises identiques de cibles/ordre/politique/budget ou la répétition de l’ajustement affine ligne par ligne sans changement structurel. Une hypothèse ultérieure recevable pourrait dériver une preuve compacte native des témoins sans ajustement par ligne, à condition de comptabiliser son coût total; ce serait une nouvelle piste à tester, pas une validation des reçus actuels.
+
+BRANCHE PARALLÈLE À DISTINGUER
+
+Une reprise programmée antérieure porte aussi le libellé R33, avec un paquet
+annoncé MD5_R33_SUPPORTS_PROJETES_CHECKPOINT.zip. Le service rapporte un contrôle
+de corrélations locales (62 configurations et 5 contrôles positifs), ainsi
+qu’un échec de sauvegarde. Seul ce compte rendu est accessible ici ; le paquet
+n’a pas été récupéré et ces essais ne sont pas comptés comme audités ou refaits.
+Cette branche est consignée séparément dans history/PARALLEL_BRANCH_NOTE.json.
+L’identifiant stable de la présente campagne est R33_PROMPTS_MODELES_SUPPORTS.
+Les deux branches ne doivent pas être fusionnées par leur seul numéro.

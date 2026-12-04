@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "verification": "literal independent MD5 forward/backward; independent row Gaussian elimination",
+  "rectangles": 17024,
+  "dyadic_witnesses": 372,
+  "rank32_cases": 532,
+  "odd_cases": 532,
+  "all_input_bit_pairs_checked": 496,
+  "distinct_hashlib_trace_checks": 68839,
+  "elapsed_seconds": 4.288277240999832,
+  "certificate_sha256": {
+    "CERTIFICATES.json": "80fc3feb5f5570bbf7b74c8e2db4917e5e876ed09a1921088dccec344d3ff541",
+    "ALL_PARTITIONS_CERTIFICATES.json": "e7434888146fa98a3f4a6095176737333d8dc63f1597133e55a9e3dc58c7a7f3"
+  },
+  "does_not_claim": [
+    "a preimage-search success",
+    "general MD5 hardness",
+    "exclusion of alternate zero-set-equivalent keys"
+  ]
+}

@@ -1,0 +1,167 @@
+R31 — UNE SÉPARATION DIRECTE DU RÉSIDU EST-ELLE POSSIBLE ?
+Preuve, certificats exacts et limites — 4 décembre 2026
+
+1. Objet étudié
+
+L'entrée x est un entier sur 32 bits, encodé sur exactement quatre octets
+little-endian. L'empreinte Y est un MD5 standard complet. Les valeurs Q_c(x)
+désignent les mots internes de la récurrence de MD5, aux pas c = 43,44,45,46.
+Les prédictions b_c(x;Y) sont celles de R30, obtenues par inversion exacte de
+la fin du calcul. Toute préimage du digest doit satisfaire Q_c(x)=b_c(x;Y).
+
+Deux résidus équivalents pour la condition zéro sont étudiés :
+ R_X(x) = Q_c(x) XOR b_c(x;Y), dans F2^32 ;
+ R_A(x) = Q_c(x) - b_c(x;Y), modulo 2^32.
+Ils ont les mêmes zéros. Un zéro d'un seul résidu est seulement une condition
+nécessaire du MD5 complet ; il ne remplace pas la validation des 128 bits.
+
+Le problème précis est de savoir si une séparation de ces fonctions pourrait
+permettre deux listes de 2^16 éléments, plutôt qu'un parcours des 2^32 x.
+Les identités de séparation examinées sont définies ci-dessous. L'existence
+d'autres clés qui ont le même ensemble de zéros n'est pas abordée par ces preuves.
+
+2. Certificat pour les projections XOR linéaires
+
+Fixons une partition non triviale des positions d'entrée en U et V, et écrivons
+x=(u,v), en replaçant les bits dans leurs positions d'origine. Pour un masque
+lambda de 32 bits, la projection lambda·R_X est une parité de bits du résidu.
+
+Supposons qu'il existe des fonctions A et B, même arbitrairement compliquées,
+telles que l'identité suivante soit vraie pour toutes les entrées :
+ lambda·R_X(u,v) = A(u) XOR B(v).
+
+Pour tout rectangle (u0,u1,v0,v1), la différence croisée est
+ D = R_X(u0,v0) XOR R_X(u1,v0) XOR R_X(u0,v1) XOR R_X(u1,v1).
+L'identité impose lambda·D=0 : les contributions de A et de B apparaissent
+chacune deux fois et s'annulent.
+
+Si 32 différences D sont linéairement indépendantes dans F2^32, leur orthogonal
+est réduit au masque nul. Il n'existe alors AUCUN masque lambda non nul pouvant
+donner cette séparation. Cela exclut aussi une application linéaire de sortie
+non nulle produisant plusieurs composantes séparées, puisqu'au moins une ligne
+de sa matrice serait un masque non nul. Une constante affine s'annule dans les
+rectangles et ne change pas le résultat.
+
+La preuve exige seulement les témoins exacts conservés. Les points peuvent être
+trouvés au hasard ; la conclusion ne repose pas sur une hypothèse probabiliste
+une fois leurs valeurs et le rang vérifiés.
+
+3. Certificat pour les projections additives modulaires
+
+Supposons une identité, sur toutes les entrées :
+ alpha*R_A(u,v) = A(u)+B(v), modulo 2^32.
+La différence rectangle appropriée est
+ D_A = R_A(u0,v0)-R_A(u1,v0)-R_A(u0,v1)+R_A(u1,v1), modulo 2^32.
+Cette identité impose alpha*D_A=0.
+
+Si D_A est impair, il possède un inverse modulo 2^32. On obtient nécessairement
+alpha=0. Un seul rectangle impair exclut donc toutes les multiplications
+scalaires non nulles suivies de cette séparation additive.
+
+Le même témoin exclut la séparation des réductions naturelles modulo 2^k,
+1<=k<=32, et de leurs multiplications scalaires non nulles dans le module visé :
+un nombre impair reste inversible modulo chaque puissance de deux.
+Ce résultat n'exclut pas une fonction de sortie non linéaire arbitraire.
+
+4. Extension à toutes les partitions des 32 positions
+
+Pour chaque couple distinct de positions i,j, on construit des rectangles qui
+ne font varier que ces deux bits, en choisissant plusieurs fonds communs x :
+ x, x XOR 2^i, x XOR 2^j, x XOR 2^i XOR 2^j.
+
+Si une partition U/V était séparable, tout couple i dans U et j dans V devrait
+respecter l'annulation de ses différences croisées projetées. Or le certificat
+contient, pour CHACUN des 496 couples :
+ - 32 différences XOR indépendantes ;
+ - au moins une différence additive impaire.
+
+Pour n'importe quelle partition non triviale, choisissons un couple traversant
+ses deux parties. Son certificat contredit une projection séparée non nulle.
+La conclusion couvre donc toutes les partitions des positions originales :
+ (2^32-2)/2 = 2 147 483 647 partitions non ordonnées non triviales,
+dont C(32,16)/2 = 300 540 195 partitions équilibrées 16+16.
+
+Il n'a pas fallu parcourir ces milliards de partitions. La preuve combine
+496 petits certificats. Il n'a pas davantage fallu parcourir les 2^32 entrées.
+Cette économie concerne la certification d'une propriété structurelle ; elle
+n'est pas une accélération d'inversion MD5.
+
+Version compacte du même certificat
+Les 31 couples (0,j), pour j=1..31, suffisent : toute partition non triviale
+sépare le bit 0 d'au moins un autre bit. Cette étoile est un arbre couvrant des
+positions. Chacun de ses couples possède le rang 32 et un rectangle impair.
+COMPACT_STAR_CERTIFICATE.json conserve ces 31 cas et leurs 992 lignes de base,
+extraits exactement du certificat complet déjà vérifié, sans nouvelle évaluation
+MD5. Les 496 calculs réellement exécutés restent disponibles. Le nombre de
+partitions couvertes est une conclusion mathématique, pas un nombre d'essais.
+
+5. Résultats effectivement calculés
+
+Première série :
+ - trois nouvelles cibles MD5, coupures 43,44,45,46 ;
+ - partitions 16 bits bas/16 hauts, 8 bas/24 hauts, positions paires/impaires ;
+ - 36 cas, tous de rang XOR 32 et tous avec un rectangle additif impair ;
+ - 1 209 rectangles essayés, dont 1 152 lignes indépendantes conservées ;
+ - 384 contrôles séparables XOR et 384 contrôles séparables additifs passent.
+
+Extension sur une quatrième cible fraîche, coupure 43 :
+ Y = aa83be210812f6d3464889da73259dfb.
+ - les 496 couples de bits ont tous le rang 32 ;
+ - chacun possède un rectangle additif impair ;
+ - 16 706 rectangles ont été essayés ;
+ - 15 872 lignes indépendantes sont conservées ;
+ - 66 823 évaluations distinctes du préfixe dans cette exécution ;
+ - durée observée de construction environ 2,79 secondes.
+Ces durées mesurent la génération de certificats, pas un calcul de préimage.
+
+Les valeurs des quatre x, des Q, des b, des deux résidus et des différences sont
+conservées. Un autre programme les recalcule par une implémentation indépendante
+des pas de MD5 et une inversion littérale, sans employer les expressions b43,
+b44 ou b45 simplifiées. Le rang est recalculé par un autre algorithme de Gauss.
+
+Un contrôle auxiliaire, déjà exécuté, donne 372 témoins de noncompatibilité
+dyadique pour R_X : pour chaque k de 1 à 31, deux entrées égales modulo 2^k
+produisent des résidus différents modulo 2^k. Cette observation ne traite que
+l'ordre naturel des bits ; elle ne remplace pas l'analyse de permutations du
+coordinateur. Dès k=1, les résidus XOR et additif ont la même parité, donc le
+témoin exclut également la compatibilité dyadique naturelle globale de R_A.
+
+6. Limites logiques indispensables
+
+Les certificats excluent des IDENTITÉS DE FONCTIONS telles que
+ lambda·R_X(u,v)=A(u) XOR B(v) ou alpha*R_A(u,v)=A(u)+B(v).
+
+Ils N'EXCLUENT PAS une autre équation A_Y(u)=B_Y(v) qui aurait le même ensemble
+de zéros que la contrainte visée, sans reproduire les valeurs du résidu.
+Ils N'EXCLUENT PAS un changement de coordonnées non linéaire, une autre fonction
+résiduelle, un état de départ choisi différemment, des mots supplémentaires, une
+séparation conditionnelle après fixation de paramètres ou tous les MITM.
+
+L'extension à toutes les partitions est établie pour la quatrième cible et le
+résidu au pas 43. Elle ne constitue pas un théorème pour tous les digests Y.
+La première série couvre trois autres cibles et quatre coupures, avec seulement
+les trois partitions indiquées. Ne pas fusionner ces deux périmètres.
+
+Aucune borne générale de complexité de MD5 n'est démontrée. Aucune préimage
+n'a été recherchée par ces programmes. Les sources des cibles sont connues du
+générateur pour obtenir des digests valides ; elles n'interviennent pas dans le
+calcul des résidus ni dans les certificats de séparation.
+
+7. Conséquence opérationnelle
+
+La transformation immédiate du résidu R30 en deux listes indépendantes par
+séparation XOR ou additive des positions de x n'est pas disponible dans les
+classes certifiées. Refaire l'interpolation ou changer seulement le masque de
+sortie ne répare pas cette absence de séparation.
+
+Un vrai mécanisme non exhaustif doit encore construire une représentation qui
+résout les zéros sans reprendre cette identité de résidu, ou exploiter une autre
+structure. La publication de MITM sur MD5 avec des états et mots internes adaptés
+n'est ni contredite ni reproduite par ces certificats.
+
+Reproduction
+Les fichiers SUMMARY.json, ALL_PARTITIONS_SUMMARY.json et VERIFICATION.json
+donnent les compteurs et les empreintes. Exécuter verify_certificates.py pour
+rejouer seulement les certificats conservés. Exécuter separability.py ou
+all_partitions.py crée de nouvelles cibles et réécrit les reçus correspondants :
+utiliser une copie du dossier pour préserver cette livraison.

@@ -1,0 +1,11 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "packages": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "pypdf": "6.21.4",
+    "PyMuPDF": "1.26.6",
+    "PyYAML": "6.0.3"
+  }
+}

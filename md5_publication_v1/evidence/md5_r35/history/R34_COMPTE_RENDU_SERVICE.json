@@ -1,0 +1,30 @@
+{
+  "source": "Observed scheduled-run result; complete R34 package not available in this workspace",
+  "last_run": {
+    "id": "831e0833-b240-8322-8baa-9371ba8c5fc0",
+    "recorded_status": "completed",
+    "scheduled_for": "2026-12-04T02:35:21Z",
+    "started_at": "2026-12-04T02:31:17.020635Z",
+    "completed_at": "2026-12-04T02:34:54.039844Z",
+    "chat_ref": {
+      "type": "chatgpt",
+      "id": "6b1219c0-b818-83e8-8b15-b692709ce2e8"
+    }
+  },
+  "latest_result": {
+    "run_id": "831e0833-b240-8322-8baa-9371ba8c5fc0",
+    "created_at": "2026-12-04T02:34:53.509205Z",
+    "scheduled_for": "2026-12-04T02:35:21Z",
+    "completed_at": "2026-12-04T02:34:54.039844Z",
+    "content_text": "## R34 — Audit de la composition des témoins compacts\n\nLa dernière version de l’état central R33, les neuf modules de recherche, les rapports pertinents et les quatre reçus expérimentaux ont été contrôlés.\n\n**Travail effectué :**\n- Vérification des 83 empreintes internes du paquet R33 interactif.\n- Récupération effective de la branche parallèle R33 précédemment inaccessible et vérification de ses sept empreintes internes.\n- Examen ciblé des travaux R20, R29 et R33 pour éviter les répétitions.\n- Consultation de deux publications scientifiques primaires sur la synthèse des fonctions de Skolem et leurs propriétés de composition.\n- Vérification mathématique et numérique de 256 prédicats synthétiques, représentant 2 048 affectations de frontière.\n\nLa dérivation confirme qu'un témoin de reconstruction de taille constante peut coexister avec une relation de compatibilité arbitrairement complexe. La compression native des témoins ne suffit donc pas, à elle seule, à justifier une nouvelle campagne d'inversion. Cette conclusion ne constitue pas une preuve d'impossibilité générale concernant MD5.\n\n**Dossier reproductible :** [MD5 R34 — audit scientifique et réconciliation des branches](sandbox:/mnt/data/MD5_R34_AUDIT_COMPOSITION_20261204.zip).\n\nLa sauvegarde dans la bibliothèque rencontre toujours le refus AccessDeny déjà signalé. L'état central n'a pas été écrasé. Les sous-agents spécialisés demandés ne sont pas disponibles dans cette exécution ; aucune mobilisation fictive n'est revendiquée.\n\nStatut scientifique : OPEN. Statut d'exécution : CHECKPOINT. Aucun nouvel avantage d'inversion n'est établi. Aucun ancien solveur n'a été relancé inutilement.",
+    "content_truncated": false,
+    "chat_ref": {
+      "type": "chatgpt",
+      "id": "6b1219c0-b818-83e8-8b15-b692709ce2e8"
+    },
+    "is_unread": true,
+    "requires_user_action": false,
+    "is_failure_message": false
+  },
+  "independently_reproduced_here": false
+}

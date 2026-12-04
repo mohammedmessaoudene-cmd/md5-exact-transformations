@@ -1,0 +1,178 @@
+R32 — UNE PROCHAINE ÉPREUVE CRITIQUE, AVEC CONDITION DE REJET
+4 décembre 2026
+
+Décision commune : tester la faisabilité d'une élimination exacte de facteurs
+booléens par leurs tables jointes, en comptant les états de frontière AVANT de
+lancer la recherche. Cette technique est classique. Nous ne prétendons ni
+l'inventer ni avoir une raison établie d'attendre une petite frontière pour MD5.
+
+1. Différence vérifiée avec les essais du dossier
+
+R25 transmet des messages probabilistes sur un graphe cyclique : leurs marginales
+ne conservent pas toutes les corrélations. R29 projette exactement des équations
+polynomiales, mais les pivots MD5 retenus possèdent tous une définition unitaire ;
+le nombre de variables diminue sans preuve de résolution plus facile. R30/R31
+fournissent des frontières exactes et des certificats sur certaines familles.
+R32 exclut des normalisations et coordonnées précises.
+
+La réalisation envisagée conserve exactement les corrélations conjointes au
+sein de chaque facteur et comptabilise leur taille, leurs jointures et leurs
+projections. La revue des rapports R3–R29, R30/R31 et R32 n'a pas identifié
+l'exécution de cette réalisation avec ce critère de largeur. Cela ne démontre
+aucune nouveauté cryptographique et n'implique pas que toutes les archives de
+code aient été reproduites.
+
+2. Hypothèse unique, volontairement conditionnelle
+
+Après substitution du digest complet et des constantes publiques, il existe un
+ordre explicite d'élimination dont les facteurs conjoints restent assez petits
+pour que la construction d'une préimage coûte moins que la référence R30.
+
+Aucune petitesse de cette sorte n'est actuellement démontrée. Une fibre ne
+contenant qu'une préimage peut quand même exiger des intermédiaires immenses.
+Le test peut donc rejeter rapidement l'exécution envisagée. Il ne teste pas
+l'hypothèse « MD5 est facile à inverser » dans toute sa généralité.
+
+3. Mécanisme exact et connexion au vrai digest
+
+Encoder le MD5 standard à 64 étapes, avec IV, bourrage, longueur et addition
+finale standards, en facteurs booléens locaux f_j. Le digest Y fixe les 128 bits
+de sortie. Pour le premier domaine, x est exactement quatre octets little-endian,
+et ses quatre apparitions dans le calendrier MD5 réutilisent les mêmes bits.
+Une frontière équivalente déjà prouvée peut remplacer le suffixe, avec provenance.
+
+Pour éliminer un bit z, réunir tous les facteurs qui le contiennent. Soit B
+l'union de leurs variables et u=B privé de z. Construire exactement
+
+    r(u,z) = AND_j f_j(u,z),     g(u) = r(u,0) OR r(u,1).
+
+Remplacer ces facteurs par g. Aucune valeur approchée, aucune corrélation omise.
+Conserver r(u,0), ou une table de choix équivalente, pour reconstruire z quand
+g(u)=1. Après élimination de toutes les variables, la constante finale indique
+exactement si une préimage existe dans le domaine. Le parcours arrière des choix
+en produit une ; son digest complet est recalculé indépendamment.
+
+Cette opération réalise aussi le prédicat de préfixe correct
+
+    P_Y,k(p) = EXISTS s : MD5(encode(p + 2^k*s)) = Y.
+
+Ce prédicat conserve les vraies branches, contrairement au test naïf R(p)=0
+modulo 2^k. Toutefois son écriture ne fournit PAS un calcul peu coûteux : toute
+la question porte sur le coût de son élimination exacte. L'algorithme ci-dessus
+peut reconstruire une préimage en une seule élimination avec tables de choix,
+sans recompilation indépendante pour chaque préfixe.
+
+4. Coût à justifier
+
+Pour le bucket i, noter b_i=|B_i| et d_i le nombre de facteurs réunis. Une
+réalisation dense directe évalue au plus d_i*2^b_i valeurs de facteurs et stocke
+des tables de taille proportionnelle à 2^(b_i-1), plus ses tables de choix.
+Il faut ajouter construction du circuit, recherche de l'ordre, simplifications,
+stockage simultané des facteurs vivants, reconstruction et vérification finale.
+
+Une représentation creuse peut éviter certaines lignes, mais doit compter les
+supports ET le travail des jointures. Une faible taille de résultat ne borne
+pas à elle seule le travail qui l'a produit. Aucun gain de complexité n'est
+déduit du seul nombre de variables ou d'équations supprimées.
+
+5. Test discriminant bon marché
+
+Avant toute grande table, reconstruire les scopes et simuler les remplissages
+pour un petit nombre d'ordres explicitement fixés : ordre issu du circuit, ordre
+inverse vers la cible et, si son coût le permet, min-degree ou min-fill. Décrire
+exactement le graphe et le traitement des constantes ; une heuristique ne donne
+pas la largeur minimale de tous les ordres.
+
+Politique dense proposée : refuser un bucket dont la frontière après élimination
+dépasse 18 bits ou dont le nombre cumulé de lignes de jointure prévu dépasse
+2^22. Ces seuils sont des budgets de réalisation, pas des constantes de MD5.
+Un refus donne STOP_SIZE, jamais UNSAT et jamais une preuve de difficulté pour
+un autre ordre, une autre factorisation ou une représentation creuse.
+
+Contrôle positif : un petit circuit à frontière bornée dont la préimage et
+l'ensemble des valuations peuvent être comparés exhaustivement. Si un ordre
+MD5 passe le filtre, commencer sur les domaines 8/12/16 bits avec digest complet,
+vérifier projections et reconstruction, puis utiliser des cibles nouvelles de
+24/32 bits seulement si le coût prédit reste favorable. Les témoins sources
+servent à l'audit et ne sont pas donnés au résolveur. Comparer l'objectif de
+recherche identique à la référence R30, avec préparation et mémoire comptées.
+Dans cette famille de tests, tous les entiers sont encodés en QUATRE octets :
+un domaine de n bits signifie 0 <= x < 2^n, avec les bits hauts fixés à zéro,
+et ne signifie pas un changement de longueur du message.
+
+6. Condition d'abandon et pièce réellement manquante
+
+Abandonner la réalisation dense sous les ordres testés dès le dépassement du
+budget. Ne pas relancer le même schéma avec seulement un nouveau titre, quelques
+secondes de plus ou un seuil arbitrairement augmenté. Conserver le premier
+bucket excessif et sa provenance comme diagnostic reproductible.
+
+Pour reprendre cette branche, il faudrait une modification vérifiable : un
+ordre explicitement meilleur, une décomposition différente prouvée équivalente,
+ou un calcul exact des supports dont le coût de jointure est réellement faible.
+La dérivation encore manquante est précisément une borne utile sur le coût de
+ces contractions pour les contraintes dépendant du digest complet. Nous ne
+disposons pas de cette borne et ne présentons pas l'expérience comme une percée.
+
+7. Sonde effectivement exécutée dans R32
+
+Reçu : history/width_probe/SUMMARY.json. Le compilateur R25 est repris avec
+provenance ; la cible complète est 70f63b2fcbb454c2c87bcf42e6f15f4f, déjà utilisée
+dans R30 et donc non présentée comme cible fraîche. Le graphe comporte 12 956
+facteurs, 19 484 variables non fixées et 32 bits d'entrée inconnus. Les constantes
+et les 128 bits cibles sont substitués. Aucune propagation supplémentaire fondée
+sur les valeurs des facteurs ni aucune table de supports joints n'est calculée.
+
+- Ordre de création : arrêt après 33 pivots ; prochaine frontière 22 bits,
+  soit une jointure de 23 bits et 8 388 608 lignes denses prévues.
+- Ordre inverse : arrêt après 17 pivots ; prochaine frontière 19 bits,
+  soit une jointure de 20 bits et 1 048 576 lignes denses prévues.
+- Min-degree : arrêt après 9 918 pivots ; 4 189 824 lignes denses prévues,
+  auxquelles la jointure suivante ajouterait 8 192, dépassant 2^22.
+
+Ce sont des nombres d'assignations des tables conservatrices, pas un travail
+CPU effectué ni un compte complet pondéré par le nombre de facteurs. La sonde
+elle-même dure 0,463 seconde. Elle vérifie trois traces MD5 contre hashlib,
+38 868 appartenances aux facteurs et 96 cas de scopes contre une élimination
+explicite. Une chaîne de 21 variables reste de largeur 1 pour les trois ordres ;
+une clique de 19 variables passe le seuil de frontière 18, celle de 20 le dépasse.
+
+Verdict : aucun des trois ordres ne satisfait les budgets de cette réalisation
+dense. Aucune grande contraction, aucun solveur et aucune recherche de préimage
+n'ont été lancés. Ces refus ne constituent pas une borne inférieure de largeur
+optimale et ne réfutent pas une contraction creuse ou une simplification
+supplémentaire. La prochaine action n'est pas une répétition : il manque une
+réduction certifiée des supports ou un ordre dont le coût total passe le filtre.
+
+Statut final de cette branche : PROBE_COMPLETED / BUDGETED_DENSE_ORDERS_REJECTED.
+Statut de l'objectif d'inversion générale MD5 : non atteint.
+
+8. Une seule extension diagnostique pour lever l'ambiguïté du petit budget
+
+Le premier résultat min-degree s'arrêtait à une frontière de 12 bits pour une
+raison de budget cumulé. Il n'établissait donc pas une forte largeur. Afin de
+distinguer ce simple arrêt de la croissance ultérieure, un protocole séparé a
+été écrit AVANT calcul : mêmes trois ordres et même code, frontière maximale 64,
+plafond cumulé 2^256, cinq secondes par ordre, aucune table jointe. Cette unique
+extension figure dans history/width_probe_extension/. Le reçu initial reste
+inchangé et les préfixes de 33, 17 et 9 918 pivots sont vérifiés identiques.
+
+Résultats :
+- Création : 41 pivots simulés, puis prochaine frontière 66 bits ; jointure dense
+  de 67 bits, soit 2^67 lignes conservatrices.
+- Inverse : 188 pivots simulés, puis prochaine frontière 65 bits ; jointure de 66 bits.
+- Min-degree : 14 929 pivots simulés, puis prochaine frontière 65 bits ; jointure
+  de 66 bits. La frontière maximale déjà simulée vaut 64 bits.
+
+Les trois ordres atteignent donc une frontière supérieure à 64 dans leurs
+préfixes, et pas seulement le petit plafond initial. Aucun délai n'est atteint :
+le plus long ordre prend 0,476 seconde. Total 0,880 seconde, mémoire maximale observée
+88 484 Kio (environ 86,4 Mio). Aucun de ces nombres de lignes n'a été matérialisé.
+
+Le graphe retire les positions fixées, sans exploiter les valeurs des bits du
+digest : il ne s'agit pas d'une simplification particulière à cette cible.
+Le constat porte uniquement sur ces ordres dans ce graphe conservateur et cette
+représentation dense. Il ne fournit aucune borne de largeur minimale ni de coût
+des supports creux. Une réduction des supports ou une autre factorisation doit
+être démontrée et chiffrée pour justifier une reprise ; aucune nouvelle extension
+de délai ou de seuil n'a été exécutée.

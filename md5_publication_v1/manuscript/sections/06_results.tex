@@ -1,0 +1,208 @@
+\section{Experimental Protocol and Results}
+\label{sec:results}
+
+\subsection{Evidence, Sampling, and Timing Boundaries}
+
+The results below are reconstructed from preserved execution receipts. The
+analysis script recomputes medians, counts, ratios, interval unions, and storage
+differences, and checks them against the archived summaries. It does not rerun
+the searches. Every quantity displayed in this section has a source and transformation in
+\texttt{data/CLAIM\_EVIDENCE.json}. R30 tests scalar enumeration; R33 tests exact
+support elimination; R35 tests affine reasoning coupled to exact local tables.
+Their different objectives and stopping rules prevent pooling their timings
+into a single solver ranking.
+
+The experimental unit is a target digest, not a timing repetition or an
+auxiliary constraint. R30 has six confirmation targets following pilot
+selection, and a separate target for a full $2^{32}$ traversal. R33 has two
+targets. R35 has one target used in six overlapping control domains. Both
+R33 and R35 adaptations reuse their pilot cases. Initial protocols were saved
+before target generation; adaptation protocols preceded their respective
+adapted executions, but did not create independent confirmation samples.
+Solver processes received digests and public domains rather than the complete
+source messages. This is logical separation within the experiment, not an
+externally blinded trial.
+
+The recorded environment used Python 3.12.16 on Linux x86-64 and GCC 14.2.0.
+R30's sequential runs were pinned to logical CPU 0. All compared C kernels
+used \texttt{-O3 -fno-tree-vectorize}; the host was not isolated. The archive
+does not identify the CPU model or establish fixed clock rates. Timings are
+elapsed wall times. R30 includes target preparation, the native scan, and
+full-digest validation of filter survivors. Compilation, library loading, and
+additional Python oracle checks are outside that interval. R33 and R35
+filter times include child-process startup, circuit construction, preprocessing,
+and reasoning. Instrumented work units and storage entries are explicitly
+defined accounting quantities, not CPU instructions, hash equivalents, or
+exact Python allocation sizes.
+
+\subsection{R30: A Constant-Factor Scalar Enumeration Result}
+
+Three pilot targets on $2^{20}$-input domains selected cut 43 from cuts
+43--46 by the median of the per-target median times. The source hashes and
+policy were then frozen. Confirmation used six fresh targets: three from all
+three-byte messages and three from four-byte little-endian encodings whose
+high byte is zero. Thus each confirmation domain contains $2^{24}$ messages.
+Each of cuts 43, 61, and 64 performed five complete scans per target, for
+90 scans overall. Target and method order were shuffled within repetition
+blocks. Early stopping was disabled, avoiding dependence of scan time on the
+source's position in the interval.
+
+\input{generated/r30_confirmation_table.tex}
+
+Cut 61 is the relevant local comparator: it already performs an early state
+comparison and fully validates survivors. Cut 64 evaluates every candidate
+through the complete digest. Table~\ref{tab:r30-confirmation} reports all
+per-target medians. The ratio of the cut-61 median to the cut-43 median ranges
+from 1.369 to 1.459, with a median across targets of 1.422. On every target,
+the largest recorded cut-43 time is below the smallest cut-61 time.
+Figure~\ref{fig:r30-ratios} also displays the variation within each target;
+neither its ranges nor the six-target range are confidence intervals.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/r30_confirmation_ratios.pdf}
+\caption{R30 confirmation against the scalar cut-61 comparator. Open circles
+are elapsed-time ratios from the same repetition block; horizontal segments
+span those five observed ratios. Diamonds are ratios of the five-run medians,
+which need not equal medians of ratios. Blocks are sequential, not simultaneous
+paired measurements. These are six targets and five repetitions, not 30 targets.}
+\label{fig:r30-ratios}
+\end{figure}
+
+This is a reduction in work per visited candidate. Every confirmation run
+still visits all $2^{24}$ candidates, and every accepted survivor must satisfy
+the complete 128-bit digest. The result does not establish a reduced search
+exponent. The suffix-reversal optimization has prior implementations; these
+measurements compare the archived scalar kernels, not Hashcat, SIMD code, or
+a GPU implementation. Disabling automatic vectorization makes this local
+comparison controlled but restricts its practical interpretation.
+
+A separate fresh target was scanned over all $2^{32}$ four-byte inputs, using
+four workers and 16 disjoint shards per method. Reaggregation confirms complete
+coverage for both cuts and one matching message. Cut 43 retained two stage
+survivors; cut 61 retained five. Recorded wall times, including process-pool
+overhead, were 59.800 and 83.902 seconds, respectively. Their ratio is 1.403.
+There was one run per method in fixed order, cut 43 first, so this observation
+provides coverage validation and descriptive timing rather than another
+repeated performance experiment. Sums of shard elapsed times are not CPU-time
+measurements.
+
+\subsection{R33: Exact Elimination and Witness Storage}
+
+R33 encodes full MD5 on two four-byte targets as 12,956 factors and 19,612
+nonconstant Boolean variables. Each run has a 15-second internal limit,
+a 20-second subprocess limit, 512 MiB address space, at most 131,072 rows per
+relation, 800,000 accounted support-and-trace entries, and 28 million charged
+work units. Table~\ref{tab:r33} distinguishes installed pivots from merely
+completed projection calculations.
+
+\input{generated/r33_table.tex}
+
+Preprocessing leaves 5,440 and 5,452 network bits fixed, including the
+128 supplied digest bits, but fixes none of the 32 message bits. The 608
+known bits in words $Q_{46}$ through $Q_{64}$ agree with the already available
+suffix reversal. They therefore check the encoding rather than demonstrate
+additional information about the message. The initial runs complete 6,523
+and 6,516 joins, emitting 395,076 and 395,178 rows across many tables. These
+are auxiliary relation rows, not distinct message candidates.
+
+Both initial runs stop at the cumulative representation budget, although the
+largest accepted table contains only 1,024 rows. Reconstruction traces account
+for roughly 399,000 entries at each stop. The adaptation therefore fits affine
+expressions to witness tables, verifies each expression on its complete stored
+support, and retains a table whenever the fit fails. It compresses 4,127 and
+4,116 witnesses. Subtracting two stored integers per compressed witness from
+the replaced row counts gives savings of 105,552 and 100,480 accounted entries
+at the same installed prefix.
+
+These are representation savings, not completed inversions. Fitting and
+verification consume enough charged work that both adapted runs stop earlier
+in the contraction order. Their lower peak RSS cannot be interpreted as a
+memory reduction for an identical completed workload. Each adapted receipt
+counts one projection whose witness processing was interrupted before
+installation; the installed-pivot counts are therefore 6,727 and 6,719.
+All four outcomes remain UNKNOWN, with no reconstructed MD5 preimage.
+
+\subsection{R35: Group Exclusion and Affine Closure}
+
+The synthetic control family demonstrates collective exclusion before the MD5
+tests. At parameters $m=3,8,32$, the excluded groups contain $2^{12}$,
+$2^{27}$, and $2^{99}$ assignments, respectively. Separate audit code replays
+the constructive certificates. This establishes the mechanism on that
+structured family. The recorded construction times omit serialization and
+certificate replay, and the stored hexadecimal-mask format is not a
+linear-bit-size certificate. No MD5 acceleration follows from these controls.
+
+For MD5, one fresh digest defines cubes with 2, 8, or 20 free low message bits.
+At each width, one prefix contains the source witness and another flips fixed
+bit 31. The fixed prefix is public information supplied to both methods.
+Opposite cubes are verified empty rather than assumed empty. Widths are nested
+within each class: six exhaustive audits involve 2,097,672 evaluations but
+only 2,097,152 distinct messages. The same witness appears in all three
+containing cubes.
+
+\input{generated/r35_table.tex}
+
+Each configuration has 12 internal seconds, a 20-second subprocess limit,
+512 MiB address space, 28 million preprocessing units, 80 million affine
+units, and at most 12 passes. The four-million-word accounting cap covers the
+basis and, in the adaptation, the normal-form cache. All initial runs exhaust
+their affine work budget before completing the first pass. Repeated normal
+forms account for approximately 60.8--63.5 million units of that work.
+
+The adaptation shares substitutions in a directed acyclic dependency order,
+without weakening the equations or enlarging the budgets. It completes
+11, 5, 4, 4, and 9 passes to fixed points in five cases. The empty $2^{20}$
+cube reaches the 12-pass cap without a fixed-point conclusion. Between 77 and
+364 auxiliary support rows are deleted, but no cube is excluded and no
+message is returned. Figure~\ref{fig:r35-work} explains the operational change:
+shared forms allow more closure progress within the charged budget. It does
+not compare identical amounts of reasoning work or establish a CPU speedup.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/r35_cost_by_domain.pdf}
+\caption{R35 observed costs on one digest. Filter curves show single runs and
+remain UNKNOWN at every point; C curves show medians of three completed
+reference calls. Both C cuts are displayed separately, avoiding a curve formed
+by selecting the better comparator at each size. The containing cubes allow
+the reference to stop at the first witness. The different Python-process and
+resident-C timing boundaries are retained explicitly. Lines connect the three
+tested sizes and do not estimate a scaling law.}
+\label{fig:r35-cost}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/r35_work_diagnostic.pdf}
+\caption{R35 charged affine work. Each pair contains the initial and DAG
+versions. Labels give the stopping class (F: fixed point; B: budget) and number
+of completed passes. Every outcome remains UNKNOWN. The dotted line is the
+80-million-unit cap; the final DAG case instead reaches its pass cap. Cache
+writes are included in DAG normal-form work. These implementation counters
+are a budget diagnostic, not a hardware-independent instruction metric.}
+\label{fig:r35-work}
+\end{figure*}
+
+Table~\ref{tab:r35} and Fig.~\ref{fig:r35-cost} report both C comparators
+separately. On the empty $2^{20}$ cube, the adapted filter takes 1.886 seconds
+without a decision, while cut 43 completes in a median of 0.05344 seconds.
+The observed filter cost is approximately 35.3 times that reference cost.
+A filter-then-fallback procedure must additionally pay for enumeration after
+UNKNOWN. This example establishes no benefit for that implementation, but its
+unequal runtime boundaries do not establish an implementation-independent
+lower bound. Microsecond timings on the smallest cubes are descriptive.
+
+\subsection{Validation and Scope}
+
+Preserved audits compare the circuit to independent MD5 calculations, enumerate
+small relation systems, check witness reconstruction, and compare scalar and
+shared affine projections. R35's reported factor-system checks include 4,112
+initial cases and 2,500 adaptation cases. These are correctness controls,
+not additional MD5 targets. Separate agents and oracle code provided internal
+cross-checks; no external human review or external reproduction is claimed.
+Finite tests do not prove universal program correctness, and the internal
+work counters were not all reconstructed by a second implementation. Together,
+the receipts support a local scalar enumeration benefit and specific limits
+of two constraint-processing implementations. They establish neither general
+MD5 inversion nor impossibility of other methods.

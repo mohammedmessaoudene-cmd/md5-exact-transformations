@@ -1,0 +1,226 @@
+{
+  "order": "creation",
+  "status": "STOP_FRONTIER",
+  "initial_variables": 19484,
+  "eliminated_before_stop": 41,
+  "remaining_variables": 19443,
+  "max_completed_frontier_bits": 56,
+  "sum_dense_joint_assignments": 216278386796867584,
+  "stopped_bucket": {
+    "pivot": 43,
+    "frontier_bits": 66,
+    "joint_bits": 67,
+    "joint_states": 147573952589676412928
+  },
+  "elapsed_seconds": 0.058111899999858,
+  "records": [
+    {
+      "pivot": 2,
+      "frontier_bits": 11,
+      "joint_states": 4096
+    },
+    {
+      "pivot": 3,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 4,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 5,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 6,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 7,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 8,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 9,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 10,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 11,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 12,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 13,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 14,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 15,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 16,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 17,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 18,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 19,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 20,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 21,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 22,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 23,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 24,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 25,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 26,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 27,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 28,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 29,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 30,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 31,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 32,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 33,
+      "frontier_bits": 15,
+      "joint_states": 65536
+    },
+    {
+      "pivot": 34,
+      "frontier_bits": 12,
+      "joint_states": 8192
+    },
+    {
+      "pivot": 35,
+      "frontier_bits": 22,
+      "joint_states": 8388608
+    },
+    {
+      "pivot": 36,
+      "frontier_bits": 23,
+      "joint_states": 16777216
+    },
+    {
+      "pivot": 37,
+      "frontier_bits": 33,
+      "joint_states": 17179869184
+    },
+    {
+      "pivot": 38,
+      "frontier_bits": 34,
+      "joint_states": 34359738368
+    },
+    {
+      "pivot": 39,
+      "frontier_bits": 44,
+      "joint_states": 35184372088832
+    },
+    {
+      "pivot": 40,
+      "frontier_bits": 45,
+      "joint_states": 70368744177664
+    },
+    {
+      "pivot": 41,
+      "frontier_bits": 55,
+      "joint_states": 72057594037927936
+    },
+    {
+      "pivot": 42,
+      "frontier_bits": 56,
+      "joint_states": 144115188075855872
+    }
+  ],
+  "initial_prefix_length_verified": 33,
+  "initial_prefix_identical": true,
+  "max_process_rss_kib_after_order": 53244
+}

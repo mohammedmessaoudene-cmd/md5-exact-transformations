@@ -1,0 +1,133 @@
+CONTRE-REVUE INDÉPENDANTE — R31
+
+VERDICT
+Aucun défaut bloquant détecté dans les certificats et les modèles relus.
+Les résultats autorisent des exclusions mathématiques précises. Ils n'apportent
+pas une nouvelle méthode générale de préimage ni un nouveau gain de coût.
+Les sept recherches SMT sont UNKNOWN dans les budgets exécutés.
+
+1. SÉPARATION EN DEUX GROUPES D'INCONNUES
+
+Les 36 certificats initiaux (trois cibles, quatre coupures, trois partitions)
+ont été rejoués avec une implémentation MD5 distincte. Les valeurs rétrogrades
+sont obtenues par inversion littérale des pas, sans employer les expressions
+b43, b44 et b45 de l'implémentation expérimentale.
+
+Résultat : 1 152 rectangles retenus et 372 contre-exemples de compatibilité
+dyadique vérifiés ; les 36 matrices ont rang 32 et possèdent le témoin additif
+impair requis. Les calculs de rang de l'audit utilisent des pivots de poids
+faible, contrairement au code producteur des certificats.
+
+Sur une quatrième cible fraîche, le certificat compact du résidu 43 contient
+les 31 couples de bits (0,j), avec j=1..31. L'audit a recalculé ses 992 rectangles
+et confirme le rang 32 et un témoin additif impair pour chaque couple.
+Toute bipartition non triviale sépare le bit0 d'au moins un j. Ces 31 certificats
+excluent donc la classe déclarée pour toutes les bipartitions des positions
+d'entrée de cette cible. Les 2^31-1 partitions couvertes sont une conséquence
+du théorème de coupure d'un graphe connecté ; elles n'ont pas été énumérées
+comme autant d'expériences.
+
+La classe exclue concerne les identités séparables des résidus : projections
+linéaires XOR non nulles du résidu XOR et multiples scalaires modulaires non
+nuls du résidu additif. L'exclusion ne porte pas sur toutes les clés possibles
+qui décriraient seulement le même ensemble de zéros.
+
+Un contrôle construit dans l'audit démontre cette limite : son résidu possède
+un rang croisé XOR32 et une différence additive impaire, alors que son ensemble
+de zéros est exactement u=v, connu immédiatement. Voir COST_AND_SCOPE.txt.
+
+2. RELÈVEMENT DES BITS ET TRIANGULARITÉ
+
+L'audit a recalculé 2 074 paires retenues de la branche rootlab. Elles certifient
+12 288 dépendances : chacune des 32 sorties de chacun des 12 résidus dépend
+de chacun des 32 bits d'entrée. Une simple permutation des bits d'entrée et
+de sortie ne peut donc rendre ces fonctions résiduelles triangulaires.
+
+Les 12 préimages véritables satisfont bien leur équation résiduelle. Pourtant,
+le relèvement naïf des préfixes les élimine : la première élimination invalide
+a été rejouée dans chaque cas et les résultats complets de cette procédure
+concordent avec les journaux. Ce serait une erreur de traiter ses ensembles
+vides comme une preuve UNSAT du problème MD5.
+
+Les 48 contrôles sur la fonction triangulaire 3x+1 ont aussi été rejoués.
+Le contrôle Feistel de six tours possède un graphe de dépendance complet et
+un inverse explicite. Les 1 024 dépendances ont été vérifiées indépendamment.
+Sa réversibilité découle de l'identité de chaque tour :
+  (a,b) -> (b,a xor F(b)), inverse (c,d) -> (d xor F(c),c).
+Un graphe de dépendance complet ne constitue donc pas une preuve de difficulté.
+
+3. RÉSOLUTION SYMBOLIQUE
+
+Les modèles full64, boundary46 et filter43 ont été relus. La frontière46
+impose q43=b43, q44=b44, q45=b45 et q46=c46 ; les étapes inverses garantissent
+alors le digest complet pour le même message. filter43 est seulement une
+condition nécessaire ; le moteur vérifie128 bits et bloque un modèle faux.
+
+L'interface de recherche reçoit le digest et le domaine public. Le paramètre
+facultatif fixed_x du générateur n'est pas utilisé par run_case. Les messages
+de contrôle restent dans un dossier distinct et sont lus par l'auditeur pour
+vérifier que les cibles possèdent bien une préimage dans le domaine déclaré.
+Cette séparation est logicielle, pas un aveugle externe.
+
+L'audit a reconstruit les cinq requêtes initiales et les deux requêtes adaptées.
+Leurs empreintes SHA256 concordent. Les quatre sources gelées de la phase
+initiale sont inchangées. Le mécanisme de blocage incrémental a été vérifié
+sur un contrôle indépendant minuscule : un modèle satisfaisant, puis UNSAT
+après exclusion de ce modèle dans un système ne possédant que celui-ci.
+
+Les cinq recherches initiales (trois modes sur une cible 16 bits, puis une cible
+24 bits et une cible 32 bits) sont UNKNOWN. Les deux recherches de l'adaptation
+de compilation le sont aussi. Les budgets demandés sont30 ou60 secondes selon
+le cas ; les temps réels et la préparation sont conservés dans les reçus.
+La baisse du nombre de variables SAT de l'adaptation n'est pas une résolution.
+
+Le récapitulatif final a été rapproché des sept reçus : quatre digests distincts,
+300,720 secondes de durées mesurées cumulées, aucune préimage symbolique obtenue.
+Les empreintes du second gel de compilation sont également inchangées.
+Deux références R30, exécutées après les recherches symboliques, ont retrouvé
+les cibles de 16/24 bits en 0,003318 s et 0,465490 s. Les deux témoins ont été rehachés
+par l'auditeur. Ces références utilisent stop_at_first=true et les mêmes cibles ;
+elles ne sont pas des réussites du solveur symbolique. Aucune référence de32bits
+n'a été réexécutée par l'audit.
+
+Deux limites de mesure doivent être conservées :
+- total_seconds est échantillonné avant solver.close(), donc exclut la destruction
+  du contexte. Cela ne change pas le verdict d'absence de préimage obtenue.
+- max-memory et num-allocs de Z3 peuvent cumuler des informations au niveau du
+  processus. Ne pas les interpréter comme une mémoire exclusive de chaque cas.
+
+Les décisions ou conflits SAT ne représentent pas un nombre de messages
+complets examinés. L'absence de boucle explicite d'énumération n'est pas une
+preuve de gain algorithmique. UNKNOWN ne prouve ni absence de solution ni
+complexité inférieure. Aucune comparaison favorable de coût n'est revendiquée.
+
+4. CONSÉQUENCE POUR LA DIRECTION DE RECHERCHE
+
+Les relations R30 ne deviennent pas des clés de rencontre séparables par un
+simple partage des bits dans la classe certifiée, et ne permettent pas le
+relèvement naturel des bits faibles. Il faut changer la représentation des
+solutions ou introduire une autre structure, pas simplement permuter les bits.
+
+Les possibilités non exclues comprennent des clés équivalentes seulement sur
+les zéros, des changements de variables non linéaires et des structures internes
+tenant compte des retenues et des réemplois de mots. Aucune de ces possibilités
+n'est acquise par cette mission ; leur coût de construction reste à démontrer.
+
+L'audit fournit un modèle conditionnel du coût de conversion pseudo-préimage
+vers IV fixé : T(N)=N*2^k+2^n/N. Sous ses hypothèses, le minimum est de l'ordre
+2^(1+(n+k)/2). Ce modèle montre une difficulté supplémentaire de raccordement ;
+il n'est pas une borne universelle de la préimage MD5.
+
+5. REÇUS ET REPRODUCTIBILITÉ
+
+CERTIFICATE_AUDIT.json : 36 cas initiaux et compatibilité dyadique.
+STAR_AUDIT.json : certificat compact couvrant toutes les bipartitions de la
+  cible supplémentaire, dans la classe d'identités déclarée.
+LIFTING_AUDIT.json : dépendances, pertes de préimages et contrôles positifs.
+SOLVER_RECEIPT_AUDIT.json : intégrité des requêtes et des sources, statuts.
+COST_AND_SCOPE.txt : critères de coût, preuves de portée, contre-exemple de zéros.
+
+Les scripts d'audit importent l'oracle R30 dans le dossier frère md5_r30/audit.
+Le modèle SMT importe md5_r30/src/md5_model.py. Ces dépendances doivent être
+jointes à la livraison en conservant leur structure relative. Aucune nouvelle
+recherche SMT ni aucun parcours lourd n'a été relancé par cette contre-revue.

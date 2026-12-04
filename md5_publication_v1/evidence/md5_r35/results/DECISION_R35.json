@@ -1,0 +1,22 @@
+{
+  "scientific_status": "OPEN",
+  "general_success": false,
+  "local_md5_gain": false,
+  "completed": [
+    "anti-repetition gate",
+    "proof and positive synthetic control",
+    "six scalar-normal-form pilot runs",
+    "one DAG implementation adaptation on same six public cubes",
+    "independent audits"
+  ],
+  "first_obstacle": "Repeated exact normal form computation exhausted work budget in first pass.",
+  "adaptation_result": "Five exact affine-relational fixpoints and one twelve-pass cap, with no group excluded.",
+  "scope_of_negative_result": "The implemented affine closure on these fixed finite domains and target; not all algebraic methods or an impossibility theorem for MD5.",
+  "forbidden_automatic_repeat": [
+    "More time on the same five unchanged fixpoints",
+    "Calling auxiliary support pruning input-space reduction",
+    "Recounting nested cubes as disjoint",
+    "Calling the synthetic construction an MD5 preimage method"
+  ],
+  "next_hypothesis_gate": "Any new method must retain a specific non-affine correlation absent from this closure, with a sound rule and a test showing strict additional power before a new MD5 campaign. Compare to R25 jointures and R29 polynomial projections, charge representation growth and verification; generic higher-degree language alone is insufficient."
+}

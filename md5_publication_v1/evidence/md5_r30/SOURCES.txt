@@ -1,0 +1,39 @@
+SOURCES ET PROVENANCE — consultées le4décembre2026
+
+S1. R.Rivest. The MD5 Message-Digest Algorithm. RFC1321, avril1992.
+https://www.rfc-editor.org/rfc/rfc1321.html
+Spécification des pas, rotations, ordre des mots, IV, padding et sortie.
+L'analyse de sécurité historique du RFC n'est pas un état des lieux actuel.
+Nos équivalences et comptes de coût sont dérivés de cette spécification.
+
+S2. Jian Guo, Haoran Li, Meicheng Liu, Shichang Wang, Tianyu Zhang.
+Dual-Syncopation Meet-in-the-Middle Attacks: New Results on SHA-2 and MD5.
+EUROCRYPT 2026 / Cryptology ePrint Archive2026/353.
+Notice primaire : https://eprint.iacr.org/2026/353
+PDF consulté : https://opencryptology.org/2026/353.pdf
+Dépôt auteur : https://github.com/shichang-wang/dual-sync-MITM
+La notice annonce une version majeure révisée d'une publicationEUROCRYPT 2026.
+Le PDF de 66pages indique2^122.4 dans le tableau1, mais2^122.5 dans le tableau26
+et l'annexeE.2. Les chiffres sont attribués aux auteurs, non reproduits ici.
+Le dépôt consulté contient des démonstrationsSHA256-44 ; il ne constitue pas
+un démonstrateur de préimageMD5 complète pratique dans notre mission.
+Voir literature/REVUE_SOURCES.txt pour la revue des sources primaires et limites.
+
+S3. Archives fournies par l'utilisateur, versionR29du10novembre2026.
+RAPPORT_R29.md : file_000000008d3881f4a6c11021ba0ed053.
+PREUVE.md : file_00000000870c81f49ba8fc1ec325c888.
+SUMMARY(20261110-042811).json : file_00000000f1bc81f4b8e520c242527fd1.
+GIGA_PROMPT_R29.txt : file_00000000bd4481f4be317d830d6ab7ec.
+Ces textes ont été lus ; leurs expériences ne sont pas annoncées comme rejouées.
+Copie de la preuve, du résumé et du prompt dans history/.
+
+S4. Résultats de cette missionR30, calculés localement.
+results/pilot_raw.jsonl ; results/confirmation_raw.jsonl ;
+results/full32_results.json ; résultats agrégés et audits correspondants.
+Les scripts et les SHA256 permettent de retrouver la provenance des mesures.
+
+ANTÉRIORITÉ
+L'inversion de pas et le retrait d'un suffixe connu sont des transformations
+classiques de circuits réversibles. Aucune nouveauté scientifique ni priorité
+n'est revendiquée pour nos filtres. La preuve et les mesures de leur application
+précise au domaine numérique déclaré sont les livrables de cette mission.

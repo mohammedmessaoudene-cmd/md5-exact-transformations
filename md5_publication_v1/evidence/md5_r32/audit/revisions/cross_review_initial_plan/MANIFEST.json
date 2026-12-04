@@ -1,0 +1,11 @@
+{
+  "status": "EXACT_BYTES_PRESERVED",
+  "reconstruction_required": false,
+  "reason": "Current source and output already exactly match the frozen plan and executed receipt. R4 dependency declaration is a prospective metadata correction, not recovery of changed code.",
+  "sha256": {
+    "CROSS_REVIEW.json": "9f202e8bea4b0367268715571a2e83c0d6646a9ed61298a32017106e27175835",
+    "EXECUTION_RECEIPT.json": "5b250583fdde7ae7b75476a3cec11de8b4cd697baa8959f29c66dbc90445f861",
+    "PLAN.json": "29e91887bef51d0368fb2f4002b0bc5800b3fc6bd0c32144c4af33611a8cee59",
+    "cross_review.py": "5970dea95061f31d941373246737e2597346d582990a8b73c818903eceed139e"
+  }
+}

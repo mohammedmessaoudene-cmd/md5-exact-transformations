@@ -1,0 +1,225 @@
+R31 — POURSUITE DE LA RÉSOLUTION DIRECTE DES RELATIONS MD5
+4 décembre 2026 — Recherche pour Mohammed Messaoudene
+
+RÉSULTAT ESSENTIEL
+
+La poursuite demandée a été exécutée sur trois voies concrètes : séparation des
+inconnues, reconstruction bit par bit et résolution symbolique exacte. Elle n'a
+pas fourni la méthode générale et rapide « MD5 complet -> entrée » recherchée.
+Aucun nouveau gain d'inversion n'est démontré dans R31. Le bénéfice constant
+mesuré dans R30 reste un résultat distinct, qui n'est pas compté une deuxième fois.
+
+Cette exécution donne néanmoins des conclusions vérifiables sur les raccourcis
+testés : certaines séparations directes sont exclues par des certificats exacts,
+la reconstruction naïve bit par bit élimine de vraies solutions, et les solveurs
+exécutés restent indécis malgré une réduction de leur taille interne.
+Ces résultats ne constituent pas une preuve d'impossibilité générale de MD5.
+
+1. LE POINT DE REPRISE
+
+R30 a transformé une inversion locale en filtre de recherche. Pour quatre octets
+d'entrée, seul le mot M0=x varie. Le digest cible Y permet de remonter les pas
+dont les mots sont connus. On obtient notamment, modulo 2^32 :
+
+  Q45(x)+x=C49(Y),
+  b45=C49-x,
+  b44=A48-(B48 xor b45),
+  b43=A47-(q46 xor b45 xor b44).
+
+Le filtre Q43=b43 permet un rejet précoce. La conjonction des quatre égalités
+Q43=b43, Q44=b44, Q45=b45 et Q46=q46 est équivalente au MD5 complet dans ce
+domaine. Le suffixe reste pris en compte par ses inversions exactes.
+
+Le gain R30 provenait d'un calcul plus court pour chaque candidat. R31 cherche
+une façon de produire les candidats sans effectuer ce parcours exhaustif.
+Tous les essais de cette continuation conservent l'IV, les constantes, les
+retenues, le remplissage et la sortie de 128 bits du véritable MD5.
+
+2. VOIE A : DÉCOUPER L'ENTRÉE EN DEUX GROUPES INDÉPENDANTS
+
+L'idée examinée est x=(u,v), par exemple 16 bits dans chaque groupe. Si une
+contrainte peut s'écrire A_Y(u)=B_Y(v), et si chaque clé se calcule séparément
+à faible coût, deux listes de 2^16 éléments peuvent éviter l'examen des 2^32
+couples. Le simple changement de notation x=u+2^16*v ne donne pas cette propriété.
+
+Nous avons testé deux représentations de la condition zéro :
+  R_X(x)=Q_c(x) xor b_c(x;Y),
+  R_A(x)=Q_c(x)-b_c(x;Y), modulo 2^32.
+Les coupures c sont 43, 44, 45 et 46. Un seul résidu nul est une condition
+nécessaire, pas une validation complète du digest.
+
+Pour une identité séparable R(u,v)=A(u)+B(v), les quatre coins d'un rectangle
+vérifient nécessairement :
+  R(u0,v0)-R(u1,v0)-R(u0,v1)+R(u1,v1)=0.
+Un rectangle contraire suffit à réfuter l'identité. Pour XOR, les quatre
+contributions sont combinées par XOR. Ces tests sont exacts, sur des entiers.
+
+Nous avons renforcé cette vérification pour couvrir des familles de projections :
+- 32 différences XOR indépendantes excluent toute parité non nulle des bits
+  du résidu qui deviendrait A(u) xor B(v) ;
+- une différence additive impaire exclut tout multiple scalaire non nul du
+  résidu qui deviendrait A(u)+B(v) modulo 2^32.
+Les fonctions A et B ne sont pas limitées à des polynômes simples. Les restrictions
+portent sur la représentation du résidu et sur la transformation de sa sortie.
+
+Première série exécutée : trois cibles nouvelles, quatre coupures et trois
+partitions (16+16, 8+24, positions paires/impaires), soit 36 cas. Tous possèdent
+les certificats de rang 32 et un rectangle additif impair. Les contrôles positifs
+séparables passent : 384 cas XOR et 384 cas additifs.
+
+Extension sur une quatrième cible précise :
+  Y=aa83be210812f6d3464889da73259dfb ; coupure 43 ; 32 bits d'entrée libres.
+Pour les 496 couples de positions, les témoins donnent le rang 32 et une différence
+additive impaire. La preuve couvre donc toutes les bipartitions non triviales
+des 32 positions dans les classes annoncées, soit 2^31-1 partitions non ordonnées.
+Ce nombre est déduit mathématiquement ; nous n'avons pas exécuté autant d'essais.
+La construction a utilisé 16 706 rectangles et 66 823 évaluations distinctes.
+
+Un certificat compact a été extrait sans nouveau calcul : les 31 couples (0,j)
+traversent nécessairement toute bipartition non triviale. Leurs 992 rectangles
+suffisent à vérifier la conclusion. Les données complètes restent conservées.
+
+La vérification indépendante a recalculé 17 024 rectangles, 68 839 traces contrôlées
+avec hashlib et les rangs par un autre algorithme. Tous concordent.
+
+LIMITE IMPORTANTE DE CETTE PREUVE
+Elle exclut des identités sur les valeurs du résidu. Elle n'exclut pas une autre
+équation qui aurait seulement les mêmes solutions, ni un changement non linéaire
+de coordonnées, ni toutes les méthodes de rencontre au milieu. L'extension à
+toutes les partitions concerne une cible et le résidu 43, pas tous les digests.
+
+L'auditeur a construit un contre-exemple explicite : un résidu possédant un rang
+XOR croisé 32 et un rectangle additif impair, mais dont les zéros sont simplement
+u=v. Cela prouve pourquoi il serait faux de transformer notre certificat en une
+exclusion générale des méthodes rapides. Voir audit/COST_AND_SCOPE.txt.
+
+3. VOIE B : RECONSTRUIRE x BIT PAR BIT
+
+Une reconstruction progressive modulo 2, puis 4, puis 8 peut fonctionner si
+la valeur du résidu modulo 2^k dépend seulement de x modulo 2^k. Dans ce cas,
+les bits hauts encore inconnus ne peuvent pas réparer un préfixe bas rejeté.
+Cette compatibilité doit être établie avant d'utiliser le procédé.
+
+Nous avons appliqué cette vérification aux résidus additifs des coupures
+43, 44, 45 et 46 pour trois nouvelles cibles, soit 12 applications précises.
+Chaque application possède un graphe complet de dépendances : chaque bit de
+sortie dépend de chaque bit d'entrée, avec des paires de valeurs conservées
+comme témoins. Les 12 288 dépendances sont certifiées. Cette preuve exclut une
+triangularisation de ces mêmes applications par simple permutation des bits.
+
+L'essai de reconstruction naïve a effectivement rejeté le préfixe de la vraie
+préimage dans chacun des 12 cas. Le dossier donne le hash, la vraie entrée,
+la position du premier rejet et la valeur du résidu sur le préfixe tronqué.
+Utiliser cette méthode sans sa condition de compatibilité produirait donc
+des conclusions incorrectes d'absence de solution.
+
+Le contrôle positif f(x)=3x+1 modulo 2^n est résolu correctement : 48 instances
+aux largeurs 8, 16 et 32 bits. Pour 32 bits, le relèvement utilise 64 évaluations,
+avec un seul préfixe survivant à chaque niveau. Ce succès concerne le contrôle,
+pas MD5. Il confirme que le procédé fonctionne lorsque son hypothèse est vraie.
+
+Un second contrôle empêche encore une conclusion excessive : un réseau de
+Feistel à six tours possède lui aussi un graphe complet de dépendances, mais
+s'inverse avec six évaluations de sa fonction de tour. Densité des dépendances
+et difficulté générale d'inversion sont donc deux notions différentes.
+
+L'audit a rejoué indépendamment 2 074 paires retenues, contrôlé les 12 préimages
+perdues et reproduit les 48 contrôles positifs. Les certificats et le code sont
+dans rootlab/ ; les preuves et reçus indépendants sont dans audit/.
+
+4. VOIE C : RÉSOUDRE LES ÉQUATIONS PAR UN SOLVEUR EXACT
+
+La bibliothèque Z3 déjà installée a été utilisée par son interface native.
+La version est 4.13.3.0. Aucune installation de solveur payant ni aucun GPU
+n'ont été utilisés. Le moteur reçoit le digest et le domaine, sans la préimage.
+
+Trois formulations ont été comparées :
+- full64 : toutes les transitions et les quatre mots du digest ;
+- boundary46 : les quatre égalités internes équivalentes au MD5 complet ;
+- filter43 : un filtre nécessaire, suivi d'un rehash complet et du blocage
+  des modèles faux si le moteur en produit.
+
+Résultats exécutés :
+  full64, 16 bits libres : 30,231 s, UNKNOWN.
+  boundary46, 16 bits libres : 30,126 s, UNKNOWN.
+  filter43, 16 bits libres : 30,094 s, UNKNOWN.
+  boundary46, 24 bits libres : 60,125 s, UNKNOWN.
+  boundary46, 32 bits libres : 60,112 s, UNKNOWN.
+
+Le diagnostic a montré une forte expansion lors de la compilation en contraintes
+booléennes. Une adaptation distincte a conservé les égalités de mots jusqu'à la
+traduction en bits, avec la chaîne simplify -> bit-blast -> sat. Sur le même
+pilote, le compteur de variables SAT créées passe de 161 759 à 25 236, facteur
+6,41. C'est une réduction de représentation mesurée, pas un gain de résolution.
+
+Résultats de cette adaptation :
+  boundary46, 16 bits libres : 30,016 s, UNKNOWN.
+  boundary46, nouvelle cible 32 bits : 60,017 s, UNKNOWN.
+
+Au total : sept recherches sur quatre digests, 300,720 s de durées cumulées,
+aucune préimage produite par le solveur. UNKNOWN signifie que le moteur n'a
+pas conclu dans le délai. Il ne signifie ni UNSAT ni impossibilité d'inverser.
+Les décisions SAT internes ne sont pas un nombre de messages complets testés.
+
+Les durées comprennent construction, parsing, résolution et validation éventuelle.
+La libération finale du contexte est effectuée après la mesure. Les statistiques
+de mémoire de Z3 ne sont pas présentées comme des consommations indépendantes
+par cas, car certains compteurs peuvent être cumulés au processus.
+
+Après les essais symboliques, la référence R30 a été exécutée sur les mêmes
+cibles avec arrêt à la première préimage :
+  domaine 16 bits : 63 192 candidats visités, 0,003318 s ;
+  domaine 24 bits : 8 680 504 candidats visités, 0,465490 s.
+Ces préimages proviennent de la référence énumérative. Elles ne sont pas attribuées
+au solveur. Aucun facteur de supériorité du solveur n'est démontré.
+
+Les modèles ont passé des contrôles à entrées fixées et avec des digests faux.
+Ce sont des validations de leur exactitude, pas des inversions découvertes.
+Les sept requêtes SMT-LIB exactes, leurs SHA256 et les deux politiques gelées
+figurent dans solver/. L'adaptation est conservée séparément du protocole initial.
+
+5. CE QUI RESTE À TROUVER
+
+Il faut une représentation ou une stratégie permettant de produire les solutions
+des contraintes à faible coût. Les pistes directes testées dans R31 ne l'ont pas
+fournie. Les exclusions précisent les classes concernées ; elles laissent ouvertes
+d'autres équations ayant les mêmes zéros et d'autres variables internes.
+
+Une méthode crédible doit prendre en compte les réemplois des mots, les retenues,
+le raccord à l'état initial réel et le remplissage. Transformer une pseudo-préimage
+où l'état initial est libre en préimage à IV fixé peut coûter beaucoup plus que
+le sous-problème local. L'audit donne un modèle de coût conditionnel de ce raccord,
+sans en faire une borne universelle sur MD5.
+
+L'automatisation exécutée apporte des propositions, des calculs, des certificats
+et une contre-revue. Elle n'autorise pas à conclure qu'un algorithme rapide existe
+dans les familles testées, ni à garantir sa découverte en prolongeant une boucle.
+La fonction directe existe et reste exactement définie ; la méthode inverse
+générale et pratique demeure non obtenue dans ce travail.
+
+6. INTÉGRITÉ ET REPRODUCTION
+
+Trois agents logiciels ont travaillé avec le coordinateur. Les sources synthétiques
+des cibles sont séparées du code de recherche et publiées pour l'audit. Il ne s'agit
+pas d'un défi externe aveugle. Aucun message à un tiers ni aucune publication n'ont
+été effectués. Aucun calcul n'est laissé actif après cette livraison.
+
+Lire README.txt avant de relancer un script qui recrée des cibles ou remplace
+ses reçus. Les fichiers R30 nécessaires sont joints à leur chemin relatif afin
+de conserver intactes les sources gelées. MANIFEST_SHA256.json identifie les
+fichiers R31 fournis. Les résultats R30 joints sont historiques, pas réexécutés.
+
+STATUT
+Nouvelle inversion générale : NON OBTENUE.
+Nouveau gain de coût d'inversion : NON DÉMONTRÉ.
+Exclusions exactes de classes précises : OBTENUES ET VÉRIFIÉES.
+Erreur du relèvement naïf sur les cas testés : DÉMONTRÉE.
+Impossibilité mathématique générale de MD5 : NON DÉMONTRÉE.
+
+SOURCES
+Spécification MD5 : https://www.rfc-editor.org/rfc/rfc1321.html
+API primaire Z3 : https://z3prover.github.io/api/html/group__capi.html
+Point de reprise : dossier MD5_R30_BENEFICE_MESURE fourni dans cette conversation.
+Preuves de cette mission : structure/PROOF_AND_SCOPE.txt et rootlab/PREUVE_RELEVEMENT.txt.
+Mesures : solver/ALL_SEARCHES.json et solver/ENUMERATION_BASELINE.json.
+Audits : audit/ et structure/VERIFICATION.json.

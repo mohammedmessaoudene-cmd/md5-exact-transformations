@@ -1,0 +1,26 @@
+[
+  {
+    "id": "pilot_0_L4_n20",
+    "length": 4,
+    "bits": 20,
+    "target_hex": "6402784079b936029e5504ddb150536a",
+    "x": 514358,
+    "message_hex": "36d90700"
+  },
+  {
+    "id": "pilot_1_L4_n20",
+    "length": 4,
+    "bits": 20,
+    "target_hex": "5047e96519febd0e9dae6747572abf36",
+    "x": 936477,
+    "message_hex": "1d4a0e00"
+  },
+  {
+    "id": "pilot_2_L4_n20",
+    "length": 4,
+    "bits": 20,
+    "target_hex": "00bba9c341f189e8877743752da0bcaf",
+    "x": 541945,
+    "message_hex": "f9440800"
+  }
+]

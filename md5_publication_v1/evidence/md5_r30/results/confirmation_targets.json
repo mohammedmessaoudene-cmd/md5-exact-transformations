@@ -1,0 +1,38 @@
+[
+  {
+    "id": "confirmation_0_L3_n24",
+    "length": 3,
+    "bits": 24,
+    "target_hex": "1868c44305a9f2c449be47b3ae87baa6"
+  },
+  {
+    "id": "confirmation_1_L3_n24",
+    "length": 3,
+    "bits": 24,
+    "target_hex": "5649787ad8a63286d2da1cc9f826952a"
+  },
+  {
+    "id": "confirmation_2_L3_n24",
+    "length": 3,
+    "bits": 24,
+    "target_hex": "05a556d98b25844327f53d6303811073"
+  },
+  {
+    "id": "confirmation_3_L4_n24",
+    "length": 4,
+    "bits": 24,
+    "target_hex": "cb21dde56d08195df96b4e4341a0408a"
+  },
+  {
+    "id": "confirmation_4_L4_n24",
+    "length": 4,
+    "bits": 24,
+    "target_hex": "a801ed14f3db0845f3b63e235384d1da"
+  },
+  {
+    "id": "confirmation_5_L4_n24",
+    "length": 4,
+    "bits": 24,
+    "target_hex": "c66ec34b67e8850f1649c59b0a3dbfd0"
+  }
+]

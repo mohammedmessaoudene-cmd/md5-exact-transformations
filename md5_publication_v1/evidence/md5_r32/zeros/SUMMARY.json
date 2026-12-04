@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "mathematical_result": "Odd multiplication preserves every modulo-2^k zero test, not only full zeros.",
+  "md5_scope": "Standard complete MD5; 4-byte little-endian integer input; necessary scalar residuals cuts 43..46.",
+  "targets": 3,
+  "md5_witnesses_replayed": 12,
+  "full_md5_root_cross_checks": 12,
+  "odd_multiplier_md5_witness_checks": 1536,
+  "exhaustive_small_width_pairs": 43690,
+  "exhaustive_small_width_divisibility_tests": 334962,
+  "exhaustive_by_width": [
+    {
+      "width": 1,
+      "pairs": 2,
+      "divisibility_tests": 2
+    },
+    {
+      "width": 2,
+      "pairs": 8,
+      "divisibility_tests": 16
+    },
+    {
+      "width": 3,
+      "pairs": 32,
+      "divisibility_tests": 96
+    },
+    {
+      "width": 4,
+      "pairs": 128,
+      "divisibility_tests": 512
+    },
+    {
+      "width": 5,
+      "pairs": 512,
+      "divisibility_tests": 2560
+    },
+    {
+      "width": 6,
+      "pairs": 2048,
+      "divisibility_tests": 12288
+    },
+    {
+      "width": 7,
+      "pairs": 8192,
+      "divisibility_tests": 57344
+    },
+    {
+      "width": 8,
+      "pairs": 32768,
+      "divisibility_tests": 262144
+    }
+  ],
+  "synthetic_factorization_direct_root_controls": 128,
+  "canonical_normalization_checks": 1029,
+  "counterexamples_to_nonunit_transforms": [
+    {
+      "transformation": "multiply by 2",
+      "nonzero_input": 2147483648,
+      "output": 0
+    },
+    {
+      "transformation": "square",
+      "nonzero_input": 65536,
+      "output": 0
+    }
+  ],
+  "new_md5_preimages_found": 0,
+  "general_md5_inversion": "NOT_ACHIEVED",
+  "root_generation_caveat": "Known R31 roots are only replayed as certificates; positive direct roots belong to a synthetic factored family.",
+  "sha256": {
+    "INPUT_WITNESSES.json": "a9328ab22978f21e09867c4918fc562330f3580029d80da82bac41fc68fe3573",
+    "reference/independent_reference.py": "ca59320324947e09c1507f96e09e51b5dff0cc663c4e909db459c5448127c873",
+    "zero_set_units.py": "8d42ff836bdac6b3654ad3532a0899a0586af81aafe699c1893752b9b0db409b"
+  },
+  "elapsed_seconds": 0.04692408099981549
+}

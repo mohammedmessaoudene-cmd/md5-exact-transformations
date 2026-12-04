@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "implementation": "independent state-tuple MD5 and literal backward steps, independent matrix rank",
+  "cases": 8,
+  "edges": 248,
+  "certificate_rows": 7936,
+  "backward_word_checks": 31744,
+  "distinct_hashlib_checked_traces": 31744,
+  "confirmed_noninjective_internal_steps": [
+    2,
+    3
+  ],
+  "Q4": "UNKNOWN is not a noninjectivity certificate",
+  "elapsed_seconds": 2.612434895999286
+}

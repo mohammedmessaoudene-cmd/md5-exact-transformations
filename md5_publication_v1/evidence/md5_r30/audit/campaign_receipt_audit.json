@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "selected_cut": 43,
+  "pilot_runs_checked": 54,
+  "confirmation_runs_checked": 90,
+  "fresh_target_count": 6,
+  "selection_recomputed_from_raw_pilot": true,
+  "no_target_digest_reused_from_pilot": true,
+  "source_hashes_match_frozen_policy": {
+    "src/engine.py": "b7bbb3a3602760a47555e41733e9add8ea3878b2e6b2bd7e0f21e6cd0205f1a1",
+    "src/experiment.py": "602cbb9eae75d004963211b2dc2c1c9fb0fcfb1e83f390782627b5b9382bf658",
+    "src/generate_c.py": "09b8bee1d9d7abf950f91ae081acb75edc0bce33cd27dbcc2dd7658a59892c68",
+    "src/kernels.c": "e6ec8b40f83b7d6a445e5bdb018bcea9242df7ba9b508162bfa0e33eb15ed912",
+    "src/md5_model.py": "94b803d6528882e7597be5da16ed12742af5938aa26975ea913da1851a7b8252"
+  },
+  "core_binary_matches_earlier_audit": true,
+  "public_targets_mtime_after_freeze": true,
+  "freshness_limit": "Code order, saved files and modification time support internal generation after freeze; no external blinded trial or independent trusted timestamp",
+  "ratio_min": 1.3694150126875702,
+  "ratio_max": 1.4590973227214392,
+  "ratio_median": 1.4223215200772517,
+  "all_six_time_ranges_nonoverlapping_against61": true,
+  "per_target": [
+    {
+      "id": "confirmation_0_L3_n24",
+      "length": 3,
+      "domain_size": 16777216,
+      "median_selected_seconds": 0.9084679160000633,
+      "median_reference61_seconds": 1.25680045099989,
+      "ratio_reference61_to_selected": 1.3834285491704723,
+      "time_reduction_fraction": 0.2771581874614216,
+      "max_selected_below_min_reference61": true
+    },
+    {
+      "id": "confirmation_1_L3_n24",
+      "length": 3,
+      "domain_size": 16777216,
+      "median_selected_seconds": 0.8997268489999897,
+      "median_reference61_seconds": 1.291356543999882,
+      "ratio_reference61_to_selected": 1.4352762123695353,
+      "time_reduction_fraction": 0.30326999682585576,
+      "max_selected_below_min_reference61": true
+    },
+    {
+      "id": "confirmation_2_L3_n24",
+      "length": 3,
+      "domain_size": 16777216,
+      "median_selected_seconds": 0.9260838630000308,
+      "median_reference61_seconds": 1.268193144999941,
+      "ratio_reference61_to_selected": 1.3694150126875702,
+      "time_reduction_fraction": 0.2697611821580428,
+      "max_selected_below_min_reference61": true
+    },
+    {
+      "id": "confirmation_3_L4_n24",
+      "length": 4,
+      "domain_size": 16777216,
+      "median_selected_seconds": 0.8844848530000036,
+      "median_reference61_seconds": 1.290549480999971,
+      "ratio_reference61_to_selected": 1.4590973227214392,
+      "time_reduction_fraction": 0.3146447571195269,
+      "max_selected_below_min_reference61": true
+    },
+    {
+      "id": "confirmation_4_L4_n24",
+      "length": 4,
+      "domain_size": 16777216,
+      "median_selected_seconds": 0.9098139969999011,
+      "median_reference61_seconds": 1.2839977539999836,
+      "ratio_reference61_to_selected": 1.4112750059176362,
+      "time_reduction_fraction": 0.291420881254974,
+      "max_selected_below_min_reference61": true
+    },
+    {
+      "id": "confirmation_5_L4_n24",
+      "length": 4,
+      "domain_size": 16777216,
+      "median_selected_seconds": 0.8900018079998517,
+      "median_reference61_seconds": 1.2757001420000051,
+      "ratio_reference61_to_selected": 1.433368034236867,
+      "time_reduction_fraction": 0.3023424716371568,
+      "max_selected_below_min_reference61": true
+    }
+  ],
+  "interpretation": "A repeated constant-factor reduction in work per candidate, not a reduction in candidates visited or a general MD5 preimage method"
+}

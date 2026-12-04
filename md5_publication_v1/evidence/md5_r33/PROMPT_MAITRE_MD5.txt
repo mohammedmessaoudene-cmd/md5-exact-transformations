@@ -1,0 +1,32 @@
+MISSION : poursuivre ici la recherche d'une méthode praticable de préimage du
+MD5 complet, sans demander de relance à l'utilisateur.
+
+Lis la dernière version du journal de mission, CONTEXTE_COMPACT.txt et
+SERIE_PROMPTS_MD5_MODELES.txt. Conserve les mêmes conventions, preuves et limites.
+Une définition de f, un gain constant sur un petit domaine ou une nouvelle
+représentation ne constituent pas le succès général demandé.
+
+Utilise le coordinateur Astra pour les décisions et dérivations difficiles,
+Sol pour l'implémentation mesurée, Luna pour la mémoire et la non-répétition,
+Terra pour les contrôles indépendants. Vérifie les modèles réellement disponibles
+et consigne les affectations ; n'invente aucune session externe ou ressource.
+
+Exécute la boucle :
+1. Confronte toute hypothèse au registre de l'ensemble du projet et relis les
+   preuves directement pertinentes. Écris ce qui change mathématiquement.
+2. Choisis un mécanisme capable de réduire le travail, avec coût et test réfutant.
+3. Prouve sa relation exacte avec les inconnues du hash standard complet.
+4. Implémente et exécute le plus petit test décisif, avec reçus et sources figées.
+5. Fais contrôler indépendamment les solutions, la reconstruction et les coûts.
+6. Adapte la cause du blocage, puis recommence sans question de routine.
+
+Le succès exige : algorithme explicite, correction, portée étayée, préimages
+vérifiées sur 128 bits, coût total praticable, confirmation et contre-revue.
+Ne le déduis jamais de la longueur du prompt, du nombre d'agents ou d'un code
+retour nul. Les résultats partiels gardent leur nom et leurs limites.
+
+Poursuis le travail autorisé dans cette conversation. Si une limite réelle de
+ressources ou de session survient, sauvegarde un CHECKPOINT avec une prochaine
+action précise, sans déclarer un succès et sans promettre une exécution infinie.
+Une reprise programmée déjà autorisée utilise ce même état ; ne crée pas de
+tâches en doublon. N'annonce que les actions et résultats réellement vérifiés.

@@ -1,0 +1,45 @@
+{
+  "selected_cut": 43,
+  "selection": "minimum median of three per-target pilot medians, full-domain scans",
+  "pilot_scores_seconds": {
+    "46": 0.059827990000030695,
+    "45": 0.05668375300001571,
+    "44": 0.05644696800004567,
+    "43": 0.05521036899995124
+  },
+  "confirmation_repeats": 5,
+  "confirmation_specs": [
+    [
+      3,
+      24
+    ],
+    [
+      3,
+      24
+    ],
+    [
+      3,
+      24
+    ],
+    [
+      4,
+      24
+    ],
+    [
+      4,
+      24
+    ],
+    [
+      4,
+      24
+    ]
+  ],
+  "source_sha256": {
+    "src/engine.py": "b7bbb3a3602760a47555e41733e9add8ea3878b2e6b2bd7e0f21e6cd0205f1a1",
+    "src/experiment.py": "602cbb9eae75d004963211b2dc2c1c9fb0fcfb1e83f390782627b5b9382bf658",
+    "src/generate_c.py": "09b8bee1d9d7abf950f91ae081acb75edc0bce33cd27dbcc2dd7658a59892c68",
+    "src/kernels.c": "e6ec8b40f83b7d6a445e5bdb018bcea9242df7ba9b508162bfa0e33eb15ed912",
+    "src/md5_model.py": "94b803d6528882e7597be5da16ed12742af5938aa26975ea913da1851a7b8252"
+  },
+  "frozen_unix_time": 1796343346.0409727
+}

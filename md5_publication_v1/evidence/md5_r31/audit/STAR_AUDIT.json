@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "target": "aa83be210812f6d3464889da73259dfb",
+  "cut": 43,
+  "star_edges_replayed": 31,
+  "retained_rectangles_replayed": 992,
+  "certificate_sha256": "080be8336154b9dfdeba8184eff63874bcfb3e44a0f41805f9d5fb8a788e2132",
+  "unordered_nontrivial_bipartitions_covered_by_theorem": 2147483647,
+  "partition_count_is_not_number_of_numeric_experiments": true,
+  "scope": "XOR-linear and modular-scalar residual identities only, for one target and cut43",
+  "elapsed_seconds": 0.34499202300048637
+}

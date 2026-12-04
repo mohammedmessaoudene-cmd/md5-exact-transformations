@@ -1,0 +1,404 @@
+{
+  "schema_version": 1,
+  "verified_as_of": "2026-12-04",
+  "status": "Primary metadata verified; source-specific limits recorded",
+  "reference_count": 20,
+  "method": "Publisher/RFC pages, author-maintained manuscripts or archives, and versioned primary source code. Secondary catalogues used only for discovery and discrepancy detection.",
+  "records": [
+    {
+      "key": "rivest1992md5",
+      "type": "RFC",
+      "authors": [
+        "Ronald L. Rivest"
+      ],
+      "title": "The MD5 Message-Digest Algorithm",
+      "year": 1992,
+      "month": 4,
+      "number": "1321",
+      "doi": "10.17487/RFC1321",
+      "primary_url": "https://www.rfc-editor.org/rfc/rfc1321",
+      "supports": [
+        "MD5 padding, byte order, IV, 64-step compression and feed-forward"
+      ],
+      "limit": "Algorithm specification; its original security conjectures are not current security evidence."
+    },
+    {
+      "key": "turner2011md5",
+      "type": "RFC",
+      "authors": [
+        "Sean Turner",
+        "Lily Chen"
+      ],
+      "title": "Updated Security Considerations for the MD5 Message-Digest and the HMAC-MD5 Algorithms",
+      "year": 2011,
+      "month": 3,
+      "number": "6151",
+      "doi": "10.17487/RFC6151",
+      "primary_url": "https://www.rfc-editor.org/rfc/rfc6151",
+      "supports": [
+        "Historical distinction between collision resistance and preimage resistance; updated MD5 security guidance"
+      ],
+      "limit": "A 2011 document cannot establish the best preimage bound in December 2026."
+    },
+    {
+      "key": "sasaki2009preimages",
+      "type": "conference",
+      "authors": [
+        "Yu Sasaki",
+        "Kazumaro Aoki"
+      ],
+      "title": "Finding Preimages in Full MD5 Faster Than Exhaustive Search",
+      "year": 2009,
+      "container": "Advances in Cryptology — EUROCRYPT 2009",
+      "series": "Lecture Notes in Computer Science",
+      "volume": "5479",
+      "pages": "134–152",
+      "doi": "10.1007/978-3-642-01001-9_8",
+      "primary_url": "https://link.springer.com/chapter/10.1007/978-3-642-01001-9_8",
+      "supports": [
+        "Historical full-MD5 pseudo-preimage time 2^116.9, preimage time 2^123.4, memory 11 × 2^45 words"
+      ],
+      "limit": "Historical result. Do not call it the current best bound; do not apply the stated complexity directly to a fixed three- or four-byte domain."
+    },
+    {
+      "key": "guo2026dual",
+      "type": "conference",
+      "authors": [
+        "Jian Guo",
+        "Haoran Li",
+        "Meicheng Liu",
+        "Shichang Wang",
+        "Tianyu Zhang"
+      ],
+      "title": "Dual-Syncopation Meet-in-the-Middle Attacks: New Results on SHA-2 and MD5",
+      "year": 2026,
+      "container": "Advances in Cryptology — EUROCRYPT 2026",
+      "series": "Lecture Notes in Computer Science",
+      "volume": "16546",
+      "pages": "121–151",
+      "doi": "10.1007/978-3-032-25333-0_5",
+      "primary_url": "https://link.springer.com/chapter/10.1007/978-3-032-25333-0_5",
+      "extended_version_url": "https://eprint.iacr.org/2026/353",
+      "first_online": "2026-05-06",
+      "supports": [
+        "Automated dual-syncopation MITM framework and an improved theoretical preimage attack on full MD5"
+      ],
+      "limit": "Not reproduced in this project. The extended manuscript is marked a major revision of the EUROCRYPT publication. Appendix E/Table 26 indexed at https://eprint.iacr.asia/2026/353.pdf#page=55 reports 2^122.5; R30 records 2^122.4 in its opening table. Avoid selecting one exponent without a version-specific check."
+    },
+    {
+      "key": "hashcat712",
+      "type": "software",
+      "authors": [
+        "Hashcat Developers"
+      ],
+      "title": "hashcat v7.1.2: OpenCL/m00000_a3-optimized.cl",
+      "year": 2025,
+      "release_date": "2025-08-23",
+      "primary_url": "https://github.com/hashcat/hashcat/blob/c75f446c44cd3f0742035a1394416c39bee5ea8f/OpenCL/m00000_a3-optimized.cl",
+      "tag": "v7.1.2",
+      "commit": "c75f446c44cd3f0742035a1394416c39bee5ea8f",
+      "git_blob_sha1": "4b22bd0c990ee9d1da38a74eabdfe54c5f083afa",
+      "doi": null,
+      "supports": [
+        "Prior implementation of the exact target-conditioned backward preparation and step-43 comparison used in R30"
+      ],
+      "limit": "Establishes existence by this version, not the earliest invention date. No Hashcat performance comparison was run. Version 7.1.2 is a pinned historical release, not the current release.",
+      "verification": "Full source and tag-to-commit mapping retrieved directly through GitHub connector; release date additionally checked on https://hashcat.net/hashcat/."
+    },
+    {
+      "key": "massacci2000logical",
+      "type": "journal",
+      "authors": [
+        "Fabio Massacci",
+        "Laura Marraro"
+      ],
+      "title": "Logical Cryptanalysis as a SAT Problem",
+      "year": 2000,
+      "container": "Journal of Automated Reasoning",
+      "volume": "24",
+      "number": "1–2",
+      "pages": "165–203",
+      "doi": "10.1023/A:1006326723002",
+      "primary_url": "https://link.springer.com/article/10.1023/A:1006326723002",
+      "supports": [
+        "Established logical cryptanalysis by encoding cryptographic relations as SAT; DES case study"
+      ],
+      "limit": "Does not report the MD5 experiment in this project. The publisher displays the short title; some institutional records append the subtitle Encoding and Analysis of the U.S. Data Encryption Standard."
+    },
+    {
+      "key": "jovanovic2005logical",
+      "type": "conference",
+      "authors": [
+        "Dejan Jovanović",
+        "Predrag Janičić"
+      ],
+      "title": "Logical Analysis of Hash Functions",
+      "year": 2005,
+      "container": "Frontiers of Combining Systems",
+      "series": "Lecture Notes in Computer Science",
+      "volume": "3717",
+      "pages": "200–215",
+      "doi": "10.1007/11559306_11",
+      "primary_url": "https://link.springer.com/chapter/10.1007/11559306_11",
+      "author_copy_url": "https://dddejan.github.io/papers/jovanovic-hashsat-2005.pdf",
+      "supports": [
+        "Uniform propositional encoding of hash functions and SAT-based analysis including MD4 and MD5"
+      ],
+      "limit": "Encoding a relation is not a demonstrated efficient unrestricted inversion algorithm."
+    },
+    {
+      "key": "de2007logical",
+      "type": "conference",
+      "authors": [
+        "Debapratim De",
+        "Abishek Kumarasubramanian",
+        "Ramarathnam Venkatesan"
+      ],
+      "title": "Inversion Attacks on Secure Hash Functions Using SAT Solvers",
+      "year": 2007,
+      "container": "Theory and Applications of Satisfiability Testing — SAT 2007",
+      "series": "Lecture Notes in Computer Science",
+      "volume": "4501",
+      "pages": "377–382",
+      "doi": "10.1007/978-3-540-72788-0_36",
+      "primary_url": "https://link.springer.com/chapter/10.1007/978-3-540-72788-0_36",
+      "supports": [
+        "Prior SAT inversion experiments on reduced MD4 and MD5"
+      ],
+      "limit": "Not authored by Kumar/Saha; not titled Logical Cryptanalysis. The key is retained only for draft compatibility. Direct MD5 result in the abstract is one round and ten steps, not full MD5."
+    },
+    {
+      "key": "soos2009sat",
+      "type": "conference",
+      "authors": [
+        "Mate Soos",
+        "Karsten Nohl",
+        "Claude Castelluccia"
+      ],
+      "title": "Extending SAT Solvers to Cryptographic Problems",
+      "year": 2009,
+      "container": "Theory and Applications of Satisfiability Testing — SAT 2009",
+      "series": "Lecture Notes in Computer Science",
+      "volume": "5584",
+      "pages": "244–257",
+      "doi": "10.1007/978-3-642-02777-2_24",
+      "primary_url": "https://link.springer.com/chapter/10.1007/978-3-642-02777-2_24",
+      "author_copy_url": "https://www.msoos.org/wordpress/wp-content/uploads/2011/03/Extending_SAT_2009.pdf",
+      "supports": [
+        "XOR-aware SAT reasoning and coordinated choice of encoding and solver for cryptographic problems"
+      ],
+      "limit": "Its reported cryptanalytic experiments concern stream ciphers; they are not an MD5 preimage result."
+    },
+    {
+      "key": "biere2021preprocessing",
+      "type": "book_chapter",
+      "authors": [
+        "Armin Biere",
+        "Matti Järvisalo",
+        "Benjamin Kiesl"
+      ],
+      "title": "Preprocessing in SAT Solving",
+      "year": 2021,
+      "container": "Handbook of Satisfiability",
+      "edition": 2,
+      "series": "Frontiers in Artificial Intelligence and Applications",
+      "volume": "336",
+      "pages": "391–435",
+      "doi": "10.3233/FAIA200992",
+      "primary_url": "https://doi.org/10.3233/FAIA200992",
+      "author_copy_url": "https://fmv.jku.at/papers/BiereJarvisaloKiesl-SAT-Handbook-2021-Preprocessing-Chapter-Manuscript.pdf",
+      "supports": [
+        "SAT preprocessing mechanisms; reducing formula size does not necessarily reduce solving time"
+      ],
+      "limit": "The author manuscript uses local page numbering. Use publisher pages 391–435. Author order is Biere, Järvisalo, Kiesl; one university catalogue returned a conflicting order."
+    },
+    {
+      "key": "demoura2008z3",
+      "type": "conference",
+      "authors": [
+        "Leonardo de Moura",
+        "Nikolaj Bjørner"
+      ],
+      "title": "Z3: An Efficient SMT Solver",
+      "year": 2008,
+      "container": "Tools and Algorithms for the Construction and Analysis of Systems",
+      "series": "Lecture Notes in Computer Science",
+      "volume": "4963",
+      "pages": "337–340",
+      "doi": "10.1007/978-3-540-78800-3_24",
+      "primary_url": "https://link.springer.com/chapter/10.1007/978-3-540-78800-3_24",
+      "supports": [
+        "The Z3 SMT solver used by the experiment"
+      ],
+      "limit": "Bibliographic attribution is not a substitute for recording the exact installed solver version, options and budgets."
+    },
+    {
+      "key": "dechter1999bucket",
+      "type": "journal",
+      "authors": [
+        "Rina Dechter"
+      ],
+      "title": "Bucket Elimination: A Unifying Framework for Reasoning",
+      "year": 1999,
+      "container": "Artificial Intelligence",
+      "volume": "113",
+      "number": "1–2",
+      "pages": "41–85",
+      "doi": "10.1016/S0004-3702(99)00059-4",
+      "primary_url": "https://www.sciencedirect.com/science/article/pii/S0004370299000594",
+      "supports": [
+        "Elimination as a common framework and its dependence on induced width; time-space tradeoffs"
+      ],
+      "limit": "Large scopes for an observed elimination order do not establish the optimum width or an unconditional lower bound for MD5."
+    },
+    {
+      "key": "karr1976affine",
+      "type": "journal",
+      "authors": [
+        "Michael Karr"
+      ],
+      "title": "Affine Relationships Among Variables of a Program",
+      "year": 1976,
+      "container": "Acta Informatica",
+      "volume": "6",
+      "pages": "133–151",
+      "doi": "10.1007/BF00268497",
+      "primary_url": "https://link.springer.com/article/10.1007/BF00268497",
+      "supports": [
+        "Historical use of linear algebra to discover affine program relations"
+      ],
+      "limit": "Use as conceptual lineage; do not attribute the project's exact Boolean factor algorithm or an MD5 result to this paper."
+    },
+    {
+      "key": "cousot1977abstract",
+      "type": "conference",
+      "authors": [
+        "Patrick Cousot",
+        "Radhia Cousot"
+      ],
+      "title": "Abstract Interpretation: A Unified Lattice Model for Static Analysis of Programs by Construction or Approximation of Fixpoints",
+      "year": 1977,
+      "container": "Proceedings of the 4th ACM SIGACT-SIGPLAN Symposium on Principles of Programming Languages",
+      "pages": "238–252",
+      "doi": "10.1145/512950.512973",
+      "primary_url": "https://doi.org/10.1145/512950.512973",
+      "author_page_url": "https://pcousot.github.io/publications",
+      "supports": [
+        "Sound approximation and fixed-point reasoning as an established framework"
+      ],
+      "limit": "The project must separately prove its concrete transfer functions, projection and certificate checker sound."
+    },
+    {
+      "key": "zanuttini2002affine",
+      "type": "conference",
+      "authors": [
+        "Bruno Zanuttini"
+      ],
+      "title": "Approximating Propositional Knowledge with Affine Formulas",
+      "year": 2002,
+      "container": "Proceedings of the 15th European Conference on Artificial Intelligence",
+      "pages": "287–291",
+      "doi": null,
+      "primary_url": "https://frontiersinai.com/ecai/ecai2002/pdf/p0287.pdf",
+      "author_metadata_url": "https://zanuttini.users.greyc.fr/cv?lg=fr",
+      "supports": [
+        "Affine formulas as conjunctions of linear equations modulo 2; polynomial computation of the affine least upper bound of an explicitly represented relation"
+      ],
+      "limit": "Polynomial in the represented relation is not polynomial in a succinct MD5 circuit or in the number of unknown message bits. No DOI was verified; no DOI is asserted."
+    },
+    {
+      "key": "henshall2008affine",
+      "type": "preprint",
+      "authors": [
+        "Kevin Henshall",
+        "Peter Schachte",
+        "Harald Søndergaard",
+        "Leigh Whiting"
+      ],
+      "title": "Binary Decision Diagrams for Affine Approximation",
+      "year": 2008,
+      "arxiv": "0804.0066v1",
+      "doi": "10.48550/arXiv.0804.0066",
+      "primary_url": "https://arxiv.org/abs/0804.0066",
+      "full_text_url": "https://arxiv.org/html/0804.0066v1",
+      "supports": [
+        "Boolean affine envelopes and exact projection properties; alternative BDD representation"
+      ],
+      "limit": "This entry deliberately cites the verified 2008 preprint. A related 2009 proceedings entry has a different title and conflicting page metadata (119–127 versus 121–129); those fields are not silently merged."
+    },
+    {
+      "key": "king2008congruence",
+      "type": "conference",
+      "authors": [
+        "Andy King",
+        "Harald Søndergaard"
+      ],
+      "title": "Inferring Congruence Equations Using SAT",
+      "year": 2008,
+      "container": "Computer Aided Verification",
+      "series": "Lecture Notes in Computer Science",
+      "volume": "5123",
+      "pages": "281–293",
+      "doi": "10.1007/978-3-540-70545-1_26",
+      "primary_url": "https://link.springer.com/chapter/10.1007/978-3-540-70545-1_26",
+      "supports": [
+        "Combining propositional semantics with inferred congruence equations; established relation between SAT and abstraction"
+      ],
+      "limit": "Use publisher title Using and pages 281–293; an early author webpage has different title wording and pages."
+    },
+    {
+      "key": "shell2015ieeetran",
+      "type": "manual",
+      "authors": [
+        "Michael Shell"
+      ],
+      "title": "How to Use the IEEEtran LaTeX Class",
+      "year": 2015,
+      "version": "1.8b",
+      "doi": null,
+      "primary_url": "https://www.ewh.ieee.org/conf/holm/res/IEEEtran_HOWTO.pdf",
+      "maintainer_url": "https://www.michaelshell.org/tex/ieeetran/",
+      "official_author_tools_url": "https://newauthors.ieeeauthorcenter.ieee.org/author-tools/",
+      "supports": [
+        "IEEEtran class and authoring conventions"
+      ],
+      "limit": "IEEE-style formatting does not constitute acceptance, IEEE endorsement, or compliance with every journal-specific rule."
+    },
+    {
+      "key": "acm2020artifacts",
+      "type": "policy",
+      "authors": [
+        "Association for Computing Machinery"
+      ],
+      "title": "Artifact Review and Badging, Version 1.1",
+      "year": 2020,
+      "version": "1.1",
+      "date": "2020-08-24",
+      "doi": null,
+      "primary_url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current",
+      "retrieved_primary_cms_url": "https://prod-www.acm.bloomreach.cloud/publications/policies/artifact-review-and-badging-current",
+      "supports": [
+        "Distinction between repeatability, reproduction by another team, replication with independent artifacts, and formal artifact badges"
+      ],
+      "limit": "Internal reruns and software-agent review are not independent external human reproduction or an awarded badge."
+    },
+    {
+      "key": "zaikin2026preimage",
+      "type": "journal",
+      "authors": [
+        "Oleg Zaikin"
+      ],
+      "title": "Preimage attacks on round-reduced MD5, SHA-1, and SHA-256 using parameterized SAT solver",
+      "year": 2026,
+      "container": "Constraints",
+      "first_online": "2026-01-23",
+      "doi": "10.1007/s10601-025-09383-0",
+      "primary_url": "https://link.springer.com/article/10.1007/s10601-025-09383-0",
+      "author_copy_url": "https://olegzaikin.github.io/publications/2026-z-constraints-preprint.pdf",
+      "supports": [
+        "Contemporary parameterized SAT and Cube-and-Conquer preimage experiments reporting inversion of the 29-step MD5 compression function"
+      ],
+      "limit": "This is a reduced compression-function result, not full 64-step MD5 inversion. No final volume, issue, or page range is asserted because the inspected publisher page presents it as an online publication."
+    }
+  ]
+}

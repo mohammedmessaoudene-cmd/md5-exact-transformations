@@ -1,0 +1,149 @@
+MISSION R30 — TRANSFORMER UNE INVERSION LOCALE EN ÉCONOMIE MESURÉE
+Date de protocole : 4 décembre 2026. Recherche privée, sans affiliation DARPA.
+
+1. OBJECTIF ET CRITÈRE DE VÉRITÉ
+Le demandeur veut un procédé permettant de trouver une entrée à partir d'un
+MD5 complet à un coût raisonnable. La fonction directe numérique existe déjà.
+La mission est de découvrir, prouver et mesurer un mécanisme réduisant le coût
+total de résolution. Une nouvelle notation, une diminution de variables internes,
+une interpolation exacte d'un domaine entièrement connu ou un succès sur un
+contrôle synthétique ne réalisent pas cet objectif.
+
+L'ambition générale est conservée. Il est interdit d'étiqueter un bénéfice
+constant sur un domaine restreint comme une inversion générale. Il est également
+interdit de présenter l'absence de résultat comme une preuve d'impossibilité.
+Une condition de succès ne force pas une découverte mathématique. Le protocole
+doit produire un résultat falsifiable, puis un état de décision exact.
+
+2. POINT DE REPRISE VÉRIFIÉ
+Lire les documents R29 fournis, avec leurs identifiants de version. R29 a testé
+une élimination booléenne exacte. Tous les pivots MD5 retenus avaient une définition
+unitaire ; le cas général non unitaire n'a pas été activé. Les préimages résolues
+étaient sur de petits domaines, sans avantage contre l'énumération.
+Ne pas réexécuter un portfolio de courts délais SMT sans hypothèse nouvelle.
+Ne pas cumuler les anciens essais avec les mesures de cette mission.
+
+3. ORGANISATION RÉELLE
+Coordinateur : construction, décisions d'adaptation, comparaisons et livraison.
+Agent mathématique : preuve, domaine d'applicabilité, contre-exemples, coût.
+Agent littérature : sources primaires récentes et antériorité, version et portée.
+Agent auditeur : implémentation distincte, vérification des préimages et de la
+comparabilité. Ces agents sont des logiciels. Ne pas inventer de mathématiciens
+humains consultés, de ressources institutionnelles ni de calculs non exécutés.
+Utiliser les capacités présentes ; aucun paiement ni contact externe.
+
+4. SPÉCIFICATION
+Entrée : entier x, encodé exactement sur L octets little-endian.
+Sortie : MD5 standard complet, 128 bits. L et le domaine numérique sont publics.
+Les essais principaux portent sur L<=4, seul le mot M0 étant variable.
+Pour L<4, M0=x+128*256^L. Pour L=4, M0=x, M1=128.
+Le padding, la longueur, les 64 étapes et l'IV standard restent inchangés.
+Une limite n<8L fixe les bits de poids fort de l'entier à zéro ; la longueur
+du message reste L, et cette restriction doit être annoncée.
+
+5. HYPOTHÈSE STRUCTURALE
+Les derniers mots du message employés dans les étapes 50..64 sont connus.
+En soustrayant l'IV mot par mot du digest, remonter ce suffixe une fois par cible.
+On obtient les valeurs cibles Q46,Q47,Q48,Q49. Le premier filtre Q46 est exact.
+Franchir ensuite l'étape 49, qui utilise M0 inconnu, sans lui attribuer de valeur :
+Q45(x)+M0(x)=C49(Y) modulo2^32.
+C49=ROR6(q49-q48)-I(q48,q47,q46)-T49.
+Cette relation est un exemple concret de la philosophie du demandeur : combiner
+la fonction locale inverse et les relations entre inconnues du véritable hash.
+Elle est nécessaire ; sa résolution générale ne doit pas être présumée.
+
+6. ADAPTATION CRÉATIVE CONTRÔLÉE
+Remonter symboliquement deux étapes supplémentaires, grâce aux XOR du troisième
+tour et aux valeurs connues de sortie :
+b45=C49-M0;
+b44=A48-(B48 xor b45);
+b43=A47-(q46 xor b45 xor b44), toutes opérations modulo2^32.
+A48=ROR23(q48-q47)-M2-T48; B48=q47 xor q46;
+A47=ROR16(q47-q46)-M15-T47.
+Comparer les points de coupure43,44,45,46. Une coupure plus précoce peut coûter
+plus cher à préparer par candidat. Mesurer le total, ne pas choisir par intuition.
+Préserver chaque résultat négatif ou plus lent.
+
+7. RÉFÉRENCES ÉQUITABLES
+Référence A : toutes les 64 étapes pour chaque candidat.
+Référence B : premier mot final comparé dès l'étape61, puis digest complet
+pour chaque survivant. B est la référence principale car déjà optimisée.
+Méthodes candidates : égalité à 43/44/45/46, puis MD5 complet des survivants.
+Tous les noyaux C sont générés depuis les mêmes constantes et formules et compilés
+avec les mêmes options. Ne pas prendre Python/hashlib comme référence de vitesse
+face à une fonction C spécialisée. hashlib sert de vérificateur indépendant.
+Les avantages face à ces références ne prouvent pas une supériorité face à
+toutes les implémentations de recherche optimisées existantes.
+
+8. BOUCLE D'EXÉCUTION
+A. Formaliser la preuve de chaque égalité et la borne exacte de son domaine.
+B. Produire le noyau entier ; tester frontières, padding et longueurs1..4.
+C. Tester les inversions locales sur des états arbitraires et vérifier MD5
+   avec une implémentation indépendante.
+D. Explorer les six coupures sur des cibles de calibration. Chronométrer
+   préparation+parcours+validation. Alterner l'ordre des méthodes.
+E. Sélectionner selon le temps médian de calibration. Geler les sources et
+   la politique avant génération des nouvelles cibles de confirmation.
+F. Générer les nouvelles cibles dans un programme séparé. Le moteur de recherche
+   reçoit seulement digest, longueur, bornes et méthode. Il ne reçoit ni source,
+   ni états internes dérivés de la source, ni table préimage.
+G. Confirmer avec au moins plusieurs cibles nouvelles et répétitions, sans
+   changer la méthode à partir du classement de confirmation.
+H. Vérifier chaque entrée trouvée par hashlib. Comparer les ensembles de solutions
+   et les compteurs sur les domaines finis exécutés.
+I. Auditer un domaine32 bits si la mesure pilote rend cette exécution raisonnable.
+   Séparer sa parallélisation de la comparaison séquentielle principale.
+J. Documenter les limites de longueur, l'absence de réduction d'exposant et le
+   blocage lorsqu'un état de chaînage multibloc est inconnu.
+K. Confronter à la littérature actuelle : distinguer collision, préimage,
+   pseudo-préimage, nombre de pas, IV et domaine des messages.
+L. Livrer protocole, preuve, code, mesures brutes, sélection, gel et audit.
+
+9. COÛT ET COMPTEURS OBLIGATOIRES
+Pour chaque exécution : domaine, digest, méthode, candidats visités, survivants
+du filtre, validations complètes, préimages, temps préparation, temps recherche,
+temps total et commandes/options de compilation. Compter les 15 pas inverses
+par cible, les opérations rétrogrades par candidat et les 64 pas des validations.
+Conserver tous les temps et rapporter des médianes avec leur dispersion.
+Une faible proportion de survivants n'est pas une économie exponentielle si
+le filtre a déjà été calculé pour tous les candidats.
+Compter séparément conception, audit et compilation, amortissables pour un outil
+réutilisé ; ne pas les effacer d'un bilan de coût de la mission.
+
+10. CONTRÔLES CONTRE LES FAUX SUCCÈS
+Un filtre 32 bits n'est jamais présenté comme une vérification 128 bits.
+Un succès sur3 octets n'est pas un succès sur un message arbitraire.
+Une cible connue générée localement n'est pas un défi externe en aveugle.
+Séparer les réponses du moteur est une mesure d'intégrité logicielle, pas une
+isolation de sécurité. Publier les réponses après validation pour reproduction.
+Les temps sont ceux d'un hôte partagé, pas d'un laboratoire matériel isolé.
+Le nombre de possibilités de départ, les candidats effectivement visités et
+le nombre de digests complets calculés sont trois quantités différentes.
+Un gain de temps par candidat ne doit pas être appelé réduction du premier.
+
+11. DÉCISIONS AUTORISÉES
+GENERAL_SUCCESS : méthode réalisable et réutilisable sur un grand domaine
+approprié au MD5 complet, avec bénéfice total confirmé et préimages nouvelles.
+LOCAL_BENEFIT : gain total reproductible sur le domaine annoncé, sans généraliser.
+NO_BENEFIT : transformée exacte mais aucun avantage confirmé.
+INVALID : preuve ou validation en défaut, corriger avant toute mesure revendiquée.
+Le statut général est distinct du statut local. L'arrêt d'une session de calcul
+n'est jamais déguisé en succès. Aucun engagement d'exécution infinie ou cachée.
+
+12. LE MÉCANISME ENCORE À DÉCOUVRIR
+Après avoir produit une contrainte utile R_Y(x)=0, chercher comment résoudre ou
+énumérer ses racines sans tester chaque x. Un chemin envisageable est un vrai
+appariement de deux familles suffisamment indépendantes, avec un coût de
+construction+stockage+appariement inférieur à l'examen des couples. Vérifier
+les réutilisations de mots et les retenues. Une séparation supposée ne suffit pas.
+Autres voies recevables : invariant prouvé, base algébrique réellement résoluble,
+paramétrisation sans perte ayant peu de branches, ou stratégie apprise avec
+avantage hors échantillon confirmé. Toute nouvelle branche doit avoir une
+hypothèse précise et une preuve ou un test susceptible de la réfuter.
+
+13. LIVRAISON
+Répondre d'abord : ce qui manque, ce qui a été exécuté, ce qui marche vraiment,
+ce qui n'est pas établi. Fournir un dossier reproductible et une explication
+lisible. Pas de demande de permission pour les calculs déjà autorisés, pas de
+question de relance, pas de slogan de victoire. L'objectif est de donner un
+résultat exploitable et un diagnostic exact.

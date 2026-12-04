@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": 18,
+  "synthetic_fixtures_only": true,
+  "not_a_general_inverse_verifier": true
+}

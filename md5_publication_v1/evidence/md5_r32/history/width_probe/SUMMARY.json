@@ -1,0 +1,102 @@
+{
+  "status": "PROBE_COMPLETED",
+  "target": "70f63b2fcbb454c2c87bcf42e6f15f4f",
+  "target_reused_from_R30": true,
+  "original_factors": 12956,
+  "fixed_variables": 130,
+  "unknown_input_bits": 32,
+  "scalar_hashlib_checks": 3,
+  "factor_membership_checks": 38868,
+  "explicit_scope_audit_cases": 96,
+  "controls": [
+    {
+      "graph": "chain21",
+      "order": "creation",
+      "status": "COMPLETE",
+      "width": 1
+    },
+    {
+      "graph": "chain21",
+      "order": "reverse",
+      "status": "COMPLETE",
+      "width": 1
+    },
+    {
+      "graph": "chain21",
+      "order": "min_degree",
+      "status": "COMPLETE",
+      "width": 1
+    },
+    {
+      "graph": "clique19",
+      "order": "min_degree",
+      "status": "COMPLETE",
+      "frontier": 18
+    },
+    {
+      "graph": "clique20",
+      "order": "min_degree",
+      "status": "STOP_FRONTIER",
+      "frontier": 19
+    }
+  ],
+  "runs": [
+    {
+      "order": "creation",
+      "status": "STOP_FRONTIER",
+      "initial_variables": 19484,
+      "eliminated_before_stop": 33,
+      "remaining_variables": 19451,
+      "max_completed_frontier_bits": 15,
+      "sum_dense_joint_assignments": 2043904,
+      "stopped_bucket": {
+        "pivot": 35,
+        "frontier_bits": 22,
+        "joint_bits": 23,
+        "joint_states": 8388608
+      },
+      "elapsed_seconds": 0.06827900200005388
+    },
+    {
+      "order": "reverse",
+      "status": "STOP_FRONTIER",
+      "initial_variables": 19484,
+      "eliminated_before_stop": 17,
+      "remaining_variables": 19467,
+      "max_completed_frontier_bits": 18,
+      "sum_dense_joint_assignments": 1048568,
+      "stopped_bucket": {
+        "pivot": 19579,
+        "frontier_bits": 19,
+        "joint_bits": 20,
+        "joint_states": 1048576
+      },
+      "elapsed_seconds": 0.026438695000251755
+    },
+    {
+      "order": "min_degree",
+      "status": "STOP_DENSE_STATE_BUDGET",
+      "initial_variables": 19484,
+      "eliminated_before_stop": 9918,
+      "remaining_variables": 9566,
+      "max_completed_frontier_bits": 12,
+      "sum_dense_joint_assignments": 4189824,
+      "stopped_bucket": {
+        "pivot": 5450,
+        "frontier_bits": 12,
+        "joint_bits": 13,
+        "joint_states": 8192
+      },
+      "elapsed_seconds": 0.155682328999319
+    }
+  ],
+  "total_seconds": 0.46294449100059865,
+  "preimages_searched": 0,
+  "limitations": [
+    "Scopes only: no joined supports were built.",
+    "Dense-state counts are assignment sizes, not measured CPU cost; factor-count multipliers are extra.",
+    "Stopping excludes a budgeted dense execution of this order, not other orders, sparse contraction, or MD5 inversion.",
+    "An observed width of a heuristic order is not a lower bound on the optimum treewidth.",
+    "Substitution of target variables only; additional value-based propagation may reduce scopes."
+  ]
+}

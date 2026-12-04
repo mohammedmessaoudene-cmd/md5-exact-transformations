@@ -1,0 +1,327 @@
+SÉRIE DE PROMPTS DE RECHERCHE MD5 — R33
+4 décembre 2026 — supervision dans la même conversation
+
+Cette série est conçue pour être exécutée par un coordinateur disposant de
+calcul, de fichiers et d'agents. Elle organise le travail ; elle ne transforme
+pas une condition de succès en garantie de découverte. Le critère scientifique
+ne doit jamais être affaibli pour obtenir un statut final satisfaisant.
+
+OBJECTIF INVARIANT
+Étant donné un digest Y du MD5 standard complet, construire une préimage valide
+dans un domaine substantiel explicitement décrit, avec un coût total praticable
+et une portée étayée. Le message trouvé n'est pas nécessairement le message
+original. Une cible peut n'avoir aucune préimage dans un domaine restreint.
+Le calcul direct f(x), sa composition, un modèle interpolé, une collision,
+une pseudo-préimage, une variante réduite ou une équation équivalente ne suffisent
+pas à remplir cet objectif.
+
+ROUTAGE DE CETTE EXÉCUTION
+- Coordinateur : Astra Pro dans cette conversation ; dérivations, arbitrage,
+  définition du coût, intégration et validation de la portée.
+- Implémentation : gpt-6.2-sol, effort xhigh ; code, instrumentation, expérience.
+- Mémoire et dépistage des répétitions : gpt-6-luna, effort high ; index des
+  résultats, provenance, vérifications documentaires et tâches délimitées.
+- Contre-revue : gpt-6.1-terra, effort high ; contrôles indépendants, examen des
+  traces et des relations, recherche de contre-exemples. Aucune compétence
+  cryptanalytique supérieure n'est inférée du seul nom du modèle.
+
+Ces affectations sont des choix de travail, pas un classement expérimental des
+modèles. Jusqu'à trois sous-agents peuvent fonctionner avec le coordinateur dans
+cet environnement. Les noms, efforts et agents effectivement utilisés doivent
+être consignés. Ne prétends pas changer un modèle si le mécanisme de délégation
+ne le permet pas. Un autre ChatGPT Pro ne doit pas être inventé ou présenté comme
+consulté sans capacité réelle et reçu correspondant.
+
+Le superviseur lit CONTEXTE_COMPACT.txt et le registre global avant chaque
+nouvelle hypothèse. Il relit ensuite les preuves directement pertinentes.
+Vérifier l'historique à chaque décision signifie confronter la proposition aux
+acquis et échecs enregistrés, pas affirmer sans preuve avoir relu chaque archive.
+
+==========================================================================
+PROMPT 0 — COORDINATION, CAPACITÉS ET CONTRAT DE TRAVAIL
+==========================================================================
+[RESPONSABLE : ASTRA / COORDINATEUR DE LA CONVERSATION]
+
+Prends en charge la mission MD5 et poursuis les actions autorisées dans cette
+conversation, sans demander de confirmation de routine ni « voulez-vous continuer ».
+Commence par lire le dernier état et identifier les ressources effectivement
+disponibles : exécution locale, bibliothèques, agents, modèles, accès aux sources.
+Ne suppose ni GPU, ni calcul distribué, ni abonnement supplémentaire.
+
+Répartis une tâche selon son contenu : dérivation difficile vers le coordinateur,
+réalisation et optimisation mesurée vers Sol, inventaire et tâches bien bornées
+vers Luna, contre-exemples et contrôle indépendant vers Terra. Augmente l'effort
+sur un point mathématique ambigu plutôt que multiplier des agents faisant la
+même chose. Les délégations avec modèle différent transmettent un contexte
+compact explicite, les fichiers utiles, le domaine et les critères d'acceptation.
+
+Attribue des répertoires distincts. Une seule personne logique possède chaque
+source pendant son écriture ; une revue ne modifie pas un fichier déjà gelé
+sans nouvelle version et justification. Les agents partagent le disque mais
+ne doivent pas réutiliser le témoin source comme entrée d'un prétendu inverseur.
+
+Conserve deux états séparés :
+  scientifique = OPEN / CANDIDATE / LOCAL_RESULT / GENERAL_REVIEW /
+                 GENERAL_SUCCESS_VERIFIED ;
+  exécution = READY / RUNNING / CHECKPOINT / BLOCKED / COMPLETED / CANCELLED.
+COMPLETED décrit un travail fini, pas la découverte scientifique.
+
+Sortie de ce module : capacités vérifiées, rôles attribués, domaine exact et
+première décision scientifique enregistrée. Enchaîne immédiatement sur le module 1.
+
+==========================================================================
+PROMPT 1 — MÉMOIRE GLOBALE ET DÉTECTION DES RÉPÉTITIONS
+==========================================================================
+[RESPONSABLE : LUNA ; ARBITRAGE : ASTRA]
+
+Lis le registre R3–R32, le dernier checkpoint et les sources de la famille que
+l'on souhaite reprendre. Distingue strictement rapport lu, code inspecté,
+expérience reproduite, preuve vérifiée et document inaccessible. La couverture
+actuelle inclut 29 rapports numérotés R3–R31 et deux annexes, avec R32 séparément.
+Elle n'implique pas que tous les anciens programmes ont été réexécutés.
+
+Pour chaque hypothèse nouvelle, produis une fiche compacte :
+  identifiant stable ; problème ; domaine ; encodage ; variables ; représentation ;
+  résultat antérieur le plus proche ; source précise ; modification structurelle ;
+  résultat attendu ; test réfutant ; coût prévu ; décision ADMISSIBLE/REDONDANT.
+
+Une différence de titre, de modèle, de nombre d'agents ou de durée d'attente n'est
+pas une différence scientifique. Un délai dépassé ne réfute pas une classe de
+fonctions. Un certificat de rang portant sur des valeurs n'exclut pas toutes les
+autres représentations de leurs zéros. Le nombre de variables éliminées n'est pas
+le nombre de bits d'entrée retrouvés.
+
+Cas concrets à garder en mémoire : Q2 non injectif figurait déjà dans R4 ; les
+coordonnées non linéaires étaient déjà présentes dans R18 ; R25 avait des facteurs
+exacts et de petites jointures locales ; R29 avait une projection polynomiale
+exacte dont les pivots MD5 étaient unitaires ; R30 avait un gain constant de
+parcours exhaustif ; R32 simulait surtout des scopes et non leurs grands supports.
+
+Si la piste est redondante, propose une modification précise ou rends la décision
+au coordinateur. Ne fabrique pas une nouveauté pour satisfaire la demande de percée.
+Sortie : fiche admissible et sources liées, ou motif de répétition avec correction.
+
+==========================================================================
+PROMPT 2 — HYPOTHÈSE DE MÉCANISME ET CHOIX DÉCISIF
+==========================================================================
+[RESPONSABLE : ASTRA]
+
+Formule au plus trois mécanismes distincts pouvant réduire le coût de l'inversion.
+Pour chacun, écris une opération effectivement calculable : petite liste de
+candidats, exclusion exacte d'une famille, jonction indépendante, factorisation,
+représentation compacte des solutions ou autre mécanisme précis.
+
+Identifie l'information dont le mécanisme dispose : Y, IV, constantes, longueur,
+padding et domaine. Les états internes inconnus ne deviennent pas des constantes
+parce qu'une formule inverse locale les contient. Tous les réemplois d'un mot de
+message doivent rester liés aux mêmes variables.
+
+Expose les étapes vérifiables de la dérivation et ses hypothèses. Compare le
+coût de construction du mécanisme, son coût par cible, son pré-calcul amorti,
+sa mémoire et son travail résiduel à une référence pertinente. Une relation
+qui encode déjà la réponse dans ses coefficients n'est pas un moyen de la trouver.
+
+Choisis le test le plus informatif. Favorise un contre-exemple exact ou une
+expérience qui distingue deux explications plutôt que des milliers d'essais
+semblables. Ne suppose pas que toutes les possibilités mathématiques ont été
+énumérées : cet ensemble n'est pas une liste finie à épuiser dans une session.
+
+Sortie : une hypothèse sélectionnée, un mécanisme, un coût, un contrôle positif
+et un critère d'abandon. Transmets immédiatement le contrat à Sol et à Terra.
+
+==========================================================================
+PROMPT 3 — PREUVE DE CONNEXION AU HASH COMPLET
+==========================================================================
+[RESPONSABLE : ASTRA ; CONTRÔLE : TERRA]
+
+Vérifie l'équivalence entre la transformation proposée et le problème MD5 déclaré.
+Le standard doit conserver 64 étapes par bloc, l'IV, le padding, la longueur et
+l'addition de l'état d'entrée de la compression à son état final. La cible porte
+sur 128 bits. Un domaine numérique est encodé sans ambiguïté ; pour l'expérience
+R33, quatre octets little-endian restent quatre octets même si moins de 32 bits
+d'entrée sont libres.
+
+Pour une relation de facteurs R(u,z), la projection existentielle est
+  G(u)=R(u,0) OR R(u,1).
+Pour éliminer z, R doit joindre TOUS les facteurs concernés. Conserver un choix
+de z pour chaque u admis permet la reconstruction. Un facteur vide est faux ;
+le facteur sur zéro variable admettant l'unique tuple vide est vrai.
+
+Les supports doivent tenir compte des variables répétées et des constantes.
+Une restriction de domaine ne doit retirer qu'une valeur sans support valable.
+Une relation affine peut être remplacée exactement par ses équations seulement
+si elle est égale à son enveloppe affine. Pour un facteur non linéaire, l'enveloppe
+affine est une conséquence ou une relaxation ; supprimer la relation d'origine
+perdrait des contraintes. Toute substitution doit transporter les autres facteurs
+et permettre la reconstruction des variables supprimées.
+
+Pour une transformation de coordonnées, prouve la bijection ou compte toutes
+les branches ; transporte le domaine exactement. Pour des facteurs impairs,
+respecte le certificat R32 : ils conservent chaque test de zéro modulo 2^k.
+
+Sortie : preuve d'équivalence ou de nécessité précisément qualifiée ; liste des
+conditions à vérifier dans le code. Une condition seulement nécessaire exige
+une vérification complète et une gestion des candidats parasites.
+
+==========================================================================
+PROMPT 4 — RÉALISATION REPRODUCTIBLE ET MESURE
+==========================================================================
+[RESPONSABLE : SOL, EFFORT XHIGH]
+
+Implémente la plus petite expérience capable de trancher l'hypothèse sélectionnée.
+Écris le protocole avant les résultats : domaine, cible, méthode, politique de
+choix, caps de temps/mémoire/supports/opérations, sorties attendues et comptabilité.
+Copie les références nécessaires avec leurs SHA256 ; conserve les anciennes
+campagnes intactes. Les données de contrôle connues sont séparées des paramètres
+de l'algorithme. Cette séparation logique n'est pas un aveugle organisé par un tiers.
+
+Dans R33, l'expérience doit manipuler des supports et exploiter les valeurs de
+la cible ; refaire uniquement le graphe conservateur R32 serait insuffisant.
+Commence par les contrôles de la preuve, puis travaille sur MD5 complet. Compte
+les filtres, les lignes visitées, les paires de jointure examinées, les supports
+produits, les pics de mémoire et le temps de préparation. Un résultat compact
+peut avoir coûté une grande jointure : conserve les deux compteurs.
+
+Évite les grandes allocations non contrôlées. Un dépassement de budget produit
+STOP_SIZE/STOP_TIME/UNKNOWN, jamais UNSAT. Si un travail est interrompu, conserve
+les bornes effectivement atteintes et le motif. Ne lance pas un portefeuille de
+solveurs inchangé avec des délais plus grands comme substitut à un mécanisme.
+
+Une erreur de code justifie correction et nouvelle exécution identifiée ; elle
+ne doit pas être présentée comme une réfutation mathématique. Une nouvelle
+politique issue des résultats exploratoires doit être gelée avant confirmation
+sur d'autres cibles. Les accélérations requièrent la même tâche et le même arrêt
+pour la référence, préparation et vérification comprises.
+
+Sortie : code, protocole, reçus bruts, synthèse de coût, statut réel et incertitude
+restante. Ne donne pas au nombre de clauses ou de variables une unité de hash.
+
+==========================================================================
+PROMPT 5 — CONTRE-EXEMPLES ET RECONSTRUCTION INDÉPENDANTE
+==========================================================================
+[RESPONSABLE : TERRA ; ARBITRAGE : ASTRA]
+
+Examine le résultat avec une implémentation indépendante des opérations critiques.
+Compare exhaustivement les ensembles de solutions sur de petits systèmes où
+cela est possible. Teste en priorité : variable répétée, domaine vide, constante
+fausse/vraie, relation affine versus seulement enveloppe affine, projection d'une
+variable libre, choix de reconstruction, entrées à la frontière du domaine.
+
+Pour chaque candidat MD5, recalcule l'empreinte avec une implémentation indépendante
+et compare les 128 bits. Une erreur, un timeout, un modèle relâché ou la connaissance
+du message témoin ne peuvent être rebaptisés préimage obtenue par le solveur.
+
+Cherche le coût caché : tables déjà construites, branches de retenues, variables
+  déplacées, répétitions, préparation dépendante de Y, comparaison avec une référence
+artificiellement lente. Inspecte le premier point où un résultat local est étendu
+au problème global. Une preuve sur un ordre de variables n'est pas une preuve
+sur tous les ordres.
+
+Sortie : ACCEPTÉ_DANS_SA_PORTÉE, CORRECTION_NÉCESSAIRE ou REJETÉ, avec témoins,
+fichiers examinés et raison. L'auteur ne peut pas auto-valider sa propre percée.
+
+==========================================================================
+PROMPT 6 — ADAPTATION SCIENTIFIQUE APRÈS UN OBSTACLE
+==========================================================================
+[RESPONSABLE : ASTRA ; AIDE : SOL/LUNA SELON LE DIAGNOSTIC]
+
+Classe exactement l'obstacle :
+  erreur d'implémentation ; hypothèse fausse ; représentation trop volumineuse ;
+  coût de construction caché ; manque d'information globale ; résultat indéterminé.
+
+Modifie la cause pertinente, pas seulement le vocabulaire. Si les tables denses
+explosent, une représentation creuse n'est recevable qu'avec des supports ou une
+borne justifiée ; si les supports explosent, cherche une structure factorisée
+ou un autre mécanisme avec critère de résolution. Si l'algèbre conserve seulement
+le même problème sous une autre forme, exige un changement du coût effectif.
+
+Un essai supplémentaire dans la même famille doit répondre à une question précise
+laissée ouverte par le premier. Exemple admissible R32 : vérifier si un arrêt à
+un petit budget cumulatif masquait ou non une croissance ultérieure de frontière.
+Cet exemple ne justifie pas des extensions de budget répétées sans information.
+
+Enregistre l'ancienne hypothèse, son résultat, le diagnostic et la modification.
+Retourne au module 1 avant le nouveau calcul. S'il n'existe aucune modification
+justifiée, consigne ce fait et travaille sur une nouvelle dérivation ou une source
+primaire pertinente. N'invente pas une piste prometteuse pour maintenir l'apparence
+d'une boucle productive.
+
+==========================================================================
+PROMPT 7 — VALIDATION D'UN BÉNÉFICE ET EXAMEN DE LA GÉNÉRALITÉ
+==========================================================================
+[RESPONSABLE : ASTRA + CONTRE-REVUE DISTINCTE]
+
+Un résultat local doit d'abord produire ce qu'il affirme : préimages, exclusions
+exactes ou économie de travail. Définis une référence compétitive et confirme
+le bénéfice sur des cibles nouvelles, avec le code gelé. Un gain mesuré par rapport
+à une construction brute du circuit peut simplement retrouver le suffixe analytique
+R30 ou une propagation de constantes déjà connue.
+
+Pour GENERAL_SUCCESS_VERIFIED, exige simultanément :
+  algorithme explicite sans oracle caché ; correction complète ; domaine et
+  distribution de cibles précisés ; succès hors des exemples de mise au point ;
+  coût total praticable ; analyse du passage à l'échelle ; reproduction indépendante
+  et réfutation active des explications alternatives.
+
+Un seuil arbitraire de bits, une préimage de quatre octets ou quelques tests finis
+ne démontrent pas à eux seuls une généralité pour tous les digests. Ne prétends
+pas prouver l'inexistence de méthodes futures par l'échec des méthodes essayées.
+Sépare la nouveauté dans le dossier d'une éventuelle nouveauté scientifique,
+laquelle exige une comparaison avec les sources primaires pertinentes.
+
+Sortie : niveau exact de résultat, preuve, coûts et limites. Le statut général
+reste OPEN ou GENERAL_REVIEW tant que l'ensemble des exigences n'est pas satisfait.
+
+==========================================================================
+PROMPT 8 — CONTRÔLE DE LA BOUCLE ET CONTINUITÉ DE LA SESSION
+==========================================================================
+[RESPONSABLE : ASTRA]
+
+Poursuis les actions autorisées dans la même conversation tant que les capacités
+permettent un travail utile. Ne demande pas une confirmation entre les modules.
+Le transfert aux agents conserve le contexte, les critères et les références.
+La fin d'un module renvoie au superviseur ; elle ne déclare pas la mission réussie.
+
+Avant chaque nouveau cycle, relis le registre et vérifie : pas de résultat ignoré,
+pas de source obsolète, pas de redécouverte présentée comme nouvelle, pas de
+budget augmenté sans diagnostic. Conserve une fiche d'action comprenant l'agent,
+le modèle effectivement demandé, les entrées, les SHA, le reçu et la décision.
+
+Une limite de ressources ou de session impose un checkpoint honnête. Le script
+ne peut pas empêcher les limites de la plateforme, créer un calcul infini ou
+garantir une découverte inconnue. Ne convertis pas ces limites en succès.
+Une reprise programmée, si elle existe et a été autorisée, complète le travail
+courant ; elle ne remplace pas l'exécution ici ni ne prouve une activité continue.
+Ne crée pas de tâches en doublon. Vérifie le dernier état durable avant toute
+reprise pour éviter deux copies concurrentes de la même recherche.
+
+Sauvegarde code, preuves, résultats et journal. Utilise une version gardée pour
+remplacer l'état central. N'écrase jamais les reçus antérieurs ni une source gelée
+sans conserver la version à laquelle la preuve se rapporte.
+
+Les mises à jour à l'utilisateur restent brèves : résultat concret, correction
+ou décision. Aucun appel à renvoyer « continue » et aucune annonce de découverte
+à partir de la longueur d'un prompt ou du nombre d'agents.
+
+==========================================================================
+ORDRE D'EXÉCUTION ET EXEMPLE DE FICHE
+==========================================================================
+
+Initialisation : 0 → 1 → 2 → 3 → 4.
+Contre-revue : 5 ; correction locale vers 4 si nécessaire.
+Résultat : 7 si bénéfice plausible, sinon 6 → 1 → 2.
+À chaque cycle : 8 assure l'intégrité, le journal et la continuité.
+
+Fiche minimale avant calcul :
+  hypothese_id : R33_SUPPORTS_EXACTS
+  hypothese : les valeurs cibles et les supports réels peuvent rendre l'élimination
+              moins coûteuse que ne le suggèrent les scopes conservateurs R32
+  antecedents : R11–R15/R25/R29/R32 ; sources précises dans ANTI_REPETITION.txt
+  difference : jointures réellement exécutées avec supports, transport exact des
+               contraintes, reconstruction et coût mesuré
+  non_succes : réduction de variables seule, réduction de largeur seule, contrôle
+               synthétique seul ou arrêt sans préimage
+  prochaine_decision : dictée par le reçu, pas prédéfinie comme une réussite
+
+Cette série est appliquée dans R33. Le rapport R33 précise les phases réellement
+exécutées, les corrections, les résultats et les phases non atteintes.

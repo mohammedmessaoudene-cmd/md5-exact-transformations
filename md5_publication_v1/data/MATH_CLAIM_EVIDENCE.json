@@ -1,0 +1,95 @@
+{
+  "status": "derived_from_preserved_evidence",
+  "claims": [
+    {
+      "id": "r31.all_pairs",
+      "source": "evidence/md5_r31/structure/ALL_PARTITIONS_SUMMARY.json",
+      "sha256": "30a95c3d9d9a022009e8ecfd6f1aa337ca0e816e1af41b8203c5a6bd8d08372a",
+      "selectors": [
+        "target",
+        "cut",
+        "input_bit_pairs",
+        "full_rank_pairs",
+        "pairs_with_odd_rectangle",
+        "trials",
+        "forward_evaluations",
+        "nontrivial_unordered_bipartitions_covered"
+      ],
+      "values": {
+        "target": "aa83be210812f6d3464889da73259dfb",
+        "cut": 43,
+        "input_bit_pairs": 496,
+        "full_rank_pairs": 496,
+        "pairs_with_odd_rectangle": 496,
+        "trials": 16706,
+        "forward_evaluations": 66823,
+        "nontrivial_unordered_bipartitions_covered": 2147483647
+      },
+      "scope": "One target, one cut; exact witness scope, not a distributional claim."
+    },
+    {
+      "id": "r31.star",
+      "source": "evidence/md5_r31/structure/COMPACT_STAR_SUMMARY.json",
+      "sha256": "792200dd50bb0236e95e33ab3477388eab751075c46b7881d8418dfd728cd7c0",
+      "selectors": [
+        "target",
+        "cut",
+        "edges",
+        "independent_rows",
+        "stored_rectangles"
+      ],
+      "values": {
+        "target": "aa83be210812f6d3464889da73259dfb",
+        "cut": 43,
+        "edges": 31,
+        "independent_rows": 992,
+        "stored_rectangles": 992
+      },
+      "scope": "31 separate rank-32 tests, not 992 independent vectors in one space."
+    },
+    {
+      "id": "r31.initial",
+      "source": "evidence/md5_r31/structure/SUMMARY.json",
+      "sha256": "3c809985ab0c6a25de1f1c6e1408b9c1240718a45ba2b3ffcf1e65ff72d6bf54",
+      "selectors": [
+        "cases",
+        "targets",
+        "cuts",
+        "partitions"
+      ],
+      "values": {
+        "cases": 36,
+        "targets": 3,
+        "cuts": [
+          43,
+          44,
+          45,
+          46
+        ],
+        "partitions": [
+          "low16_high16",
+          "low8_high24",
+          "even16_odd16"
+        ]
+      },
+      "scope": "36 configurations; only three declared partitions on each of three targets."
+    },
+    {
+      "id": "r32.odd_units",
+      "source": "evidence/md5_r32/zeros/SUMMARY.json",
+      "sha256": "78aa6e6163b97596267aacf1ea172d8f51154a0d1d517a7d3f0c1e818191d495",
+      "selectors": [
+        "targets",
+        "md5_witnesses_replayed",
+        "full_md5_root_cross_checks"
+      ],
+      "values": {
+        "targets": 3,
+        "md5_witnesses_replayed": 12,
+        "full_md5_root_cross_checks": 12
+      },
+      "scope": "Twelve fixed-coordinate witnesses; elementary ring argument, not general hardness."
+    }
+  ],
+  "fresh_replay": "See reproduction/QUICK_VERIFICATION.json for separately executed finite checks."
+}

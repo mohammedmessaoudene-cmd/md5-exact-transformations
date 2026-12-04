@@ -1,0 +1,79 @@
+{
+  "affine": {
+    "compact_proof_trace_produced": false,
+    "elapsed_seconds": 0.9253663569998025,
+    "excluded": false,
+    "peak_rss_kib": 40176,
+    "rank": 5646,
+    "reason": "WORK",
+    "residual_factor_rows": 44088,
+    "stats": {
+      "basis_storage_words": 723892,
+      "equations_added": 5646,
+      "gaussian_xors": 525813,
+      "hull_cache_misses": 25,
+      "initial_affine_rank": 5646,
+      "passes_started": 1,
+      "support_rows_tested": 25106,
+      "work_equation_insert": 724016,
+      "work_factor_visits": 4837,
+      "work_gaussian_xor": 15223980,
+      "work_hull_cache_hits": 8363,
+      "work_local_hull": 822,
+      "work_normal_form": 63487129,
+      "work_projection_columns": 18504,
+      "work_projection_xor": 422137,
+      "work_support_rows": 25220,
+      "work_units": 79999886,
+      "work_validation": 84878
+    },
+    "status": "UNKNOWN_BUDGET",
+    "stopped_phase": "normal_form"
+  },
+  "begin": 3600809984,
+  "candidate": null,
+  "candidate_hash_verified": false,
+  "case": "k20-opposite",
+  "compact_md5_exclusion_certificate": false,
+  "cube_size": 1048576,
+  "elapsed_inner_seconds": 1.3705491030013945,
+  "elapsed_process_seconds": 1.442419308999888,
+  "free_low_bits": 20,
+  "input_bits_known_after_preprocess": 12,
+  "new_affine_exclusion": false,
+  "peak_rss_kib": 40176,
+  "phases_seconds": {
+    "affine": 0.9267618650010263,
+    "build": 0.17376018300092255,
+    "preprocess": 0.2679707729985239
+  },
+  "preprocess_metrics": {
+    "binary_aliases": 1093,
+    "gac_deleted_supports": 14619,
+    "gac_revisions": 35709,
+    "operations": 2999134,
+    "operations_alias_detection": 160814,
+    "operations_alias_substitution": 111197,
+    "operations_factor_construction": 747244,
+    "operations_gac_incidence": 155561,
+    "operations_gac_support": 1673717,
+    "operations_substitution": 150601,
+    "peak_resident_entries": 70084,
+    "peak_table_rows": 8
+  },
+  "preprocess_status": "CONSISTENT",
+  "reduced": {
+    "factors": 8386,
+    "maximum_scope_bits": 5,
+    "scope_width_histogram": {
+      "3": 3829,
+      "4": 1873,
+      "5": 2684
+    },
+    "support_rows": 44092,
+    "variables": 12929
+  },
+  "source_message_received": false,
+  "status": "UNKNOWN_BUDGET",
+  "target": "802c226ebf6fc3ca83a8ffad3a5d9ac7"
+}

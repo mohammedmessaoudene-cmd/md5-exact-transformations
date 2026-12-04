@@ -1,0 +1,8 @@
+{
+  "adaptation_protocol_sha256": "c667cff5e54791fa6387c231c2b03366ab1044d7f9ccc0d37c8b9d10b84d8ecf",
+  "exact_py_sha256": "6fde887902c96eb17197765e62d068dcb1bf1fef94ba06ac79b4e3af72f378e2",
+  "fresh_independent_confirmation": false,
+  "protocol_sha256": "bac6af08e581c6b8650932d2dbd1772d2ffca153a2219f72264a91580ece85dc",
+  "run_py_sha256": "52eadfa4339e77ed825cc2031997f655b7b16e736f3adb302dfa741f87ecb598",
+  "runner_sha256": "4e0d357f2c2de2643863f8d8115102ccd7c549634c0a94e275cbcc9f6f21632e"
+}

@@ -1,0 +1,9 @@
+{
+  "PROTOCOL.json": "ced86d25968903965ea6024311558909acd50e34444221ddf4c6a5f7eec2e3ed",
+  "SCOPES.json": "48b4c383291e97fe3603ffb716a5640e2bf8aa44dcf7e64adc74ef8fae8674c2",
+  "SUMMARY.json": "510892c263703728360315996deb27a9e3c7e641d6ea93dee7a1d7bb3ce9ffac",
+  "creation_order.json": "978b5093afd68a208a20b7061b3fab91a9ca44528c8f2bc9395c2f86d6fc8d3e",
+  "extend_scopes.py": "9de39ef90d54ce5fb7c108d541167e9ec632eb325aafbd1e77d8e48216a01f07",
+  "reverse_order.json": "1fb2837f10204ac16b84789637a9c26f381db84476aa5f0a79083b4982e82f37",
+  "min_degree_order.json": "6834231f950a096da01e0d24b5902a8fd3e519df3b8f3364541820f3cacfb67b"
+}

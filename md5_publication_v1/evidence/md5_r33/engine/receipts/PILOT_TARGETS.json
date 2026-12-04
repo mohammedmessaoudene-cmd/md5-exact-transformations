@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {
+      "case": "pilot-1",
+      "target": "c4b2c7df64eb3aafe9453bb4cec10f84"
+    },
+    {
+      "case": "pilot-2",
+      "target": "305b4155e4cc7ac4c90ec3dcb3cc66be"
+    }
+  ],
+  "protocol_sha256": "bac6af08e581c6b8650932d2dbd1772d2ffca153a2219f72264a91580ece85dc",
+  "source_file_sha256": "205703a934496d6cb3b68df6e3476bb8ed203430e67e31cdf36b0b9537c7edb3"
+}

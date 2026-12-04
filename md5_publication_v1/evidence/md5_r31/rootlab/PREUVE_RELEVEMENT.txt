@@ -1,0 +1,49 @@
+RELÈVEMENT BIT PAR BIT : PROPRIÉTÉ NÉCESSAIRE ET TÉMOINS
+
+1. Quand le procédé est valide
+Soit f : Z/(2^n) -> Z/(2^n). Si, pour chaque k<=n,
+  x=y modulo2^k implique f(x)=f(y) modulo2^k,
+alors une solution f(x)=Y peut être recherchée progressivement. À l'étape k,
+on prolonge chaque préfixe connu par un bit et on teste l'égalité modulo2^k.
+Cette implication garantit que l'on ne rejette pas le préfixe d'une solution.
+La propriété garantit la correction, pas un petit nombre de branches.
+
+Pour f(x)=3x+1 modulo2^n, chaque préfixe de Y a une unique préimage, car3 est
+inversible modulo toute puissance de2. Deux essais par bit suffisent :2n
+évaluations du procédé pédagogique. On pourrait aussi calculer directement
+l'inverse modulaire de3. Les contrôles32bits demandent64évaluations, sans
+parcours des2^32valeurs.
+
+2. Pourquoi cela échoue sur les résidus testés
+Pour une vraie préimage x de MD5, notre résidu R_Y vérifie R_Y(x)=0.
+Si le préfixe x modulo2^k donne R_Y(préfixe) non nul modulo2^k, le procédé
+naïf rejette un préfixe qui appartient pourtant à cette vraie solution.
+C'est une erreur de correction, pas seulement un problème de performance.
+Les reçus donnent x, son hash, k, le préfixe rejeté et le résidu calculé.
+
+3. Certificat de dépendance
+Pour un bit d'entrée i et un bit de sortie j, une paire x, x xor2^i dont
+les valeurs de R_Y diffèrent au bit j prouve que ce bit de sortie dépend
+fonctionnellement du bit d'entrée i. Une même paire peut certifier plusieurs
+sorties. Les témoins sont rejouables indépendamment et n'utilisent pas
+l'absence statistique de corrélation.
+
+Si chaque bit de sortie dépend de chacun des32bits d'entrée, aucune permutation
+des bits d'entrée et de sortie ne rend cette même application triangulaire :
+sa première composante devrait dépendre d'au plus un bit d'entrée, alors que
+le certificat prouve qu'elle dépend de tous. Cela exclut cette seule classe
+de changements de coordonnées. Une équation ayant les mêmes zéros, mais
+d'autres valeurs ailleurs, n'est pas couverte par cette preuve.
+
+4. Contre-exemple à toute conclusion de dureté générale
+Un réseau de Feistel à six tours transforme (L,R) par (R,L xor F(R)).
+Son inverse est (L',R') -> (R' xor F(L'),L'). La fonction de tour n'a pas
+besoin d'être inversible. Le contrôle fourni possède un graphe complet de
+dépendances certifié par des paires, mais s'inverse avec six fonctions de tour.
+Un graphe complet ne prouve donc pas l'impossibilité d'un inverse efficace.
+
+5. Portée
+Les12certificats portent sur trois hashes cibles, quatre résidus (43,44,45,46)
+et le domaine entier de32bits encodé sur quatre octets. Le graphe est complet
+pour chaque application précise certifiée. Cela ne généralise pas le résultat
+à tous les hashes cibles ni à toutes les représentations des équations MD5.

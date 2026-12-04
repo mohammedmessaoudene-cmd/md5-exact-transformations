@@ -1,0 +1,102 @@
+\section{Interpretation and Limitations}\label{sec:discussion}
+\subsection{Where useful information stops being a search reduction}
+The experiments expose two different costs. In the early-rejection case,
+target-dependent backward work is amortized across candidates, and a
+necessary condition reduces their average forward evaluation cost.
+In the propagation case, additional consequences of the constraints are
+derived before a candidate is produced. The latter procedure is useful
+only if those consequences remove enough subsequent work to repay their
+construction.
+
+This distinction explains why a smaller set of relation supports, more
+affine equations, or fewer stored witness entries can coexist with a
+slower search. Such changes measure the representation being processed.
+To establish an input-domain advantage, the method must additionally
+produce an excluded group, a reduced candidate set with an efficient
+construction, or a verified preimage at a favorable total cost.
+The recorded MD5 propagation runs do not meet one of these conditions.
+
+The synthetic example establishes that the implemented reasoning can
+combine local nonlinear information with global parity to exclude a
+large structured family. It is a positive control for a logical mechanism.
+The MD5 result tests whether that mechanism discovers a useful consequence
+in a particular circuit encoding. A positive control cannot supply the
+missing evidence of transfer.
+
+\subsection{What the structural certificates leave open}
+A function identity is stronger than a description of its zero set.
+The rectangle tests concern the former. A residual can fail every
+separation of a specified type and still have a zero set that is
+straightforward to parametrize. The explicit control in
+Section~\ref{sec:certificates} prevents the certificate from being read as
+a general meet-in-the-middle lower bound.
+
+The same qualification applies to low-bit lifting. A witness against
+congruence preservation refutes that lifting representation. It does not
+exclude methods that introduce carry information, change coordinates, or
+replace the residual by another equation with the same roots.
+Similarly, the width of a particular variable-elimination order is an
+implementation property. A large intermediate scope does not prove that
+every useful sparse representation or every elimination order must be
+large.
+
+The retained SMT observations, obtained with Z3~\cite{demoura2008z3},
+have a narrower role. The archived R31
+searches ended without a verified solution within their stated budgets.
+They are not a contemporary solver competition and do not establish
+state-of-the-art limitations. They remain available as development
+evidence rather than being used as a central performance claim.
+
+\subsection{Threats to validity}
+\paragraph{External validity.}
+The largest candidate domain in the main timing study has 32 unknown bits.
+The suffix preparation exploits short-message structure. As additional
+message words become unknown, their later appearances reduce the suffix
+that can be prepared without guessing them. The report does not
+extrapolate the short-message speed ratio to arbitrary message lengths,
+multiple message blocks, or uniformly chosen 128-bit output targets.
+
+\paragraph{Sampling and adaptation.}
+Repeated timings on a fixed target characterize execution variability;
+they do not create additional cryptanalytic instances. The six R30
+confirmation targets are distinct from the pilot targets. The R35 pilot
+uses one target with nested or paired domains, and the implementation
+adaptation reuses those cases. No independent confirmation set follows
+that adaptation. The observed failures therefore support a bounded
+case study.
+
+\paragraph{Implementation and measurement.}
+R30 compares related C kernels under common scalar settings.
+R35 compares a Python reasoning pipeline, including setup, with an
+already compiled native search kernel. This compares the delivered implementations under
+the declared timing boundaries, but it cannot isolate
+algorithmic complexity from implementation overhead. The small-domain
+native timings are especially sensitive to timer resolution and
+call overhead. Operation counters are implementation-defined work
+units, not processor cycles or equivalent MD5 evaluations.
+
+\paragraph{Correctness and review.}
+Algebraic soundness arguments and finite cross-checks complement each
+other. Passing a finite audit does not prove the absence of all program
+defects. The audit programs use alternative computations where described,
+but the development and review remain within the same model-assisted
+project. No reproduction by an external laboratory or human peer review
+is claimed.
+
+\subsection{Requirements for a stronger result}
+A further claim of practical search reduction would need a prospective
+evaluation on independent targets, an appropriate baseline for the same
+domain and stopping rule, and complete accounting for preparation,
+reconstruction, and validation. A group exclusion must be accompanied
+by a checkable justification; an unresolved relaxation must remain
+unresolved. Before claiming novelty, any changed rule or filter must
+also be compared with existing cryptanalytic and constraint-solving
+techniques.
+
+There is a separate route to a stronger theoretical result: characterize
+the exact power of a specified representation or rule system on a
+nontrivial family of instances. That would require a theorem with explicit
+quantifiers and a useful scope, rather than additional timeouts.
+These are research requirements, not outcomes established by the present
+artifact.
+

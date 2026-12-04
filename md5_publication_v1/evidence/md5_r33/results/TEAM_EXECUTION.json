@@ -1,0 +1,46 @@
+{
+  "campaign": "R33",
+  "requested_by_user": "Assign models such as Sol, Luna and Terra to actions; continue research and review history in this conversation.",
+  "coordinator": {
+    "agent": "/root",
+    "model_label_from_session": "GPT-6 Astra Pro",
+    "role": "Scientific derivations, integration, cost assessment and scope decisions",
+    "actual_execution": "Memory-accounting correction; four MD5 target solves; affine witness storage adaptation; report and packaging."
+  },
+  "delegations": [
+    {
+      "agent": "/root/history_luna",
+      "model_requested": "gpt-6-luna",
+      "reasoning_effort_requested": "high",
+      "fork_turns": "none",
+      "role": "Historical non-repetition review and compact project memory",
+      "spawn_confirmed": true,
+      "actual_delivery": "History non-repetition review, compact memory and R33 ledger update."
+    },
+    {
+      "agent": "/root/implementation_sol",
+      "model_requested": "gpt-6.2-sol",
+      "reasoning_effort_requested": "xhigh",
+      "fork_turns": "none",
+      "role": "Implementation and measured support-elimination experiment",
+      "spawn_confirmed": true,
+      "actual_delivery": "Initial exact-support engine and campaign runner written; root reviewed, corrected, ran pilots and added witness adaptation.",
+      "turn_end": "Agent returned a platform error stating possible cybersecurity risk; it was not restarted."
+    },
+    {
+      "agent": "/root/audit_terra",
+      "model_requested": "gpt-6.1-terra",
+      "reasoning_effort_requested": "high",
+      "fork_turns": "none",
+      "role": "Independent relation checks, counterexamples and receipt audit",
+      "spawn_confirmed": true,
+      "actual_delivery": "Independent finite exhaustive controls, receipt and scope audit."
+    }
+  ],
+  "human_committee_contacted": false,
+  "separate_external_chatgpt_pro_session_contacted": false,
+  "model_routing_is_performance_benchmark": false,
+  "unlimited_compute_available": false,
+  "scientific_success_guaranteed_by_prompt": false,
+  "campaign_id": "R33_PROMPTS_MODELES_SUPPORTS"
+}

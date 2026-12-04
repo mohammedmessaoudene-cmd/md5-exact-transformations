@@ -1,0 +1,36 @@
+{
+  "status": "ACCEPTED_WITHIN_FINITE_TESTED_SCOPE",
+  "reviewer_agent": "/root/r35_critic",
+  "model_requested": "gpt-6.1-terra",
+  "main_findings": [
+    "No false exclusion in the reported exhaustive finite factor systems.",
+    "Scalar and shared normal forms and projections agree on the tested affine systems.",
+    "Synthetic certificates independently replayed.",
+    "All six public cubes independently enumerated with hashlib.",
+    "Original and adapted source hashes and result receipts reconciled.",
+    "No compact MD5 exclusion certificate and no global inversion advantage."
+  ],
+  "corrections": [
+    "Majority-zero factor can be decomposed into binary clauses; theorem now limited to unary propagation and equality/negation substitutions.",
+    "Stored hexadecimal prefix masks are not a linear-bit-size certificate.",
+    "Old source verification uses the preserved baseline files."
+  ],
+  "counts": {
+    "factor_systems": 4112,
+    "initial_affine_projection_cases": 1000,
+    "dag_affine_systems": 2000,
+    "dag_factor_systems": 2500,
+    "hashlib_evaluations_per_full_audit": 2097672,
+    "unique_messages": 2097152,
+    "synthetic_certificates": 3,
+    "md5_configurations": 12
+  },
+  "scope_limits": [
+    "Finite tests do not prove universal program correctness.",
+    "Internal performance counters not independently reimplemented.",
+    "Six cubes share one fresh digest and are nested across widths.",
+    "Adaptation repeats the same cubes, not independent fresh confirmation.",
+    "R34 full archive unavailable here; only observed service summary used."
+  ],
+  "general_success_certified": false
+}

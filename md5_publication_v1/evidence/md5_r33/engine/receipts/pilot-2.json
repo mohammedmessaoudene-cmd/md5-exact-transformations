@@ -1,0 +1,241 @@
+{
+  "case": "pilot-2",
+  "charged_counters": {
+    "binary_aliases": 1086,
+    "bucket_attempts": 6823,
+    "buckets_completed": 6822,
+    "completed_bucket_dense_rows": 6472136,
+    "current_active_factors": 1947,
+    "current_active_variables": 6252,
+    "current_live_rows": 329720,
+    "current_reconstruction_rows": 399380,
+    "gac_deleted_supports": 14190,
+    "gac_revisions": 35792,
+    "join_attempts": 6516,
+    "join_count_rows": 58922,
+    "join_emitted_rows": 395178,
+    "join_exact_matching_pairs_all_counted": 395178,
+    "join_index_rows": 50682,
+    "joins_completed": 6516,
+    "largest_completed_bucket_bits": 13,
+    "operations": 12944846,
+    "operations_alias_detection": 162588,
+    "operations_alias_substitution": 111836,
+    "operations_factor_construction": 747244,
+    "operations_gac_incidence": 156156,
+    "operations_gac_support": 1681566,
+    "operations_join_count": 127152,
+    "operations_join_emit": 3295182,
+    "operations_join_index": 106440,
+    "operations_join_selection": 33391,
+    "operations_ordering": 1760718,
+    "operations_projection": 4611340,
+    "operations_substitution": 151233,
+    "peak_resident_entries": 799702,
+    "peak_table_rows": 1024,
+    "projected_rows": 399380,
+    "projection_source_rows": 399380,
+    "retained_input_rows": 69546
+  },
+  "elapsed_seconds": 2.3167537130011624,
+  "hashlib_verified": false,
+  "initial_boundary": "full",
+  "order": "min_degree",
+  "original": {
+    "constant_node_bits": 2,
+    "factors": 12956,
+    "input_bits": 32,
+    "maximum_scope_bits": 5,
+    "scope_variables_after_fixed_columns_only": 19484,
+    "scope_width_histogram": {
+      "2": 1440,
+      "3": 4973,
+      "4": 2637,
+      "5": 3906
+    },
+    "support_rows": 64406,
+    "target_or_boundary_bits_fixed": 128,
+    "variables": 19612
+  },
+  "outcome": "UNKNOWN",
+  "peak_rss_kib": 88916,
+  "phase_wall_seconds": {
+    "build": 0.18006305099879683,
+    "incomplete_phase": 1.8334463619994494,
+    "r30_comparison": 0.0005492559994308976,
+    "simplify": 0.289677897000729
+  },
+  "protocol_sha256": "bac6af08e581c6b8650932d2dbd1772d2ffca153a2219f72264a91580ece85dc",
+  "r30_suffix_comparison": {
+    "comparison": "Q46 through Q64 word bits only; other fixed bits include intermediate carries and gates.",
+    "fixed_outside_suffix_words_excluding_constant_nodes": 4844,
+    "known_bits_by_step": [
+      {
+        "known_bits": 32,
+        "step": 46
+      },
+      {
+        "known_bits": 32,
+        "step": 47
+      },
+      {
+        "known_bits": 32,
+        "step": 48
+      },
+      {
+        "known_bits": 32,
+        "step": 49
+      },
+      {
+        "known_bits": 32,
+        "step": 50
+      },
+      {
+        "known_bits": 32,
+        "step": 51
+      },
+      {
+        "known_bits": 32,
+        "step": 52
+      },
+      {
+        "known_bits": 32,
+        "step": 53
+      },
+      {
+        "known_bits": 32,
+        "step": 54
+      },
+      {
+        "known_bits": 32,
+        "step": 55
+      },
+      {
+        "known_bits": 32,
+        "step": 56
+      },
+      {
+        "known_bits": 32,
+        "step": 57
+      },
+      {
+        "known_bits": 32,
+        "step": 58
+      },
+      {
+        "known_bits": 32,
+        "step": 59
+      },
+      {
+        "known_bits": 32,
+        "step": 60
+      },
+      {
+        "known_bits": 32,
+        "step": 61
+      },
+      {
+        "known_bits": 32,
+        "step": 62
+      },
+      {
+        "known_bits": 32,
+        "step": 63
+      },
+      {
+        "known_bits": 32,
+        "step": 64
+      }
+    ],
+    "known_word_bits": 608,
+    "r30_prepared_q_words": 19,
+    "r30_suffix_steps_reversed": 15,
+    "total_word_bits": 608
+  },
+  "reconstructed_message": null,
+  "simplified": {
+    "aliased_input_variables": 0,
+    "factors": 8462,
+    "fixed_input_bits": 0,
+    "fixed_network_bits_excluding_constant_nodes": 5452,
+    "maximum_scope_bits": 5,
+    "new_fixed_network_bits_after_initial_domains": 5324,
+    "scope_width_histogram": {
+      "3": 3827,
+      "4": 1912,
+      "5": 2723
+    },
+    "support_rows": 44594,
+    "variables": 13074
+  },
+  "source_messages_provided_to_solver": 0,
+  "status": "STOP_SIZE",
+  "stopped": {
+    "bucket": {
+      "factors": [
+        {
+          "rows": 32,
+          "scope": [
+            11342,
+            11662,
+            11918,
+            12174,
+            12301,
+            12302,
+            12303
+          ]
+        },
+        {
+          "rows": 32,
+          "scope": [
+            11344,
+            11664,
+            11920,
+            12176,
+            12303,
+            12304,
+            12305
+          ]
+        }
+      ],
+      "joined_scope_bits": 13,
+      "stages": [
+        {
+          "combined_bits": 13,
+          "common_bits": 1,
+          "dense_rows": 8192,
+          "emitted_rows": 512,
+          "exact_matching_pairs": 512,
+          "left_rows": 32,
+          "left_scope": [
+            11342,
+            11662,
+            11918,
+            12174,
+            12301,
+            12302,
+            12303
+          ],
+          "right_rows": 32,
+          "right_scope": [
+            11344,
+            11664,
+            11920,
+            12176,
+            12303,
+            12304,
+            12305
+          ]
+        }
+      ],
+      "variable": 12303
+    },
+    "phase": "projection",
+    "resident_entries": 800182,
+    "resident_entry_limit": 800000,
+    "table_row_limit": 131072,
+    "table_rows": 0
+  },
+  "target": "305b4155e4cc7ac4c90ec3dcb3cc66be",
+  "wall_seconds_including_subprocess": 2.3850996420005686
+}

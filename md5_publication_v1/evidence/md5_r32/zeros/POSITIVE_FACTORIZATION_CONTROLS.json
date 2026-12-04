@@ -1,0 +1,1154 @@
+[
+  {
+    "a": 4895797,
+    "b": 2143082019,
+    "y": 2150843425,
+    "root": 2243590598,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 152409409,
+    "b": 2402887319,
+    "y": 3638083248,
+    "root": 3840611545,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1664065241,
+    "b": 2154069249,
+    "y": 3470570029,
+    "root": 11467532,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3885839861,
+    "b": 1359219913,
+    "y": 1542774254,
+    "root": 2967208049,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2476309513,
+    "b": 482017922,
+    "y": 2972930647,
+    "root": 3888808045,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 691866419,
+    "b": 3742986024,
+    "y": 2575376817,
+    "root": 3864439635,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3738356471,
+    "b": 2650307662,
+    "y": 3785196648,
+    "root": 1237157942,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 565749319,
+    "b": 2801913761,
+    "y": 1712320972,
+    "root": 233882365,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3945730203,
+    "b": 1615686009,
+    "y": 3025956552,
+    "root": 1296123741,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1987658865,
+    "b": 4019230719,
+    "y": 4186405324,
+    "root": 2020127005,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1950058323,
+    "b": 1023443441,
+    "y": 3766887870,
+    "root": 619078751,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2531348263,
+    "b": 1581521071,
+    "y": 1997611504,
+    "root": 1181853015,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1573706423,
+    "b": 3160641685,
+    "y": 3603498965,
+    "root": 3042181824,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1952673651,
+    "b": 3905875711,
+    "y": 248023409,
+    "root": 3218611014,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 700765795,
+    "b": 3628355429,
+    "y": 2636037061,
+    "root": 3028541472,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 298545627,
+    "b": 4060114980,
+    "y": 1097721187,
+    "root": 1243505005,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3050018205,
+    "b": 1363925964,
+    "y": 1459671504,
+    "root": 51138772,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1718101975,
+    "b": 1589408461,
+    "y": 2466938383,
+    "root": 3195100814,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2529142591,
+    "b": 1119787204,
+    "y": 2789004699,
+    "root": 2805488745,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3790141591,
+    "b": 887740529,
+    "y": 1684145952,
+    "root": 1891362217,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 833612175,
+    "b": 1798191430,
+    "y": 243426360,
+    "root": 3419568366,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 4066943333,
+    "b": 2952490733,
+    "y": 3516969184,
+    "root": 1532202103,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1833743783,
+    "b": 3157727247,
+    "y": 3991889015,
+    "root": 900246872,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2312560133,
+    "b": 3628150181,
+    "y": 1419417254,
+    "root": 2675332045,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2589694531,
+    "b": 4288110452,
+    "y": 2386723686,
+    "root": 4145801766,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3134957351,
+    "b": 2674199312,
+    "y": 4279462927,
+    "root": 673570409,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 216126411,
+    "b": 4267180451,
+    "y": 428919710,
+    "root": 905772177,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1094019057,
+    "b": 3351895665,
+    "y": 1924491092,
+    "root": 4259574291,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 777222343,
+    "b": 4270016389,
+    "y": 1059692492,
+    "root": 1175561345,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3820715787,
+    "b": 1271861219,
+    "y": 4266456864,
+    "root": 3470245847,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3420693615,
+    "b": 1514951059,
+    "y": 4002035735,
+    "root": 1425386428,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3131347185,
+    "b": 585668179,
+    "y": 344417024,
+    "root": 3458496381,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2726229783,
+    "b": 3470875337,
+    "y": 2881409566,
+    "root": 1880770675,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2823613159,
+    "b": 492983306,
+    "y": 1091829391,
+    "root": 3017858483,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1650536839,
+    "b": 4014922363,
+    "y": 3613437128,
+    "root": 3548914315,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 239060675,
+    "b": 4169337913,
+    "y": 945120760,
+    "root": 2435680597,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2068873063,
+    "b": 3275571027,
+    "y": 3393745565,
+    "root": 1845044774,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1350533321,
+    "b": 275537516,
+    "y": 1972700585,
+    "root": 2856222933,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 827810693,
+    "b": 2157099418,
+    "y": 1249003633,
+    "root": 770134443,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2310023213,
+    "b": 771752837,
+    "y": 3484917687,
+    "root": 510118458,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 905143935,
+    "b": 1079040844,
+    "y": 952210696,
+    "root": 1316388932,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1661649111,
+    "b": 1656960151,
+    "y": 3837576052,
+    "root": 3167556459,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1338610909,
+    "b": 556165013,
+    "y": 3423290371,
+    "root": 4110960710,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2661265741,
+    "b": 148726492,
+    "y": 3913792338,
+    "root": 3312590670,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3277664421,
+    "b": 2453973386,
+    "y": 3511038407,
+    "root": 2157776313,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 4016658291,
+    "b": 3476767260,
+    "y": 1700784407,
+    "root": 26591321,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3159897889,
+    "b": 3235311398,
+    "y": 3410349994,
+    "root": 897680388,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2662082577,
+    "b": 1850566260,
+    "y": 2502666492,
+    "root": 1648288264,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3827766807,
+    "b": 4054202674,
+    "y": 1088048850,
+    "root": 1920973664,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 346778017,
+    "b": 3532554012,
+    "y": 1361721668,
+    "root": 3362953512,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3633886797,
+    "b": 730105999,
+    "y": 2390480871,
+    "root": 1681483960,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3850815049,
+    "b": 1325351808,
+    "y": 997097464,
+    "root": 4289394872,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2103598169,
+    "b": 2662128801,
+    "y": 2158079927,
+    "root": 2517815558,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1661609859,
+    "b": 2341898055,
+    "y": 1391389230,
+    "root": 114496973,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 4269226501,
+    "b": 1643323446,
+    "y": 1597871965,
+    "root": 2110994491,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3350962187,
+    "b": 2481995844,
+    "y": 1352883685,
+    "root": 2157684867,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 179937003,
+    "b": 3796473049,
+    "y": 88996846,
+    "root": 2220134911,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2005097655,
+    "b": 2296240826,
+    "y": 2007343455,
+    "root": 3430962051,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2412230001,
+    "b": 3681154090,
+    "y": 792018687,
+    "root": 891840933,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1581655737,
+    "b": 4101200084,
+    "y": 3291927111,
+    "root": 2060880779,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 148741747,
+    "b": 783368202,
+    "y": 2117939230,
+    "root": 1773704860,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3063489917,
+    "b": 1462236512,
+    "y": 2899907481,
+    "root": 1384466541,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3877473291,
+    "b": 1299229155,
+    "y": 910472314,
+    "root": 574588709,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 4009487125,
+    "b": 3555726108,
+    "y": 3161444936,
+    "root": 2241240444,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2075411931,
+    "b": 1374302395,
+    "y": 2106735539,
+    "root": 1500782184,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 353734389,
+    "b": 514106532,
+    "y": 3556384133,
+    "root": 2729342653,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1232240717,
+    "b": 3367069420,
+    "y": 3820723537,
+    "root": 4065516153,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3259273799,
+    "b": 417900875,
+    "y": 1532772853,
+    "root": 695794950,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2703081675,
+    "b": 3303806111,
+    "y": 3010740937,
+    "root": 3843807038,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3682026847,
+    "b": 231948739,
+    "y": 2906453868,
+    "root": 4112554487,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2250954487,
+    "b": 881942510,
+    "y": 4090065153,
+    "root": 4034020293,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 931908487,
+    "b": 2662476857,
+    "y": 4234441159,
+    "root": 3289152898,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1367373383,
+    "b": 666704835,
+    "y": 2616561686,
+    "root": 3718577045,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1442258205,
+    "b": 1176476888,
+    "y": 3438652119,
+    "root": 1264605387,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 155802879,
+    "b": 2813161746,
+    "y": 2171429427,
+    "root": 4250210783,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1390534879,
+    "b": 3290475227,
+    "y": 3143231139,
+    "root": 1889162552,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3046112383,
+    "b": 4187668124,
+    "y": 2707446707,
+    "root": 2176217961,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 488694233,
+    "b": 1180171665,
+    "y": 4210653561,
+    "root": 746488360,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2620388247,
+    "b": 2312274219,
+    "y": 3426048762,
+    "root": 4140446345,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1942208295,
+    "b": 1024311688,
+    "y": 801121160,
+    "root": 649580032,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3920597277,
+    "b": 1972905397,
+    "y": 2798306176,
+    "root": 3372310023,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1350214835,
+    "b": 167755168,
+    "y": 3734334010,
+    "root": 3911201278,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 565995129,
+    "b": 796225351,
+    "y": 3606036212,
+    "root": 1611806165,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 607659171,
+    "b": 3919551162,
+    "y": 3876739188,
+    "root": 25840894,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2228091769,
+    "b": 1616015939,
+    "y": 365106109,
+    "root": 3119043786,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1686245467,
+    "b": 2831545737,
+    "y": 929908434,
+    "root": 3538966059,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 184687,
+    "b": 213326312,
+    "y": 2381818070,
+    "root": 1411427570,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2093206719,
+    "b": 3668022714,
+    "y": 1650344509,
+    "root": 195878205,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2171991513,
+    "b": 979943836,
+    "y": 1258687277,
+    "root": 809567865,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1069567167,
+    "b": 3317284620,
+    "y": 121731935,
+    "root": 1663676781,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1518637297,
+    "b": 2831024135,
+    "y": 2498090155,
+    "root": 113417956,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3440261035,
+    "b": 2144823508,
+    "y": 3640160913,
+    "root": 789920823,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1716487767,
+    "b": 2730508227,
+    "y": 1966130527,
+    "root": 2828455364,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1684402523,
+    "b": 1432467354,
+    "y": 1563518022,
+    "root": 3445823940,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2198970829,
+    "b": 1492737996,
+    "y": 1637954637,
+    "root": 2142820741,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2188718847,
+    "b": 3561476074,
+    "y": 985997715,
+    "root": 519045975,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2191383667,
+    "b": 1093530614,
+    "y": 1725376020,
+    "root": 219696106,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 334187973,
+    "b": 2789215367,
+    "y": 3878229560,
+    "root": 152655613,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 29747113,
+    "b": 948462968,
+    "y": 2344960559,
+    "root": 2025315679,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1000924577,
+    "b": 487043087,
+    "y": 3041825558,
+    "root": 638826407,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3036221421,
+    "b": 118411833,
+    "y": 2868418716,
+    "root": 60507535,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1203252615,
+    "b": 3798237547,
+    "y": 2714828555,
+    "root": 3204185440,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 4270773913,
+    "b": 184501611,
+    "y": 1392095081,
+    "root": 49790638,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 420336795,
+    "b": 933710321,
+    "y": 191015869,
+    "root": 2892903460,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 161631325,
+    "b": 3786093981,
+    "y": 3504333423,
+    "root": 666690298,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1352381571,
+    "b": 2080740286,
+    "y": 721746151,
+    "root": 1212827619,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 4279711465,
+    "b": 2171072754,
+    "y": 864585744,
+    "root": 999139182,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 211643785,
+    "b": 2190809035,
+    "y": 4042861332,
+    "root": 1113049025,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1843220279,
+    "b": 3105766389,
+    "y": 2260198289,
+    "root": 1728105284,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1400934605,
+    "b": 1548833099,
+    "y": 2451001369,
+    "root": 2586116614,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3780331749,
+    "b": 261938009,
+    "y": 3898702876,
+    "root": 2547085447,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 4146762639,
+    "b": 8778679,
+    "y": 3589780031,
+    "root": 1850373368,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2058571293,
+    "b": 495359304,
+    "y": 3287026686,
+    "root": 3446516654,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 240736403,
+    "b": 1963351848,
+    "y": 4048241465,
+    "root": 2008279883,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3772322249,
+    "b": 1632062161,
+    "y": 2820755359,
+    "root": 2066748766,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1294399297,
+    "b": 4099497182,
+    "y": 2231430464,
+    "root": 3247442402,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 1938102527,
+    "b": 774806793,
+    "y": 3046619312,
+    "root": 1516868953,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3051980025,
+    "b": 297105130,
+    "y": 2145221950,
+    "root": 95867380,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2806765435,
+    "b": 2571170191,
+    "y": 4212767900,
+    "root": 1040620823,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 465579353,
+    "b": 3256166913,
+    "y": 859116281,
+    "root": 3335174584,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2988206543,
+    "b": 1308593720,
+    "y": 3749702319,
+    "root": 76649689,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 4225290199,
+    "b": 1724424222,
+    "y": 4073082042,
+    "root": 1326732484,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2771651207,
+    "b": 4029259244,
+    "y": 340973573,
+    "root": 3797327455,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 3716692357,
+    "b": 1411759661,
+    "y": 489114789,
+    "root": 1029612056,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2375489215,
+    "b": 3520928897,
+    "y": 1256003980,
+    "root": 1656035509,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 2599608855,
+    "b": 3863739808,
+    "y": 496902076,
+    "root": 2408778820,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 317359867,
+    "b": 26360877,
+    "y": 2702619569,
+    "root": 3974373196,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  },
+  {
+    "a": 988136097,
+    "b": 1610713085,
+    "y": 4273950090,
+    "root": 2196211565,
+    "residual": 0,
+    "candidates_enumerated": 0,
+    "method": "inverse of known odd affine coefficient"
+  }
+]

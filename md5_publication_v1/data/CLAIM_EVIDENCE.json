@@ -1,0 +1,1984 @@
+{
+  "artifact_root": ".",
+  "benchmark_rerun": false,
+  "claims": [
+    {
+      "id": "r30.C1.cut43.timing_summary",
+      "scope_limits": [
+        "Within-target repetitions are not new targets.",
+        "Observed range is not a confidence interval."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_0_L3_n24, cut=43"
+        }
+      ],
+      "transform": "Median, minimum and maximum of all five total_seconds values; no observation discarded.",
+      "unit": "seconds",
+      "value": {
+        "maximum": 0.9341184229999726,
+        "median": 0.9084679160000633,
+        "minimum": 0.8960314509999989,
+        "repeats": 5
+      }
+    },
+    {
+      "id": "r30.C1.cut61.timing_summary",
+      "scope_limits": [
+        "Within-target repetitions are not new targets.",
+        "Observed range is not a confidence interval."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_0_L3_n24, cut=61"
+        }
+      ],
+      "transform": "Median, minimum and maximum of all five total_seconds values; no observation discarded.",
+      "unit": "seconds",
+      "value": {
+        "maximum": 1.3441444590000629,
+        "median": 1.25680045099989,
+        "minimum": 1.2428693440001553,
+        "repeats": 5
+      }
+    },
+    {
+      "id": "r30.C1.cut64.timing_summary",
+      "scope_limits": [
+        "Within-target repetitions are not new targets.",
+        "Observed range is not a confidence interval."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_0_L3_n24, cut=64"
+        }
+      ],
+      "transform": "Median, minimum and maximum of all five total_seconds values; no observation discarded.",
+      "unit": "seconds",
+      "value": {
+        "maximum": 1.4076053539999975,
+        "median": 1.3890330829999584,
+        "minimum": 1.360696057000041,
+        "repeats": 5
+      }
+    },
+    {
+      "id": "r30.C1.ratio61",
+      "scope_limits": [
+        "Comparison is within the archived scalar C implementation, not against Hashcat or optimized SIMD/GPU code."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_0_L3_n24, cut in {43,61}"
+        }
+      ],
+      "transform": "median(total_seconds for comparator) / median(total_seconds for cut43)",
+      "unit": "ratio",
+      "value": 1.3834285491704723
+    },
+    {
+      "id": "r30.C1.ratio64",
+      "scope_limits": [
+        "Comparison is within the archived scalar C implementation, not against Hashcat or optimized SIMD/GPU code."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_0_L3_n24, cut in {43,64}"
+        }
+      ],
+      "transform": "median(total_seconds for comparator) / median(total_seconds for cut43)",
+      "unit": "ratio",
+      "value": 1.5289841925467202
+    },
+    {
+      "id": "r30.C2.cut43.timing_summary",
+      "scope_limits": [
+        "Within-target repetitions are not new targets.",
+        "Observed range is not a confidence interval."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_1_L3_n24, cut=43"
+        }
+      ],
+      "transform": "Median, minimum and maximum of all five total_seconds values; no observation discarded.",
+      "unit": "seconds",
+      "value": {
+        "maximum": 0.99699134399998,
+        "median": 0.8997268489999897,
+        "minimum": 0.883850245000076,
+        "repeats": 5
+      }
+    },
+    {
+      "id": "r30.C2.cut61.timing_summary",
+      "scope_limits": [
+        "Within-target repetitions are not new targets.",
+        "Observed range is not a confidence interval."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_1_L3_n24, cut=61"
+        }
+      ],
+      "transform": "Median, minimum and maximum of all five total_seconds values; no observation discarded.",
+      "unit": "seconds",
+      "value": {
+        "maximum": 1.3258254259999376,
+        "median": 1.291356543999882,
+        "minimum": 1.2402277440000944,
+        "repeats": 5
+      }
+    },
+    {
+      "id": "r30.C2.cut64.timing_summary",
+      "scope_limits": [
+        "Within-target repetitions are not new targets.",
+        "Observed range is not a confidence interval."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_1_L3_n24, cut=64"
+        }
+      ],
+      "transform": "Median, minimum and maximum of all five total_seconds values; no observation discarded.",
+      "unit": "seconds",
+      "value": {
+        "maximum": 1.5027119230001063,
+        "median": 1.3907746489999226,
+        "minimum": 1.3597817739998845,
+        "repeats": 5
+      }
+    },
+    {
+      "id": "r30.C2.ratio61",
+      "scope_limits": [
+        "Comparison is within the archived scalar C implementation, not against Hashcat or optimized SIMD/GPU code."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_1_L3_n24, cut in {43,61}"
+        }
+      ],
+      "transform": "median(total_seconds for comparator) / median(total_seconds for cut43)",
+      "unit": "ratio",
+      "value": 1.4352762123695353
+    },
+    {
+      "id": "r30.C2.ratio64",
+      "scope_limits": [
+        "Comparison is within the archived scalar C implementation, not against Hashcat or optimized SIMD/GPU code."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_1_L3_n24, cut in {43,64}"
+        }
+      ],
+      "transform": "median(total_seconds for comparator) / median(total_seconds for cut43)",
+      "unit": "ratio",
+      "value": 1.5457743097760315
+    },
+    {
+      "id": "r30.C3.cut43.timing_summary",
+      "scope_limits": [
+        "Within-target repetitions are not new targets.",
+        "Observed range is not a confidence interval."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_2_L3_n24, cut=43"
+        }
+      ],
+      "transform": "Median, minimum and maximum of all five total_seconds values; no observation discarded.",
+      "unit": "seconds",
+      "value": {
+        "maximum": 0.9722310869999546,
+        "median": 0.9260838630000308,
+        "minimum": 0.8901287810001577,
+        "repeats": 5
+      }
+    },
+    {
+      "id": "r30.C3.cut61.timing_summary",
+      "scope_limits": [
+        "Within-target repetitions are not new targets.",
+        "Observed range is not a confidence interval."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_2_L3_n24, cut=61"
+        }
+      ],
+      "transform": "Median, minimum and maximum of all five total_seconds values; no observation discarded.",
+      "unit": "seconds",
+      "value": {
+        "maximum": 1.3191964570000891,
+        "median": 1.268193144999941,
+        "minimum": 1.2388670149998688,
+        "repeats": 5
+      }
+    },
+    {
+      "id": "r30.C3.cut64.timing_summary",
+      "scope_limits": [
+        "Within-target repetitions are not new targets.",
+        "Observed range is not a confidence interval."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_2_L3_n24, cut=64"
+        }
+      ],
+      "transform": "Median, minimum and maximum of all five total_seconds values; no observation discarded.",
+      "unit": "seconds",
+      "value": {
+        "maximum": 1.4402453229999992,
+        "median": 1.4179093729999295,
+        "minimum": 1.3741977500001212,
+        "repeats": 5
+      }
+    },
+    {
+      "id": "r30.C3.ratio61",
+      "scope_limits": [
+        "Comparison is within the archived scalar C implementation, not against Hashcat or optimized SIMD/GPU code."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_2_L3_n24, cut in {43,61}"
+        }
+      ],
+      "transform": "median(total_seconds for comparator) / median(total_seconds for cut43)",
+      "unit": "ratio",
+      "value": 1.3694150126875702
+    },
+    {
+      "id": "r30.C3.ratio64",
+      "scope_limits": [
+        "Comparison is within the archived scalar C implementation, not against Hashcat or optimized SIMD/GPU code."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_2_L3_n24, cut in {43,64}"
+        }
+      ],
+      "transform": "median(total_seconds for comparator) / median(total_seconds for cut43)",
+      "unit": "ratio",
+      "value": 1.5310809632365685
+    },
+    {
+      "id": "r30.C4.cut43.timing_summary",
+      "scope_limits": [
+        "Within-target repetitions are not new targets.",
+        "Observed range is not a confidence interval."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_3_L4_n24, cut=43"
+        }
+      ],
+      "transform": "Median, minimum and maximum of all five total_seconds values; no observation discarded.",
+      "unit": "seconds",
+      "value": {
+        "maximum": 0.8913198160000775,
+        "median": 0.8844848530000036,
+        "minimum": 0.8603709980000076,
+        "repeats": 5
+      }
+    },
+    {
+      "id": "r30.C4.cut61.timing_summary",
+      "scope_limits": [
+        "Within-target repetitions are not new targets.",
+        "Observed range is not a confidence interval."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_3_L4_n24, cut=61"
+        }
+      ],
+      "transform": "Median, minimum and maximum of all five total_seconds values; no observation discarded.",
+      "unit": "seconds",
+      "value": {
+        "maximum": 1.305417158000182,
+        "median": 1.290549480999971,
+        "minimum": 1.26478065099991,
+        "repeats": 5
+      }
+    },
+    {
+      "id": "r30.C4.cut64.timing_summary",
+      "scope_limits": [
+        "Within-target repetitions are not new targets.",
+        "Observed range is not a confidence interval."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_3_L4_n24, cut=64"
+        }
+      ],
+      "transform": "Median, minimum and maximum of all five total_seconds values; no observation discarded.",
+      "unit": "seconds",
+      "value": {
+        "maximum": 1.4647713199999544,
+        "median": 1.4310543500000676,
+        "minimum": 1.3970004820000668,
+        "repeats": 5
+      }
+    },
+    {
+      "id": "r30.C4.ratio61",
+      "scope_limits": [
+        "Comparison is within the archived scalar C implementation, not against Hashcat or optimized SIMD/GPU code."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_3_L4_n24, cut in {43,61}"
+        }
+      ],
+      "transform": "median(total_seconds for comparator) / median(total_seconds for cut43)",
+      "unit": "ratio",
+      "value": 1.4590973227214392
+    },
+    {
+      "id": "r30.C4.ratio64",
+      "scope_limits": [
+        "Comparison is within the archived scalar C implementation, not against Hashcat or optimized SIMD/GPU code."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_3_L4_n24, cut in {43,64}"
+        }
+      ],
+      "transform": "median(total_seconds for comparator) / median(total_seconds for cut43)",
+      "unit": "ratio",
+      "value": 1.6179523540128526
+    },
+    {
+      "id": "r30.C5.cut43.timing_summary",
+      "scope_limits": [
+        "Within-target repetitions are not new targets.",
+        "Observed range is not a confidence interval."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_4_L4_n24, cut=43"
+        }
+      ],
+      "transform": "Median, minimum and maximum of all five total_seconds values; no observation discarded.",
+      "unit": "seconds",
+      "value": {
+        "maximum": 0.9848752850000437,
+        "median": 0.9098139969999011,
+        "minimum": 0.8906044479999764,
+        "repeats": 5
+      }
+    },
+    {
+      "id": "r30.C5.cut61.timing_summary",
+      "scope_limits": [
+        "Within-target repetitions are not new targets.",
+        "Observed range is not a confidence interval."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_4_L4_n24, cut=61"
+        }
+      ],
+      "transform": "Median, minimum and maximum of all five total_seconds values; no observation discarded.",
+      "unit": "seconds",
+      "value": {
+        "maximum": 1.3318918330000997,
+        "median": 1.2839977539999836,
+        "minimum": 1.2739386880000438,
+        "repeats": 5
+      }
+    },
+    {
+      "id": "r30.C5.cut64.timing_summary",
+      "scope_limits": [
+        "Within-target repetitions are not new targets.",
+        "Observed range is not a confidence interval."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_4_L4_n24, cut=64"
+        }
+      ],
+      "transform": "Median, minimum and maximum of all five total_seconds values; no observation discarded.",
+      "unit": "seconds",
+      "value": {
+        "maximum": 1.4761718340000698,
+        "median": 1.4122885199999473,
+        "minimum": 1.3933388749999267,
+        "repeats": 5
+      }
+    },
+    {
+      "id": "r30.C5.ratio61",
+      "scope_limits": [
+        "Comparison is within the archived scalar C implementation, not against Hashcat or optimized SIMD/GPU code."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_4_L4_n24, cut in {43,61}"
+        }
+      ],
+      "transform": "median(total_seconds for comparator) / median(total_seconds for cut43)",
+      "unit": "ratio",
+      "value": 1.4112750059176362
+    },
+    {
+      "id": "r30.C5.ratio64",
+      "scope_limits": [
+        "Comparison is within the archived scalar C implementation, not against Hashcat or optimized SIMD/GPU code."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_4_L4_n24, cut in {43,64}"
+        }
+      ],
+      "transform": "median(total_seconds for comparator) / median(total_seconds for cut43)",
+      "unit": "ratio",
+      "value": 1.5522826914698487
+    },
+    {
+      "id": "r30.C6.cut43.timing_summary",
+      "scope_limits": [
+        "Within-target repetitions are not new targets.",
+        "Observed range is not a confidence interval."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_5_L4_n24, cut=43"
+        }
+      ],
+      "transform": "Median, minimum and maximum of all five total_seconds values; no observation discarded.",
+      "unit": "seconds",
+      "value": {
+        "maximum": 0.9061859529999765,
+        "median": 0.8900018079998517,
+        "minimum": 0.8845480470001803,
+        "repeats": 5
+      }
+    },
+    {
+      "id": "r30.C6.cut61.timing_summary",
+      "scope_limits": [
+        "Within-target repetitions are not new targets.",
+        "Observed range is not a confidence interval."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_5_L4_n24, cut=61"
+        }
+      ],
+      "transform": "Median, minimum and maximum of all five total_seconds values; no observation discarded.",
+      "unit": "seconds",
+      "value": {
+        "maximum": 1.3005259880001176,
+        "median": 1.2757001420000051,
+        "minimum": 1.2641789990000234,
+        "repeats": 5
+      }
+    },
+    {
+      "id": "r30.C6.cut64.timing_summary",
+      "scope_limits": [
+        "Within-target repetitions are not new targets.",
+        "Observed range is not a confidence interval."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_5_L4_n24, cut=64"
+        }
+      ],
+      "transform": "Median, minimum and maximum of all five total_seconds values; no observation discarded.",
+      "unit": "seconds",
+      "value": {
+        "maximum": 1.4198673289999988,
+        "median": 1.4051421880001271,
+        "minimum": 1.3791430559999753,
+        "repeats": 5
+      }
+    },
+    {
+      "id": "r30.C6.ratio61",
+      "scope_limits": [
+        "Comparison is within the archived scalar C implementation, not against Hashcat or optimized SIMD/GPU code."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_5_L4_n24, cut in {43,61}"
+        }
+      ],
+      "transform": "median(total_seconds for comparator) / median(total_seconds for cut43)",
+      "unit": "ratio",
+      "value": 1.433368034236867
+    },
+    {
+      "id": "r30.C6.ratio64",
+      "scope_limits": [
+        "Comparison is within the archived scalar C implementation, not against Hashcat or optimized SIMD/GPU code."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "id=confirmation_5_L4_n24, cut in {43,64}"
+        }
+      ],
+      "transform": "median(total_seconds for comparator) / median(total_seconds for cut43)",
+      "unit": "ratio",
+      "value": 1.5788082399045658
+    },
+    {
+      "id": "r30.confirmation_design_and_range",
+      "scope_limits": [
+        "No confidence interval or population-level estimate is inferred from the six targets."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/confirmation_raw.jsonl",
+          "selector": "all records"
+        },
+        {
+          "file": "evidence/md5_r30/results/pilot_raw.jsonl",
+          "selector": "all records"
+        }
+      ],
+      "transform": "Count distinct target identifiers separately from runs; compute the range and median across six per-target ratios of medians.",
+      "unit": "mixed",
+      "value": {
+        "all_selected_time_ranges_below_cut61_ranges": true,
+        "confirmation_repeats_per_method_and_target": 5,
+        "confirmation_runs": 90,
+        "confirmation_targets": 6,
+        "domain_per_confirmation_run": 16777216,
+        "pilot_runs": 54,
+        "pilot_targets": 3,
+        "ratio61_max": 1.4590973227214392,
+        "ratio61_median_across_targets": 1.4223215200772517,
+        "ratio61_min": 1.3694150126875702,
+        "selected_cut": 43
+      }
+    },
+    {
+      "id": "r30.full32.cut43",
+      "scope_limits": [
+        "One target, one run per method, fixed order 43 then 61.",
+        "Worker elapsed-time sums are not measured CPU time."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/full32_results.json",
+          "selector": "cut=43; parts[]"
+        }
+      ],
+      "transform": "Check contiguous coverage and sum every count over 16 shards. Wall time is a recorded top-level observation; sum_worker_total_seconds is the sum of shard elapsed times.",
+      "unit": "mixed",
+      "value": {
+        "candidate_backward_word_ops": 25769803776,
+        "cpus": "0,1,2,3",
+        "cut": 43,
+        "forward_step_calls": 184683593856,
+        "full_checks": 2,
+        "matches": 1,
+        "preimages": "2219610779",
+        "shards": 16,
+        "stage_survivors": 2,
+        "sum_worker_total_seconds": 235.7282089059986,
+        "target_suffix_reverse_steps": 240,
+        "visited": 4294967296,
+        "wall_seconds_including_process_pool": 59.799700005999966,
+        "workers": 4
+      }
+    },
+    {
+      "id": "r30.full32.cut61",
+      "scope_limits": [
+        "One target, one run per method, fixed order 43 then 61.",
+        "Worker elapsed-time sums are not measured CPU time."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/full32_results.json",
+          "selector": "cut=61; parts[]"
+        }
+      ],
+      "transform": "Check contiguous coverage and sum every count over 16 shards. Wall time is a recorded top-level observation; sum_worker_total_seconds is the sum of shard elapsed times.",
+      "unit": "mixed",
+      "value": {
+        "candidate_backward_word_ops": 0,
+        "cpus": "0,1,2,3",
+        "cut": 61,
+        "forward_step_calls": 261993005376,
+        "full_checks": 5,
+        "matches": 1,
+        "preimages": "2219610779",
+        "shards": 16,
+        "stage_survivors": 5,
+        "sum_worker_total_seconds": 333.1761263530002,
+        "target_suffix_reverse_steps": 0,
+        "visited": 4294967296,
+        "wall_seconds_including_process_pool": 83.90213989099993,
+        "workers": 4
+      }
+    },
+    {
+      "id": "r30.full32.single_run_ratio",
+      "scope_limits": [
+        "Coverage validation and descriptive timing only; not repeated performance evidence."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r30/results/full32_results.json",
+          "selector": "cut in {43,61}"
+        }
+      ],
+      "transform": "Recorded wall_seconds_including_process_pool for cut61 divided by cut43.",
+      "unit": "ratio",
+      "value": 1.403052856161179
+    },
+    {
+      "id": "r33.pilot-1",
+      "scope_limits": [
+        "Each configuration was run once.",
+        "Affine and baseline variants stop at different contraction prefixes.",
+        "Work units and accounted entries are neither CPU instructions nor exact allocated bytes."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r33/engine/receipts/pilot-1.json",
+          "selector": "whole receipt"
+        }
+      ],
+      "transform": "Committed pivots = simplified.variables - charged_counters.current_active_variables. RSS MiB = peak_rss_kib/1024. Entries saved = witness_affine_rows_replaced - 2*witness_affine_tables. Uncompressed equivalent = current_reconstruction_rows + entries saved. Other fields are direct receipt fields.",
+      "unit": "mixed",
+      "value": {
+        "affine_witnesses_committed": 0,
+        "case": "pilot-1",
+        "charged_work_units": 12344753,
+        "committed_pivots": 6821,
+        "completed_projection_operations": 6821,
+        "fixed_input_bits": 0,
+        "fixed_network_bits": 5440,
+        "inner_seconds": 2.4670795339989127,
+        "join_rows_emitted": 395076,
+        "joins_completed": 6523,
+        "mode": "table",
+        "outcome": "UNKNOWN",
+        "peak_accounted_entries": 799772,
+        "peak_rss_mib": 86.70703125,
+        "peak_table_rows": 1024,
+        "preimages_found": 0,
+        "process_seconds": 2.5732558479994623,
+        "status": "STOP_SIZE",
+        "suffix_word_bits_already_known": 608,
+        "target_hex": "c4b2c7df64eb3aafe9453bb4cec10f84",
+        "target_number": 1,
+        "trace_accounted_entries": 399554,
+        "trace_entries_saved_at_same_prefix": 0,
+        "trace_uncompressed_equivalent_at_same_prefix": 399554,
+        "witness_rows_replaced": 0
+      }
+    },
+    {
+      "id": "r33.pilot-2",
+      "scope_limits": [
+        "Each configuration was run once.",
+        "Affine and baseline variants stop at different contraction prefixes.",
+        "Work units and accounted entries are neither CPU instructions nor exact allocated bytes."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r33/engine/receipts/pilot-2.json",
+          "selector": "whole receipt"
+        }
+      ],
+      "transform": "Committed pivots = simplified.variables - charged_counters.current_active_variables. RSS MiB = peak_rss_kib/1024. Entries saved = witness_affine_rows_replaced - 2*witness_affine_tables. Uncompressed equivalent = current_reconstruction_rows + entries saved. Other fields are direct receipt fields.",
+      "unit": "mixed",
+      "value": {
+        "affine_witnesses_committed": 0,
+        "case": "pilot-2",
+        "charged_work_units": 12944846,
+        "committed_pivots": 6822,
+        "completed_projection_operations": 6822,
+        "fixed_input_bits": 0,
+        "fixed_network_bits": 5452,
+        "inner_seconds": 2.3167537130011624,
+        "join_rows_emitted": 395178,
+        "joins_completed": 6516,
+        "mode": "table",
+        "outcome": "UNKNOWN",
+        "peak_accounted_entries": 799702,
+        "peak_rss_mib": 86.83203125,
+        "peak_table_rows": 1024,
+        "preimages_found": 0,
+        "process_seconds": 2.3850996420005686,
+        "status": "STOP_SIZE",
+        "suffix_word_bits_already_known": 608,
+        "target_hex": "305b4155e4cc7ac4c90ec3dcb3cc66be",
+        "target_number": 2,
+        "trace_accounted_entries": 399380,
+        "trace_entries_saved_at_same_prefix": 0,
+        "trace_uncompressed_equivalent_at_same_prefix": 399380,
+        "witness_rows_replaced": 0
+      }
+    },
+    {
+      "id": "r33.affine-1",
+      "scope_limits": [
+        "Each configuration was run once.",
+        "Affine and baseline variants stop at different contraction prefixes.",
+        "Work units and accounted entries are neither CPU instructions nor exact allocated bytes."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r33/engine/receipts/affine-1.json",
+          "selector": "whole receipt"
+        }
+      ],
+      "transform": "Committed pivots = simplified.variables - charged_counters.current_active_variables. RSS MiB = peak_rss_kib/1024. Entries saved = witness_affine_rows_replaced - 2*witness_affine_tables. Uncompressed equivalent = current_reconstruction_rows + entries saved. Other fields are direct receipt fields.",
+      "unit": "mixed",
+      "value": {
+        "affine_witnesses_committed": 4127,
+        "case": "affine-1",
+        "charged_work_units": 27999989,
+        "committed_pivots": 6727,
+        "completed_projection_operations": 6728,
+        "fixed_input_bits": 0,
+        "fixed_network_bits": 5440,
+        "inner_seconds": 2.76265955999952,
+        "join_rows_emitted": 349956,
+        "joins_completed": 6432,
+        "mode": "affine_witness",
+        "outcome": "UNKNOWN",
+        "peak_accounted_entries": 609556,
+        "peak_rss_mib": 74.1484375,
+        "peak_table_rows": 1024,
+        "preimages_found": 0,
+        "process_seconds": 2.8279180800000177,
+        "status": "STOP_OPS",
+        "suffix_word_bits_already_known": 608,
+        "target_hex": "c4b2c7df64eb3aafe9453bb4cec10f84",
+        "target_number": 1,
+        "trace_accounted_entries": 248178,
+        "trace_entries_saved_at_same_prefix": 105552,
+        "trace_uncompressed_equivalent_at_same_prefix": 353730,
+        "witness_rows_replaced": 113806
+      }
+    },
+    {
+      "id": "r33.affine-2",
+      "scope_limits": [
+        "Each configuration was run once.",
+        "Affine and baseline variants stop at different contraction prefixes.",
+        "Work units and accounted entries are neither CPU instructions nor exact allocated bytes."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r33/engine/receipts/affine-2.json",
+          "selector": "whole receipt"
+        }
+      ],
+      "transform": "Committed pivots = simplified.variables - charged_counters.current_active_variables. RSS MiB = peak_rss_kib/1024. Entries saved = witness_affine_rows_replaced - 2*witness_affine_tables. Uncompressed equivalent = current_reconstruction_rows + entries saved. Other fields are direct receipt fields.",
+      "unit": "mixed",
+      "value": {
+        "affine_witnesses_committed": 4116,
+        "case": "affine-2",
+        "charged_work_units": 27999998,
+        "committed_pivots": 6719,
+        "completed_projection_operations": 6720,
+        "fixed_input_bits": 0,
+        "fixed_network_bits": 5452,
+        "inner_seconds": 2.6959491850011545,
+        "join_rows_emitted": 345194,
+        "joins_completed": 6415,
+        "mode": "affine_witness",
+        "outcome": "UNKNOWN",
+        "peak_accounted_entries": 606478,
+        "peak_rss_mib": 73.765625,
+        "peak_table_rows": 1024,
+        "preimages_found": 0,
+        "process_seconds": 2.7707745659990906,
+        "status": "STOP_OPS",
+        "suffix_word_bits_already_known": 608,
+        "target_hex": "305b4155e4cc7ac4c90ec3dcb3cc66be",
+        "target_number": 2,
+        "trace_accounted_entries": 248212,
+        "trace_entries_saved_at_same_prefix": 100480,
+        "trace_uncompressed_equivalent_at_same_prefix": 348692,
+        "witness_rows_replaced": 108712
+      }
+    },
+    {
+      "id": "r33.protocol_limits",
+      "scope_limits": [],
+      "sources": [
+        {
+          "file": "evidence/md5_r33/engine/PROTOCOL.json",
+          "selector": "pilot.limits"
+        }
+      ],
+      "transform": "Direct transcription.",
+      "unit": "mixed",
+      "value": {
+        "address_space_bytes_per_configuration": 536870912,
+        "hard_subprocess_seconds_per_configuration": 20,
+        "internal_seconds_per_configuration": 15,
+        "max_accounted_resident_support_entries": 800000,
+        "max_charged_work_units": 28000000,
+        "max_rows_per_relation": 131072
+      }
+    },
+    {
+      "id": "r33.initial_graph",
+      "scope_limits": [],
+      "sources": [
+        {
+          "file": "evidence/md5_r33/engine/receipts/pilot-1.json",
+          "selector": "original"
+        }
+      ],
+      "transform": "Direct transcription.",
+      "unit": "count",
+      "value": {
+        "factors": 12956,
+        "input_bits": 32,
+        "variables": 19612
+      }
+    },
+    {
+      "id": "r35.k2-contains.reference43",
+      "scope_limits": [
+        "The reference stops at the first witness; an empty interval is traversed completely.",
+        "Resident C library; compilation and loading are outside these timing observations."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/k2-contains-audit.json",
+          "selector": "baselines[cut=43].runs"
+        }
+      ],
+      "transform": "Median/minimum/maximum of the three total_seconds; no minimum-run selection. Counts are checked against the same public interval.",
+      "unit": "mixed",
+      "value": {
+        "case": "k2-contains",
+        "cube_size": 4,
+        "cut": 43,
+        "free_low_bits": 2,
+        "matches_per_repeat": 1,
+        "max_seconds": 5.49729993508663e-05,
+        "median_seconds": 2.2583999452763237e-05,
+        "min_seconds": 1.838799835240934e-05,
+        "repeats": 3,
+        "visited_per_repeat": 2
+      }
+    },
+    {
+      "id": "r35.k2-contains.reference61",
+      "scope_limits": [
+        "The reference stops at the first witness; an empty interval is traversed completely.",
+        "Resident C library; compilation and loading are outside these timing observations."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/k2-contains-audit.json",
+          "selector": "baselines[cut=61].runs"
+        }
+      ],
+      "transform": "Median/minimum/maximum of the three total_seconds; no minimum-run selection. Counts are checked against the same public interval.",
+      "unit": "mixed",
+      "value": {
+        "case": "k2-contains",
+        "cube_size": 4,
+        "cut": 61,
+        "free_low_bits": 2,
+        "matches_per_repeat": 1,
+        "max_seconds": 5.39800021215342e-06,
+        "median_seconds": 3.6950004869140685e-06,
+        "min_seconds": 2.4839991965563968e-06,
+        "repeats": 3,
+        "visited_per_repeat": 2
+      }
+    },
+    {
+      "id": "r35.k2-contains.scalar",
+      "scope_limits": [
+        "One observation per filter configuration; same six cases reused by adaptation.",
+        "Work counters are algorithm-specific budget accounting, not comparable CPU instruction counts.",
+        "No MD5 group was excluded."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/k2-contains.json",
+          "selector": "whole receipt"
+        },
+        {
+          "file": "evidence/md5_r35/engine/receipts/k2-contains-audit.json",
+          "selector": "native_full64_audit"
+        }
+      ],
+      "transform": "Times, outcomes and counters copied from the individual receipt. RSS MiB = KiB/1024. Missing passes_completed means no completed pass. Normal-form work is work_normal_form (scalar), or work_normal_form_dag + work_normal_form_cache_write (DAG). New equations = final rank - initial rank.",
+      "unit": "mixed",
+      "value": {
+        "affine_seconds": 0.942313206000108,
+        "affine_work_units": 79999917,
+        "audit_matches": 1,
+        "basis_words": 626711,
+        "candidate_found": false,
+        "case": "k2-contains",
+        "compact_md5_exclusion_certificate": false,
+        "cube_size": 4,
+        "final_affine_rank": 4978,
+        "free_low_bits": 2,
+        "initial_affine_rank": 4978,
+        "inner_seconds": 1.5130950990005658,
+        "membership": "contains",
+        "mode": "scalar",
+        "new_affine_exclusion": false,
+        "new_independent_equations": 0,
+        "passes_completed": 0,
+        "passes_started": 1,
+        "peak_normal_form_cache_words": 0,
+        "peak_rss_mib": 38.921875,
+        "process_seconds": 1.6154947630002425,
+        "status": "UNKNOWN_BUDGET",
+        "stop_reason": "WORK",
+        "support_rows_deleted": null,
+        "target_hex": "802c226ebf6fc3ca83a8ffad3a5d9ac7",
+        "work_gaussian_xor": 17942991,
+        "work_normal_forms": 60837875
+      }
+    },
+    {
+      "id": "r35.k2-contains.dag",
+      "scope_limits": [
+        "One observation per filter configuration; same six cases reused by adaptation.",
+        "Work counters are algorithm-specific budget accounting, not comparable CPU instruction counts.",
+        "No MD5 group was excluded."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/dag-k2-contains.json",
+          "selector": "whole receipt"
+        },
+        {
+          "file": "evidence/md5_r35/engine/receipts/k2-contains-audit.json",
+          "selector": "native_full64_audit"
+        }
+      ],
+      "transform": "Times, outcomes and counters copied from the individual receipt. RSS MiB = KiB/1024. Missing passes_completed means no completed pass. Normal-form work is work_normal_form (scalar), or work_normal_form_dag + work_normal_form_cache_write (DAG). New equations = final rank - initial rank.",
+      "unit": "mixed",
+      "value": {
+        "affine_seconds": 1.1795801549997122,
+        "affine_work_units": 55088039,
+        "audit_matches": 1,
+        "basis_words": 630752,
+        "candidate_found": false,
+        "case": "k2-contains",
+        "compact_md5_exclusion_certificate": false,
+        "cube_size": 4,
+        "final_affine_rank": 5059,
+        "free_low_bits": 2,
+        "initial_affine_rank": 4978,
+        "inner_seconds": 1.7202483879991632,
+        "membership": "contains",
+        "mode": "dag",
+        "new_affine_exclusion": false,
+        "new_independent_equations": 81,
+        "passes_completed": 11,
+        "passes_started": 11,
+        "peak_normal_form_cache_words": 1286522,
+        "peak_rss_mib": 58.29296875,
+        "process_seconds": 1.803460551000171,
+        "status": "UNKNOWN_FIXPOINT",
+        "stop_reason": "no new independent affine consequence",
+        "support_rows_deleted": 364,
+        "target_hex": "802c226ebf6fc3ca83a8ffad3a5d9ac7",
+        "work_gaussian_xor": 238065,
+        "work_normal_forms": 37521282
+      }
+    },
+    {
+      "id": "r35.k2-opposite.reference43",
+      "scope_limits": [
+        "The reference stops at the first witness; an empty interval is traversed completely.",
+        "Resident C library; compilation and loading are outside these timing observations."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/k2-opposite-audit.json",
+          "selector": "baselines[cut=43].runs"
+        }
+      ],
+      "transform": "Median/minimum/maximum of the three total_seconds; no minimum-run selection. Counts are checked against the same public interval.",
+      "unit": "mixed",
+      "value": {
+        "case": "k2-opposite",
+        "cube_size": 4,
+        "cut": 43,
+        "free_low_bits": 2,
+        "matches_per_repeat": 0,
+        "max_seconds": 3.851799920084886e-05,
+        "median_seconds": 2.2182999600772746e-05,
+        "min_seconds": 1.760600025590975e-05,
+        "repeats": 3,
+        "visited_per_repeat": 4
+      }
+    },
+    {
+      "id": "r35.k2-opposite.reference61",
+      "scope_limits": [
+        "The reference stops at the first witness; an empty interval is traversed completely.",
+        "Resident C library; compilation and loading are outside these timing observations."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/k2-opposite-audit.json",
+          "selector": "baselines[cut=61].runs"
+        }
+      ],
+      "transform": "Median/minimum/maximum of the three total_seconds; no minimum-run selection. Counts are checked against the same public interval.",
+      "unit": "mixed",
+      "value": {
+        "case": "k2-opposite",
+        "cube_size": 4,
+        "cut": 61,
+        "free_low_bits": 2,
+        "matches_per_repeat": 0,
+        "max_seconds": 5.207999492995441e-06,
+        "median_seconds": 3.395000021555461e-06,
+        "min_seconds": 2.5839999580057338e-06,
+        "repeats": 3,
+        "visited_per_repeat": 4
+      }
+    },
+    {
+      "id": "r35.k2-opposite.scalar",
+      "scope_limits": [
+        "One observation per filter configuration; same six cases reused by adaptation.",
+        "Work counters are algorithm-specific budget accounting, not comparable CPU instruction counts.",
+        "No MD5 group was excluded."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/k2-opposite.json",
+          "selector": "whole receipt"
+        },
+        {
+          "file": "evidence/md5_r35/engine/receipts/k2-opposite-audit.json",
+          "selector": "native_full64_audit"
+        }
+      ],
+      "transform": "Times, outcomes and counters copied from the individual receipt. RSS MiB = KiB/1024. Missing passes_completed means no completed pass. Normal-form work is work_normal_form (scalar), or work_normal_form_dag + work_normal_form_cache_write (DAG). New equations = final rank - initial rank.",
+      "unit": "mixed",
+      "value": {
+        "affine_seconds": 0.8903931940003531,
+        "affine_work_units": 79999984,
+        "audit_matches": 0,
+        "basis_words": 626361,
+        "candidate_found": false,
+        "case": "k2-opposite",
+        "compact_md5_exclusion_certificate": false,
+        "cube_size": 4,
+        "final_affine_rank": 4970,
+        "free_low_bits": 2,
+        "initial_affine_rank": 4970,
+        "inner_seconds": 1.547085109001273,
+        "membership": "opposite",
+        "mode": "scalar",
+        "new_affine_exclusion": false,
+        "new_independent_equations": 0,
+        "passes_completed": 0,
+        "passes_started": 1,
+        "peak_normal_form_cache_words": 0,
+        "peak_rss_mib": 38.84765625,
+        "process_seconds": 1.6460409479986993,
+        "status": "UNKNOWN_BUDGET",
+        "stop_reason": "WORK",
+        "support_rows_deleted": null,
+        "target_hex": "802c226ebf6fc3ca83a8ffad3a5d9ac7",
+        "work_gaussian_xor": 17977068,
+        "work_normal_forms": 60803578
+      }
+    },
+    {
+      "id": "r35.k2-opposite.dag",
+      "scope_limits": [
+        "One observation per filter configuration; same six cases reused by adaptation.",
+        "Work counters are algorithm-specific budget accounting, not comparable CPU instruction counts.",
+        "No MD5 group was excluded."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/dag-k2-opposite.json",
+          "selector": "whole receipt"
+        },
+        {
+          "file": "evidence/md5_r35/engine/receipts/k2-opposite-audit.json",
+          "selector": "native_full64_audit"
+        }
+      ],
+      "transform": "Times, outcomes and counters copied from the individual receipt. RSS MiB = KiB/1024. Missing passes_completed means no completed pass. Normal-form work is work_normal_form (scalar), or work_normal_form_dag + work_normal_form_cache_write (DAG). New equations = final rank - initial rank.",
+      "unit": "mixed",
+      "value": {
+        "affine_seconds": 0.5819289869996283,
+        "affine_work_units": 25570270,
+        "audit_matches": 0,
+        "basis_words": 629463,
+        "candidate_found": false,
+        "case": "k2-opposite",
+        "compact_md5_exclusion_certificate": false,
+        "cube_size": 4,
+        "final_affine_rank": 4989,
+        "free_low_bits": 2,
+        "initial_affine_rank": 4970,
+        "inner_seconds": 1.1753956000011385,
+        "membership": "opposite",
+        "mode": "dag",
+        "new_affine_exclusion": false,
+        "new_independent_equations": 19,
+        "passes_completed": 5,
+        "passes_started": 5,
+        "peak_normal_form_cache_words": 1286005,
+        "peak_rss_mib": 57.265625,
+        "process_seconds": 1.2592179290004424,
+        "status": "UNKNOWN_FIXPOINT",
+        "stop_reason": "no new independent affine consequence",
+        "support_rows_deleted": 140,
+        "target_hex": "802c226ebf6fc3ca83a8ffad3a5d9ac7",
+        "work_gaussian_xor": 228135,
+        "work_normal_forms": 17062946
+      }
+    },
+    {
+      "id": "r35.k8-contains.reference43",
+      "scope_limits": [
+        "The reference stops at the first witness; an empty interval is traversed completely.",
+        "Resident C library; compilation and loading are outside these timing observations."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/k8-contains-audit.json",
+          "selector": "baselines[cut=43].runs"
+        }
+      ],
+      "transform": "Median/minimum/maximum of the three total_seconds; no minimum-run selection. Counts are checked against the same public interval.",
+      "unit": "mixed",
+      "value": {
+        "case": "k8-contains",
+        "cube_size": 256,
+        "cut": 43,
+        "free_low_bits": 8,
+        "matches_per_repeat": 1,
+        "max_seconds": 4.547800017462578e-05,
+        "median_seconds": 2.691000008780975e-05,
+        "min_seconds": 2.5118000849033706e-05,
+        "repeats": 3,
+        "visited_per_repeat": 166
+      }
+    },
+    {
+      "id": "r35.k8-contains.reference61",
+      "scope_limits": [
+        "The reference stops at the first witness; an empty interval is traversed completely.",
+        "Resident C library; compilation and loading are outside these timing observations."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/k8-contains-audit.json",
+          "selector": "baselines[cut=61].runs"
+        }
+      ],
+      "transform": "Median/minimum/maximum of the three total_seconds; no minimum-run selection. Counts are checked against the same public interval.",
+      "unit": "mixed",
+      "value": {
+        "case": "k8-contains",
+        "cube_size": 256,
+        "cut": 61,
+        "free_low_bits": 8,
+        "matches_per_repeat": 1,
+        "max_seconds": 1.6404999769292772e-05,
+        "median_seconds": 1.4070999895920977e-05,
+        "min_seconds": 1.3671000488102436e-05,
+        "repeats": 3,
+        "visited_per_repeat": 166
+      }
+    },
+    {
+      "id": "r35.k8-contains.scalar",
+      "scope_limits": [
+        "One observation per filter configuration; same six cases reused by adaptation.",
+        "Work counters are algorithm-specific budget accounting, not comparable CPU instruction counts.",
+        "No MD5 group was excluded."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/k8-contains.json",
+          "selector": "whole receipt"
+        },
+        {
+          "file": "evidence/md5_r35/engine/receipts/k8-contains-audit.json",
+          "selector": "native_full64_audit"
+        }
+      ],
+      "transform": "Times, outcomes and counters copied from the individual receipt. RSS MiB = KiB/1024. Missing passes_completed means no completed pass. Normal-form work is work_normal_form (scalar), or work_normal_form_dag + work_normal_form_cache_write (DAG). New equations = final rank - initial rank.",
+      "unit": "mixed",
+      "value": {
+        "affine_seconds": 0.9483572610006377,
+        "affine_work_units": 79999959,
+        "audit_matches": 1,
+        "basis_words": 673516,
+        "candidate_found": false,
+        "case": "k8-contains",
+        "compact_md5_exclusion_certificate": false,
+        "cube_size": 256,
+        "final_affine_rank": 5309,
+        "free_low_bits": 8,
+        "initial_affine_rank": 5309,
+        "inner_seconds": 1.4465022920012416,
+        "membership": "contains",
+        "mode": "scalar",
+        "new_affine_exclusion": false,
+        "new_independent_equations": 0,
+        "passes_completed": 0,
+        "passes_started": 1,
+        "peak_normal_form_cache_words": 0,
+        "peak_rss_mib": 38.95703125,
+        "process_seconds": 1.5299642170011793,
+        "status": "UNKNOWN_BUDGET",
+        "stop_reason": "WORK",
+        "support_rows_deleted": null,
+        "target_hex": "802c226ebf6fc3ca83a8ffad3a5d9ac7",
+        "work_gaussian_xor": 16402718,
+        "work_normal_forms": 62346049
+      }
+    },
+    {
+      "id": "r35.k8-contains.dag",
+      "scope_limits": [
+        "One observation per filter configuration; same six cases reused by adaptation.",
+        "Work counters are algorithm-specific budget accounting, not comparable CPU instruction counts.",
+        "No MD5 group was excluded."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/dag-k8-contains.json",
+          "selector": "whole receipt"
+        },
+        {
+          "file": "evidence/md5_r35/engine/receipts/k8-contains-audit.json",
+          "selector": "native_full64_audit"
+        }
+      ],
+      "transform": "Times, outcomes and counters copied from the individual receipt. RSS MiB = KiB/1024. Missing passes_completed means no completed pass. Normal-form work is work_normal_form (scalar), or work_normal_form_dag + work_normal_form_cache_write (DAG). New equations = final rank - initial rank.",
+      "unit": "mixed",
+      "value": {
+        "affine_seconds": 0.5440508849987964,
+        "affine_work_units": 22070924,
+        "audit_matches": 1,
+        "basis_words": 675499,
+        "candidate_found": false,
+        "case": "k8-contains",
+        "compact_md5_exclusion_certificate": false,
+        "cube_size": 256,
+        "final_affine_rank": 5327,
+        "free_low_bits": 8,
+        "initial_affine_rank": 5309,
+        "inner_seconds": 1.0385601910002151,
+        "membership": "contains",
+        "mode": "dag",
+        "new_affine_exclusion": false,
+        "new_independent_equations": 18,
+        "passes_completed": 4,
+        "passes_started": 4,
+        "peak_normal_form_cache_words": 1371359,
+        "peak_rss_mib": 59.34765625,
+        "process_seconds": 1.1330511490014032,
+        "status": "UNKNOWN_FIXPOINT",
+        "stop_reason": "no new independent affine consequence",
+        "support_rows_deleted": 114,
+        "target_hex": "802c226ebf6fc3ca83a8ffad3a5d9ac7",
+        "work_gaussian_xor": 143402,
+        "work_normal_forms": 14598721
+      }
+    },
+    {
+      "id": "r35.k8-opposite.reference43",
+      "scope_limits": [
+        "The reference stops at the first witness; an empty interval is traversed completely.",
+        "Resident C library; compilation and loading are outside these timing observations."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/k8-opposite-audit.json",
+          "selector": "baselines[cut=43].runs"
+        }
+      ],
+      "transform": "Median/minimum/maximum of the three total_seconds; no minimum-run selection. Counts are checked against the same public interval.",
+      "unit": "mixed",
+      "value": {
+        "case": "k8-opposite",
+        "cube_size": 256,
+        "cut": 43,
+        "free_low_bits": 8,
+        "matches_per_repeat": 0,
+        "max_seconds": 4.93139996251557e-05,
+        "median_seconds": 3.1818000934435986e-05,
+        "min_seconds": 2.9423999876598828e-05,
+        "repeats": 3,
+        "visited_per_repeat": 256
+      }
+    },
+    {
+      "id": "r35.k8-opposite.reference61",
+      "scope_limits": [
+        "The reference stops at the first witness; an empty interval is traversed completely.",
+        "Resident C library; compilation and loading are outside these timing observations."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/k8-opposite-audit.json",
+          "selector": "baselines[cut=61].runs"
+        }
+      ],
+      "transform": "Median/minimum/maximum of the three total_seconds; no minimum-run selection. Counts are checked against the same public interval.",
+      "unit": "mixed",
+      "value": {
+        "case": "k8-opposite",
+        "cube_size": 256,
+        "cut": 61,
+        "free_low_bits": 8,
+        "matches_per_repeat": 0,
+        "max_seconds": 2.2132999220048077e-05,
+        "median_seconds": 2.0991999917896464e-05,
+        "min_seconds": 2.0842000594711863e-05,
+        "repeats": 3,
+        "visited_per_repeat": 256
+      }
+    },
+    {
+      "id": "r35.k8-opposite.scalar",
+      "scope_limits": [
+        "One observation per filter configuration; same six cases reused by adaptation.",
+        "Work counters are algorithm-specific budget accounting, not comparable CPU instruction counts.",
+        "No MD5 group was excluded."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/k8-opposite.json",
+          "selector": "whole receipt"
+        },
+        {
+          "file": "evidence/md5_r35/engine/receipts/k8-opposite-audit.json",
+          "selector": "native_full64_audit"
+        }
+      ],
+      "transform": "Times, outcomes and counters copied from the individual receipt. RSS MiB = KiB/1024. Missing passes_completed means no completed pass. Normal-form work is work_normal_form (scalar), or work_normal_form_dag + work_normal_form_cache_write (DAG). New equations = final rank - initial rank.",
+      "unit": "mixed",
+      "value": {
+        "affine_seconds": 0.9758527639987733,
+        "affine_work_units": 79999977,
+        "audit_matches": 0,
+        "basis_words": 673288,
+        "candidate_found": false,
+        "case": "k8-opposite",
+        "compact_md5_exclusion_certificate": false,
+        "cube_size": 256,
+        "final_affine_rank": 5310,
+        "free_low_bits": 8,
+        "initial_affine_rank": 5310,
+        "inner_seconds": 1.444631999000194,
+        "membership": "opposite",
+        "mode": "scalar",
+        "new_affine_exclusion": false,
+        "new_independent_equations": 0,
+        "passes_completed": 0,
+        "passes_started": 1,
+        "peak_normal_form_cache_words": 0,
+        "peak_rss_mib": 38.95703125,
+        "process_seconds": 1.5140619779995177,
+        "status": "UNKNOWN_BUDGET",
+        "stop_reason": "WORK",
+        "support_rows_deleted": null,
+        "target_hex": "802c226ebf6fc3ca83a8ffad3a5d9ac7",
+        "work_gaussian_xor": 16362848,
+        "work_normal_forms": 62386534
+      }
+    },
+    {
+      "id": "r35.k8-opposite.dag",
+      "scope_limits": [
+        "One observation per filter configuration; same six cases reused by adaptation.",
+        "Work counters are algorithm-specific budget accounting, not comparable CPU instruction counts.",
+        "No MD5 group was excluded."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/dag-k8-opposite.json",
+          "selector": "whole receipt"
+        },
+        {
+          "file": "evidence/md5_r35/engine/receipts/k8-opposite-audit.json",
+          "selector": "native_full64_audit"
+        }
+      ],
+      "transform": "Times, outcomes and counters copied from the individual receipt. RSS MiB = KiB/1024. Missing passes_completed means no completed pass. Normal-form work is work_normal_form (scalar), or work_normal_form_dag + work_normal_form_cache_write (DAG). New equations = final rank - initial rank.",
+      "unit": "mixed",
+      "value": {
+        "affine_seconds": 0.4704100529997959,
+        "affine_work_units": 22060818,
+        "audit_matches": 0,
+        "basis_words": 675483,
+        "candidate_found": false,
+        "case": "k8-opposite",
+        "compact_md5_exclusion_certificate": false,
+        "cube_size": 256,
+        "final_affine_rank": 5331,
+        "free_low_bits": 8,
+        "initial_affine_rank": 5310,
+        "inner_seconds": 0.9156812179990084,
+        "membership": "opposite",
+        "mode": "dag",
+        "new_affine_exclusion": false,
+        "new_independent_equations": 21,
+        "passes_completed": 4,
+        "passes_started": 4,
+        "peak_normal_form_cache_words": 1370391,
+        "peak_rss_mib": 59.2734375,
+        "process_seconds": 0.9891078769996966,
+        "status": "UNKNOWN_FIXPOINT",
+        "stop_reason": "no new independent affine consequence",
+        "support_rows_deleted": 132,
+        "target_hex": "802c226ebf6fc3ca83a8ffad3a5d9ac7",
+        "work_gaussian_xor": 154080,
+        "work_normal_forms": 14584350
+      }
+    },
+    {
+      "id": "r35.k20-contains.reference43",
+      "scope_limits": [
+        "The reference stops at the first witness; an empty interval is traversed completely.",
+        "Resident C library; compilation and loading are outside these timing observations."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/k20-contains-audit.json",
+          "selector": "baselines[cut=43].runs"
+        }
+      ],
+      "transform": "Median/minimum/maximum of the three total_seconds; no minimum-run selection. Counts are checked against the same public interval.",
+      "unit": "mixed",
+      "value": {
+        "case": "k20-contains",
+        "cube_size": 1048576,
+        "cut": 43,
+        "free_low_bits": 20,
+        "matches_per_repeat": 1,
+        "max_seconds": 0.009370771000249078,
+        "median_seconds": 0.0090740449995792,
+        "min_seconds": 0.009026353000081144,
+        "repeats": 3,
+        "visited_per_repeat": 179110
+      }
+    },
+    {
+      "id": "r35.k20-contains.reference61",
+      "scope_limits": [
+        "The reference stops at the first witness; an empty interval is traversed completely.",
+        "Resident C library; compilation and loading are outside these timing observations."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/k20-contains-audit.json",
+          "selector": "baselines[cut=61].runs"
+        }
+      ],
+      "transform": "Median/minimum/maximum of the three total_seconds; no minimum-run selection. Counts are checked against the same public interval.",
+      "unit": "mixed",
+      "value": {
+        "case": "k20-contains",
+        "cube_size": 1048576,
+        "cut": 61,
+        "free_low_bits": 20,
+        "matches_per_repeat": 1,
+        "max_seconds": 0.015361199000835768,
+        "median_seconds": 0.012929452999742352,
+        "min_seconds": 0.012802852001186693,
+        "repeats": 3,
+        "visited_per_repeat": 179110
+      }
+    },
+    {
+      "id": "r35.k20-contains.scalar",
+      "scope_limits": [
+        "One observation per filter configuration; same six cases reused by adaptation.",
+        "Work counters are algorithm-specific budget accounting, not comparable CPU instruction counts.",
+        "No MD5 group was excluded."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/k20-contains.json",
+          "selector": "whole receipt"
+        },
+        {
+          "file": "evidence/md5_r35/engine/receipts/k20-contains-audit.json",
+          "selector": "native_full64_audit"
+        }
+      ],
+      "transform": "Times, outcomes and counters copied from the individual receipt. RSS MiB = KiB/1024. Missing passes_completed means no completed pass. Normal-form work is work_normal_form (scalar), or work_normal_form_dag + work_normal_form_cache_write (DAG). New equations = final rank - initial rank.",
+      "unit": "mixed",
+      "value": {
+        "affine_seconds": 0.9620698390008329,
+        "affine_work_units": 79999938,
+        "audit_matches": 1,
+        "basis_words": 723309,
+        "candidate_found": false,
+        "case": "k20-contains",
+        "compact_md5_exclusion_certificate": false,
+        "cube_size": 1048576,
+        "final_affine_rank": 5617,
+        "free_low_bits": 20,
+        "initial_affine_rank": 5617,
+        "inner_seconds": 1.3971643059994676,
+        "membership": "contains",
+        "mode": "scalar",
+        "new_affine_exclusion": false,
+        "new_independent_equations": 0,
+        "passes_completed": 0,
+        "passes_started": 1,
+        "peak_normal_form_cache_words": 0,
+        "peak_rss_mib": 39.48828125,
+        "process_seconds": 1.4665676620006707,
+        "status": "UNKNOWN_BUDGET",
+        "stop_reason": "WORK",
+        "support_rows_deleted": null,
+        "target_hex": "802c226ebf6fc3ca83a8ffad3a5d9ac7",
+        "work_gaussian_xor": 15422228,
+        "work_normal_forms": 63286167
+      }
+    },
+    {
+      "id": "r35.k20-contains.dag",
+      "scope_limits": [
+        "One observation per filter configuration; same six cases reused by adaptation.",
+        "Work counters are algorithm-specific budget accounting, not comparable CPU instruction counts.",
+        "No MD5 group was excluded."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/dag-k20-contains.json",
+          "selector": "whole receipt"
+        },
+        {
+          "file": "evidence/md5_r35/engine/receipts/k20-contains-audit.json",
+          "selector": "native_full64_audit"
+        }
+      ],
+      "transform": "Times, outcomes and counters copied from the individual receipt. RSS MiB = KiB/1024. Missing passes_completed means no completed pass. Normal-form work is work_normal_form (scalar), or work_normal_form_dag + work_normal_form_cache_write (DAG). New equations = final rank - initial rank.",
+      "unit": "mixed",
+      "value": {
+        "affine_seconds": 1.1074636360008299,
+        "affine_work_units": 51767875,
+        "audit_matches": 1,
+        "basis_words": 724028,
+        "candidate_found": false,
+        "case": "k20-contains",
+        "compact_md5_exclusion_certificate": false,
+        "cube_size": 1048576,
+        "final_affine_rank": 5632,
+        "free_low_bits": 20,
+        "initial_affine_rank": 5617,
+        "inner_seconds": 1.5834136129997205,
+        "membership": "contains",
+        "mode": "dag",
+        "new_affine_exclusion": false,
+        "new_independent_equations": 15,
+        "passes_completed": 9,
+        "passes_started": 9,
+        "peak_normal_form_cache_words": 1457537,
+        "peak_rss_mib": 62.12109375,
+        "process_seconds": 1.6610115479998058,
+        "status": "UNKNOWN_FIXPOINT",
+        "stop_reason": "no new independent affine consequence",
+        "support_rows_deleted": 77,
+        "target_hex": "802c226ebf6fc3ca83a8ffad3a5d9ac7",
+        "work_gaussian_xor": 54469,
+        "work_normal_forms": 34993775
+      }
+    },
+    {
+      "id": "r35.k20-opposite.reference43",
+      "scope_limits": [
+        "The reference stops at the first witness; an empty interval is traversed completely.",
+        "Resident C library; compilation and loading are outside these timing observations."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/k20-opposite-audit.json",
+          "selector": "baselines[cut=43].runs"
+        }
+      ],
+      "transform": "Median/minimum/maximum of the three total_seconds; no minimum-run selection. Counts are checked against the same public interval.",
+      "unit": "mixed",
+      "value": {
+        "case": "k20-opposite",
+        "cube_size": 1048576,
+        "cut": 43,
+        "free_low_bits": 20,
+        "matches_per_repeat": 0,
+        "max_seconds": 0.053681073999541695,
+        "median_seconds": 0.053437627000676,
+        "min_seconds": 0.0531943220012181,
+        "repeats": 3,
+        "visited_per_repeat": 1048576
+      }
+    },
+    {
+      "id": "r35.k20-opposite.reference61",
+      "scope_limits": [
+        "The reference stops at the first witness; an empty interval is traversed completely.",
+        "Resident C library; compilation and loading are outside these timing observations."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/k20-opposite-audit.json",
+          "selector": "baselines[cut=61].runs"
+        }
+      ],
+      "transform": "Median/minimum/maximum of the three total_seconds; no minimum-run selection. Counts are checked against the same public interval.",
+      "unit": "mixed",
+      "value": {
+        "case": "k20-opposite",
+        "cube_size": 1048576,
+        "cut": 61,
+        "free_low_bits": 20,
+        "matches_per_repeat": 0,
+        "max_seconds": 0.07548673400015105,
+        "median_seconds": 0.0752056809997157,
+        "min_seconds": 0.07508730300105526,
+        "repeats": 3,
+        "visited_per_repeat": 1048576
+      }
+    },
+    {
+      "id": "r35.k20-opposite.scalar",
+      "scope_limits": [
+        "One observation per filter configuration; same six cases reused by adaptation.",
+        "Work counters are algorithm-specific budget accounting, not comparable CPU instruction counts.",
+        "No MD5 group was excluded."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/k20-opposite.json",
+          "selector": "whole receipt"
+        },
+        {
+          "file": "evidence/md5_r35/engine/receipts/k20-opposite-audit.json",
+          "selector": "native_full64_audit"
+        }
+      ],
+      "transform": "Times, outcomes and counters copied from the individual receipt. RSS MiB = KiB/1024. Missing passes_completed means no completed pass. Normal-form work is work_normal_form (scalar), or work_normal_form_dag + work_normal_form_cache_write (DAG). New equations = final rank - initial rank.",
+      "unit": "mixed",
+      "value": {
+        "affine_seconds": 0.9253663569998025,
+        "affine_work_units": 79999886,
+        "audit_matches": 0,
+        "basis_words": 723892,
+        "candidate_found": false,
+        "case": "k20-opposite",
+        "compact_md5_exclusion_certificate": false,
+        "cube_size": 1048576,
+        "final_affine_rank": 5646,
+        "free_low_bits": 20,
+        "initial_affine_rank": 5646,
+        "inner_seconds": 1.3705491030013945,
+        "membership": "opposite",
+        "mode": "scalar",
+        "new_affine_exclusion": false,
+        "new_independent_equations": 0,
+        "passes_completed": 0,
+        "passes_started": 1,
+        "peak_normal_form_cache_words": 0,
+        "peak_rss_mib": 39.234375,
+        "process_seconds": 1.442419308999888,
+        "status": "UNKNOWN_BUDGET",
+        "stop_reason": "WORK",
+        "support_rows_deleted": null,
+        "target_hex": "802c226ebf6fc3ca83a8ffad3a5d9ac7",
+        "work_gaussian_xor": 15223980,
+        "work_normal_forms": 63487129
+      }
+    },
+    {
+      "id": "r35.k20-opposite.dag",
+      "scope_limits": [
+        "One observation per filter configuration; same six cases reused by adaptation.",
+        "Work counters are algorithm-specific budget accounting, not comparable CPU instruction counts.",
+        "No MD5 group was excluded."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/dag-k20-opposite.json",
+          "selector": "whole receipt"
+        },
+        {
+          "file": "evidence/md5_r35/engine/receipts/k20-opposite-audit.json",
+          "selector": "native_full64_audit"
+        }
+      ],
+      "transform": "Times, outcomes and counters copied from the individual receipt. RSS MiB = KiB/1024. Missing passes_completed means no completed pass. Normal-form work is work_normal_form (scalar), or work_normal_form_dag + work_normal_form_cache_write (DAG). New equations = final rank - initial rank.",
+      "unit": "mixed",
+      "value": {
+        "affine_seconds": 1.3782123609998962,
+        "affine_work_units": 68761821,
+        "audit_matches": 0,
+        "basis_words": 724656,
+        "candidate_found": false,
+        "case": "k20-opposite",
+        "compact_md5_exclusion_certificate": false,
+        "cube_size": 1048576,
+        "final_affine_rank": 5669,
+        "free_low_bits": 20,
+        "initial_affine_rank": 5646,
+        "inner_seconds": 1.8155378919982468,
+        "membership": "opposite",
+        "mode": "dag",
+        "new_affine_exclusion": false,
+        "new_independent_equations": 23,
+        "passes_completed": 12,
+        "passes_started": 12,
+        "peak_normal_form_cache_words": 1458304,
+        "peak_rss_mib": 62.234375,
+        "process_seconds": 1.886490880000565,
+        "status": "UNKNOWN_BUDGET",
+        "stop_reason": "PASSES",
+        "support_rows_deleted": 96,
+        "target_hex": "802c226ebf6fc3ca83a8ffad3a5d9ac7",
+        "work_gaussian_xor": 54908,
+        "work_normal_forms": 46677005
+      }
+    },
+    {
+      "id": "r35.design_and_outcomes",
+      "scope_limits": [
+        "Six cubes are not six independent targets; the three widths are nested within each membership class."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/PILOT_CASES.json",
+          "selector": "cases[]"
+        },
+        {
+          "file": "evidence/md5_r35/results/SUMMARY_R35.json",
+          "selector": "pilot[] and adaptation[]"
+        }
+      ],
+      "transform": "Count distinct digests and configurations separately. Sum interval lengths, and merge overlapping public intervals before counting distinct messages. Count outcomes from individual receipts.",
+      "unit": "count",
+      "value": {
+        "dag_fixed_points": 5,
+        "filter_configurations": 12,
+        "fresh_targets": 1,
+        "group_exclusions": 0,
+        "proposed_method_preimages": 0,
+        "public_cubes": 6,
+        "scalar_fixed_points": 0,
+        "sum_cube_sizes": 2097672,
+        "unique_messages_in_union": 2097152
+      }
+    },
+    {
+      "id": "r35.protocol_limits",
+      "scope_limits": [],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/PROTOCOL.json",
+          "selector": "limits"
+        }
+      ],
+      "transform": "Direct transcription.",
+      "unit": "mixed",
+      "value": {
+        "address_space_bytes": 536870912,
+        "affine_passes": 12,
+        "affine_work_units": 80000000,
+        "basis_words_64bit": 4000000,
+        "hard_subprocess_seconds": 20,
+        "preprocess_work_units": 28000000,
+        "total_inner_seconds": 12
+      }
+    },
+    {
+      "id": "r35.synthetic_family",
+      "scope_limits": [
+        "Synthetic circuits only; not MD5 targets.",
+        "These construction timings omit serialization and verifier replay.",
+        "Stored hexadecimal-mask certificate size is not claimed to be linear in m."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/SYNTHETIC_CONTROLS.json",
+          "selector": "all entries"
+        }
+      ],
+      "transform": "Copy group sizes and construction-only timing. Convert exact powers of two with bit_length()-1.",
+      "unit": "mixed",
+      "value": [
+        {
+          "construction_seconds_excluding_serialization_and_replay": 0.0003027659986400977,
+          "excluded_inputs": 4096,
+          "exclusion_status": "EXCLUDED",
+          "log2_excluded_inputs": 12,
+          "m": 3
+        },
+        {
+          "construction_seconds_excluding_serialization_and_replay": 0.0004886950009677093,
+          "excluded_inputs": 134217728,
+          "exclusion_status": "EXCLUDED",
+          "log2_excluded_inputs": 27,
+          "m": 8
+        },
+        {
+          "construction_seconds_excluding_serialization_and_replay": 0.002634021000631037,
+          "excluded_inputs": 633825300114114700748351602688,
+          "exclusion_status": "EXCLUDED",
+          "log2_excluded_inputs": 99,
+          "m": 32
+        }
+      ]
+    },
+    {
+      "id": "r35.recorded_audit_counts",
+      "scope_limits": [
+        "Internal agent audit, not an external human review or a new independent replication.",
+        "Finite tests do not prove universal implementation correctness."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/audit/CROSS_REVIEW.json",
+          "selector": "counts"
+        }
+      ],
+      "transform": "Direct transcription of preserved audit report; the analysis builder does not rerun the exhaustive audits.",
+      "unit": "count",
+      "value": {
+        "dag_affine_systems": 2000,
+        "dag_factor_systems": 2500,
+        "factor_systems": 4112,
+        "hashlib_evaluations_per_full_audit": 2097672,
+        "initial_affine_projection_cases": 1000,
+        "md5_configurations": 12,
+        "synthetic_certificates": 3,
+        "unique_messages": 2097152
+      }
+    },
+    {
+      "id": "r35.k20_opposite_observed_filter_cost_multiple",
+      "scope_limits": [
+        "Different timing boundaries (cold Python process versus resident C library).",
+        "This is an overhead description, not a solver-speedup estimate."
+      ],
+      "sources": [
+        {
+          "file": "evidence/md5_r35/engine/receipts/dag-k20-opposite.json",
+          "selector": "elapsed_process_seconds"
+        },
+        {
+          "file": "evidence/md5_r35/engine/receipts/k20-opposite-audit.json",
+          "selector": "baselines[cut=43].runs[].total_seconds"
+        }
+      ],
+      "transform": "DAG process elapsed time / median of three C cut43 total_seconds; filter did not solve the instance.",
+      "unit": "ratio",
+      "value": 35.302669408892356
+    }
+  ],
+  "display_rounding": "Only presentation values are rounded. CSV and JSON retain Python-parsed binary64 precision. Count data remain integers.",
+  "figure_transforms": {
+    "r30_confirmation_ratios.pdf": "r30_confirmation_repeat_ratios.csv where comparator_cut=61: five same-block ratios and their min-max segment per target. Diamond = ratio_61_to_43_of_medians from r30_confirmation_targets.csv. No confidence interval.",
+    "r35_cost_by_domain.pdf": "r35_filter_runs.csv process_seconds, one observation per configuration; r35_reference_summary.csv median_seconds separately for cut43 and cut61. Logarithmic vertical axis. Filter outcomes are UNKNOWN.",
+    "r35_work_diagnostic.pdf": "r35_filter_runs.csv: stacked work_normal_forms, work_gaussian_xor and affine_work_units minus both; divide by 1e6. Labels show stop class and passes_completed. Workloads differ and counts are not CPU instructions."
+  },
+  "interpretation": "R35 adaptation inherits frozen_before_target_generation=true from the initial protocol; same_six_cases=true and independent_confirmation=false govern its interpretation. No fresh-target adaptation confirmation is claimed.",
+  "schema_version": "1.0.0",
+  "source_sha256": {
+    "evidence/md5_r30/results/confirmation_raw.jsonl": "6ce473ebfc73892201b42d97d9b7e461d3f36075b2ec700396d3774e9abdb34a",
+    "evidence/md5_r30/results/confirmation_summary.json": "02361bbdbce191f25275bbc3a83f34c6ade8edd74b3bd0047423cb8502894e48",
+    "evidence/md5_r30/results/environment.json": "267d4e3f145beaaf680adcb8aad8bc0d31f86f52229408724006699cd722c78b",
+    "evidence/md5_r30/results/frozen_policy.json": "daf07c0234168bed32f3750c46fc736b098a6cbf2f31eaf3066c7fdace7ff59b",
+    "evidence/md5_r30/results/full32_results.json": "682ac381ffb60a4ed0b9066b4c4e91e324fdb38f0e923dc3c22241f7660717b8",
+    "evidence/md5_r30/results/full32_summary.json": "260ec6f391c4815cf5defa894443ec5684cf09f324f65dd24a4364a85956bd46",
+    "evidence/md5_r30/results/pilot_raw.jsonl": "fd448e04c720595ea2ef387ee9dd0ca3a8f9ed9f4bcbd7e3ffa6380a422104f3",
+    "evidence/md5_r30/src/engine.py": "b7bbb3a3602760a47555e41733e9add8ea3878b2e6b2bd7e0f21e6cd0205f1a1",
+    "evidence/md5_r30/src/experiment.py": "602cbb9eae75d004963211b2dc2c1c9fb0fcfb1e83f390782627b5b9382bf658",
+    "evidence/md5_r30/src/generate_c.py": "09b8bee1d9d7abf950f91ae081acb75edc0bce33cd27dbcc2dd7658a59892c68",
+    "evidence/md5_r30/src/kernels.c": "e6ec8b40f83b7d6a445e5bdb018bcea9242df7ba9b508162bfa0e33eb15ed912",
+    "evidence/md5_r30/src/md5_model.py": "94b803d6528882e7597be5da16ed12742af5938aa26975ea913da1851a7b8252",
+    "evidence/md5_r33/engine/PROTOCOL.json": "bac6af08e581c6b8650932d2dbd1772d2ffca153a2219f72264a91580ece85dc",
+    "evidence/md5_r33/engine/receipts/affine-1.json": "bd705a8ed7f3a565b89d9edcaeba35520f2983d9cd6c838292a92773f26ce351",
+    "evidence/md5_r33/engine/receipts/affine-2.json": "0ce095c1061ef3c09b3be8c47924204fd2742f6868f2e399bb7d98fd47001538",
+    "evidence/md5_r33/engine/receipts/pilot-1.json": "fca21f4f4bed062e750a59aad888f7c93aa5e99f319a400aab06ddef9b4ead16",
+    "evidence/md5_r33/engine/receipts/pilot-2.json": "20a1169f68ba07c915ec440d9355ac3acbc2935a41a4e2308a619f7aa3bc511a",
+    "evidence/md5_r33/results/SUMMARY_R33.json": "6c59b42a15794a73ec28b662edeb975be5a64db4068ca307edd6bf97507866c6",
+    "evidence/md5_r35/audit/CROSS_REVIEW.json": "b515dbe37a366c259fa8a1918fde2cee157addfd7caa550aa849a08e0ab56dbe",
+    "evidence/md5_r35/engine/ADAPTATION_PROTOCOL.json": "95cf8c4ae9d8aa6eff0457d2cc62f68c474901ac0a62e7db03495738eda7b8be",
+    "evidence/md5_r35/engine/PROTOCOL.json": "0959d6dd598bf20dc9d84652d9cdf0be00f317e8c937b97e4d2d0f37fc077b43",
+    "evidence/md5_r35/engine/receipts/PILOT_CASES.json": "ea96d158c585863a2b75c679834d220e448bd465d5f83affe0c26b17041708b4",
+    "evidence/md5_r35/engine/receipts/SYNTHETIC_CONTROLS.json": "45d76f277c80a52d31c87530473c0c1ef6701ca5a7d6f011593974a9016bf4a9",
+    "evidence/md5_r35/engine/receipts/dag-k2-contains.json": "59c076949728da9ca9f43342c025253adeb4838483f1ceb249443d9f53791804",
+    "evidence/md5_r35/engine/receipts/dag-k2-opposite.json": "69839bb662c5b795692e78e73e9dfe6c1ae427fd1aeec808bf4880286d428b0f",
+    "evidence/md5_r35/engine/receipts/dag-k20-contains.json": "5cd35264dd77dfd1d87f7a55b91ac60aed238305080fbbd329d2a9d5c99ac12e",
+    "evidence/md5_r35/engine/receipts/dag-k20-opposite.json": "bfa77211256c97aff62caff2f23d7d1d1677ff4535088132ddb7a27936e2085c",
+    "evidence/md5_r35/engine/receipts/dag-k8-contains.json": "3e554aa4d72c9312f7a89e867ec1c30a968d44f67bc930b939bf7ce26c4bfda9",
+    "evidence/md5_r35/engine/receipts/dag-k8-opposite.json": "dcc8c7bfb446c3e5944259e4b52e1fa8a1aa7d8d1ba224da935aa301c0a79a20",
+    "evidence/md5_r35/engine/receipts/k2-contains-audit.json": "e7df7c5e2fef054936d9ce16227fc0b2329b935eb515b43d5c2b5ed9c8050a11",
+    "evidence/md5_r35/engine/receipts/k2-contains.json": "e9e4cf62c3ddb6887944d36da682e009bdd7d12dcf1d803d7aaf0a981e81ab1c",
+    "evidence/md5_r35/engine/receipts/k2-opposite-audit.json": "9276036e58089e946b129643dfb284619cd5ae8c7b7235529c25b1eb7d2dd6a8",
+    "evidence/md5_r35/engine/receipts/k2-opposite.json": "aa06ff7ca245515bd4e57687479ba06855ae507c0bd13567db7c8c527d3b1ed4",
+    "evidence/md5_r35/engine/receipts/k20-contains-audit.json": "13824aa8cb4316592abe82162b15232d0b8eacbea67ccb0a2cb7617a22b5443d",
+    "evidence/md5_r35/engine/receipts/k20-contains.json": "ee2d792ca05cf4c54f270daed974cbbf2b574f7f5d425b261005a5efe69051c9",
+    "evidence/md5_r35/engine/receipts/k20-opposite-audit.json": "2da331e75938e3d86f33783d1a283d46048738afd27f61617ef573168fede42f",
+    "evidence/md5_r35/engine/receipts/k20-opposite.json": "08b427f7583d087f24906a60f5eba816b64ba5c3525c6657ee9ee7181a1108c1",
+    "evidence/md5_r35/engine/receipts/k8-contains-audit.json": "2ffec59f71d0a2127a124989c379e69c9f9a74345b52dbc7255f5f44bc54d302",
+    "evidence/md5_r35/engine/receipts/k8-contains.json": "ef07426ede9bf5d74805fcf8a090c8fd92529bf18718fa03678efe0e90076552",
+    "evidence/md5_r35/engine/receipts/k8-opposite-audit.json": "4c2437e38ad984ffc3c12717637638aa726fe548395441bcea829180c206ba87",
+    "evidence/md5_r35/engine/receipts/k8-opposite.json": "3f64e803c1189629b1759bd1411a4baab87f04682dfb23d10e557d776e40e5a9",
+    "evidence/md5_r35/results/SUMMARY_R35.json": "24da4e0b7115f8af4dba305bbe36cd90dfcbda1b86eb4fdef00d62485e10fd35"
+  },
+  "table_transforms": {
+    "r30_confirmation_table.tex": "r30_confirmation_targets.csv; seconds and ratio rounded to three decimals.",
+    "r33_table.tex": "r33_runs.csv; process seconds rounded to three decimals; RSS MiB to two; committed pivots as integer.",
+    "r35_table.tex": "r35_filter_runs.csv and r35_reference_summary.csv joined by case; filter times rounded to three decimals; C times shown to four significant digits below 0.001 seconds, otherwise five decimal places."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "verified_as_of": "2026-12-04",
+  "repository": "hashcat/hashcat",
+  "tag": "v7.1.2",
+  "tag_commit": "c75f446c44cd3f0742035a1394416c39bee5ea8f",
+  "tag_commit_date": "2025-08-23T08:43:56Z",
+  "kernel_path": "OpenCL/m00000_a3-optimized.cl",
+  "canonical_url": "https://github.com/hashcat/hashcat/blob/c75f446c44cd3f0742035a1394416c39bee5ea8f/OpenCL/m00000_a3-optimized.cl",
+  "provider_git_blob_sha1": "4b22bd0c990ee9d1da38a74eabdfe54c5f083afa",
+  "computed": {
+    "bytes": 22383,
+    "lines": 664,
+    "sha256": "431f181c12aa5c423f7a52127331ea9927630154388cdb1c192f6470d6cb6c71",
+    "git_blob_sha1": "4b22bd0c990ee9d1da38a74eabdfe54c5f083afa"
+  },
+  "verification_method": "Full UTF-8 kernel retrieved through the primary GitHub connector; independent local SHA-256 and Git blob SHA-1 computed over the returned bytes; tag reference and commit metadata retrieved through the GitHub API.",
+  "file_retention": "Metadata and mathematical mapping only. The upstream source file is linked, not redistributed in this package.",
+  "host_module": {
+    "path": "src/modules/module_00000.c",
+    "git_blob_sha1": "2ac0449b7ac85fff3eff7344cdb38558cb7447b3",
+    "url": "https://github.com/hashcat/hashcat/blob/c75f446c44cd3f0742035a1394416c39bee5ea8f/src/modules/module_00000.c",
+    "observation": "The optimized-kernel branch subtracts MD5M_A, MD5M_B, MD5M_C and MD5M_D from the decoded digest at lines 79–82."
+  },
+  "claim": "The R30 step-43 algebraic filter is already implemented in this pinned upstream release.",
+  "limitations": [
+    "This establishes prior existence by 2025-08-23, not the first historical introduction.",
+    "The upstream kernel was inspected, not benchmarked or executed in this publication task.",
+    "No result about all optimized MD5 implementations follows from this single source inspection."
+  ]
+}

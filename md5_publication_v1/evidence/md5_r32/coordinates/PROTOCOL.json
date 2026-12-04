@@ -1,0 +1,14 @@
+{
+  "coordinates": [
+    "q1",
+    "translated",
+    "rotated_sum",
+    "affine_rotate"
+  ],
+  "targets": 2,
+  "cut": 43,
+  "edges_per_case": 31,
+  "max_trials_per_edge": 256,
+  "scope": "nonlinear bijections of all32bit inputs; exact residual-identity separation only",
+  "source_sha256": "6c5bec817c491bc128389243b8b54dd560fb4295443e8d05b4b7cf20dc4ddb98"
+}

@@ -1,0 +1,122 @@
+\section{Backward Evaluation and a Known Step-43 Filter}
+\label{sec:filter}
+\subsection{Local inversion}
+Let $Q_i$ be the new state word produced by MD5 step $i$, with
+$i=1,\ldots,64$. All additions and subtractions in this section are in
+$\Rword$; XOR is denoted by $\oplus$. The initial words are
+$(Q_{-3},Q_{-2},Q_{-1},Q_0)=(A_0,D_0,C_0,B_0)$, where
+$(A_0,B_0,C_0,D_0)$ is the standard initialization vector. With the
+standard rotation amounts, constants, and message schedule, a step is
+\begin{equation}
+ \begin{aligned}
+ V_i&=Q_{i-4}+M_{g_i}+T_i+
+       \phi_i(Q_{i-1},Q_{i-2},Q_{i-3}),\\
+ Q_i&=Q_{i-1}+\rol_{s_i}(V_i).
+ \end{aligned}
+ \label{eq:step}
+\end{equation}
+The Boolean functions are those of RFC 1321. In the third round
+$\phi_i(b,c,d)=b\oplus c\oplus d$; in the fourth round
+$\phi_i(b,c,d)=c\oplus(b\lor\neg d)$, with complement limited to 32 bits.
+
+A rotation is a permutation of word bits. Consequently,
+\begin{equation}
+ \begin{split}
+ Q_{i-4}={}&\ror_{s_i}(Q_i-Q_{i-1})\\
+          &-\phi_i(Q_{i-1},Q_{i-2},Q_{i-3})
+           -M_{g_i}-T_i .
+ \end{split}
+ \label{eq:local_inverse}
+\end{equation}
+Equation~\eqref{eq:local_inverse} recovers one state word when its other
+arguments are available. It does not recover the message words that remain
+unknown.
+
+For the short messages used here, the padded message occupies one block.
+Parse the target digest into four little-endian words
+$(Y_A,Y_B,Y_C,Y_D)$ and subtract the initialization vector word by word.
+The resulting tuple is $(q_{61},q_{64},q_{63},q_{62})$, the final
+compression state in digest order. When $\ell\leq4$, only
+$M_0$ varies across the input domain. Its last appearance is step 49.
+The message words used at steps 50--64 are fixed by the length and padding.
+These fifteen steps can therefore be evaluated backward once per target
+to obtain $q_{46},q_{47},q_{48},q_{49}$.
+
+At step 49, define
+\begin{equation}
+ C_{49}=\ror_{6}(q_{49}-q_{48})
+        -I(q_{48},q_{47},q_{46})-T_{49}.
+\end{equation}
+Any preimage must satisfy
+\begin{equation}
+ Q_{45}(x)+M_0(x)=C_{49}. \label{eq:filter45}
+\end{equation}
+For lengths below four bytes, $M_0(x)$ includes the fixed padding bits in
+that word. It must not be silently replaced by $x$.
+
+\subsection{Moving the comparison to step 43}
+The XOR functions at steps 47 and 48 permit a further backward calculation.
+Set
+\begin{align}
+ A_{48}&=\ror_{23}(q_{48}-q_{47})-M_2-T_{48},\\
+ B_{48}&=q_{47}\oplus q_{46},\\
+ A_{47}&=\ror_{16}(q_{47}-q_{46})-M_{15}-T_{47}.
+\end{align}
+The boundary condition at cut 46 is $b_{46}(x;Y)=q_{46}$.
+Suppressing the fixed target $Y$ in the remaining notation, calculate
+\begin{align}
+ b_{45}(x)&=C_{49}-M_0(x),\\
+ b_{44}(x)&=A_{48}-\bigl(B_{48}\oplus b_{45}(x)\bigr),\\
+ b_{43}(x)&=A_{47}
+       -\bigl(q_{46}\oplus b_{45}(x)\oplus b_{44}(x)\bigr).
+\end{align}
+The necessary condition used by the filter is
+\begin{equation}
+             Q_{43}(x)=b_{43}(x). \label{eq:filter43}
+\end{equation}
+Its right-hand side requires six word operations after the target-specific
+preparation. A candidate failing this comparison can be rejected before
+the remaining forward steps are evaluated. Every survivor is checked by a
+complete MD5 evaluation and a comparison of all 128 output bits. A match
+of the 32-bit filter alone is never accepted as a preimage.
+
+\subsection{Attribution and the comparator}
+This calculation is already present in the single-target optimized MD5
+kernel of Hashcat 7.1.2~\cite{hashcat712}. That implementation reverses the
+known suffix, handles the varying word at step 49, partially reverses steps
+48 and 47, and compares the resulting value after forward step 43.
+Table~\ref{tab:hashcat_mapping} gives the correspondence. The source version
+is used to document prior art, not as a claim about the latest release.
+
+\begin{table}[t]
+\caption{Correspondence with the versioned Hashcat kernel.
+All variables denote 32-bit words.}
+\label{tab:hashcat_mapping}
+\centering
+\small
+\begin{tabular}{ll}
+\toprule
+Hashcat expression or variable & This derivation\\
+\midrule
+\texttt{a\_rev - w0} & $b_{45}$\\
+\texttt{pre\_cd} & $B_{48}$\\
+\texttt{pre\_b} & $b_{44}$\\
+\texttt{pre\_c} & $b_{43}$\\
+\texttt{c} after step 43 & $Q_{43}(x)$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The benchmark rederives and implements this known filter in a scalar
+setting. Its main comparator rejects at step 61 when a final digest word
+is available; a second reference performs all 64 forward steps.
+Using common C compilation settings gives an interpretable local
+comparison. It does not make the step-61 comparator representative of the
+best existing MD5 implementation. In particular, the recorded ratios do
+not establish an advantage over Hashcat, SIMD kernels, or GPU execution.
+
+The distinction between shorter evaluation and fewer candidate inputs is
+visible in the full 32-bit scan: both the step-43 method and the step-61
+reference visit all $2^{32}$ inputs. The improvement is a reduction in
+cost per candidate. It leaves the enumeration exponent unchanged.
+

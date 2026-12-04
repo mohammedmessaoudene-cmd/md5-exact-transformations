@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "mission_id": "MD5_PREIMAGE_R32",
+  "scientific_status": "OPEN",
+  "execution_status": "CHECKPOINT",
+  "general_inverse_found": false,
+  "completed": {
+    "24eb403812cbe2554cd8da9133c1dc7182e92e436b07a5e1e054a2edf597e35c": {
+      "job": "false-success-gate",
+      "receipt": "24eb403812cbe2554cd8da9133c1dc7182e92e436b07a5e1e054a2edf597e35c.json",
+      "receipt_sha256": "ab91dd3d8a555cc6e596377c5b2a0207340d42d95d23be3f23d8033d55fa92ab"
+    },
+    "83a83b665ed1ffb893391a7afc8f291ca10a9c4032dc373494a62273e3f00886": {
+      "job": "cross-review",
+      "receipt": "83a83b665ed1ffb893391a7afc8f291ca10a9c4032dc373494a62273e3f00886.json",
+      "receipt_sha256": "5b250583fdde7ae7b75476a3cec11de8b4cd697baa8959f29c66dbc90445f861"
+    },
+    "e0a2a037ee5e529c5e1c095784d12f47c994c4b6eafea881bef0d97f5fd9f256": {
+      "job": "full-equation",
+      "receipt": "e0a2a037ee5e529c5e1c095784d12f47c994c4b6eafea881bef0d97f5fd9f256.json",
+      "receipt_sha256": "12d228fe1207ca246b8d110b94a70c93fd5304d7fd42d0d06babe5f6ad4f7ed1"
+    },
+    "0435eda0abab4845dc7be868728df5630d58b1e2f8d1e7eca52ffc91bb22e63a": {
+      "job": "independent-certificate-replay",
+      "receipt": "0435eda0abab4845dc7be868728df5630d58b1e2f8d1e7eca52ffc91bb22e63a.json",
+      "receipt_sha256": "3ad8bfe86512df17e3b1eab31fd456bc91a14b88fa7bbaaa3025445123261a9c"
+    },
+    "9bbb8b096effa3d5e1125448c164ef9787606cfdc97e86fbcced9d59f5b8a2fe": {
+      "job": "cross-review",
+      "receipt": "9bbb8b096effa3d5e1125448c164ef9787606cfdc97e86fbcced9d59f5b8a2fe.json",
+      "receipt_sha256": "d17026eb94cda8243695f3f73295325be254b5286c8e865d6079564c19f7735a"
+    }
+  },
+  "attempted": {
+    "24eb403812cbe2554cd8da9133c1dc7182e92e436b07a5e1e054a2edf597e35c": {
+      "job": "false-success-gate",
+      "receipt": "24eb403812cbe2554cd8da9133c1dc7182e92e436b07a5e1e054a2edf597e35c.json",
+      "receipt_sha256": "ab91dd3d8a555cc6e596377c5b2a0207340d42d95d23be3f23d8033d55fa92ab"
+    },
+    "83a83b665ed1ffb893391a7afc8f291ca10a9c4032dc373494a62273e3f00886": {
+      "job": "cross-review",
+      "receipt": "83a83b665ed1ffb893391a7afc8f291ca10a9c4032dc373494a62273e3f00886.json",
+      "receipt_sha256": "5b250583fdde7ae7b75476a3cec11de8b4cd697baa8959f29c66dbc90445f861"
+    },
+    "e0a2a037ee5e529c5e1c095784d12f47c994c4b6eafea881bef0d97f5fd9f256": {
+      "job": "full-equation",
+      "receipt": "e0a2a037ee5e529c5e1c095784d12f47c994c4b6eafea881bef0d97f5fd9f256.json",
+      "receipt_sha256": "12d228fe1207ca246b8d110b94a70c93fd5304d7fd42d0d06babe5f6ad4f7ed1"
+    },
+    "0435eda0abab4845dc7be868728df5630d58b1e2f8d1e7eca52ffc91bb22e63a": {
+      "job": "independent-certificate-replay",
+      "receipt": "0435eda0abab4845dc7be868728df5630d58b1e2f8d1e7eca52ffc91bb22e63a.json",
+      "receipt_sha256": "3ad8bfe86512df17e3b1eab31fd456bc91a14b88fa7bbaaa3025445123261a9c"
+    },
+    "9bbb8b096effa3d5e1125448c164ef9787606cfdc97e86fbcced9d59f5b8a2fe": {
+      "job": "cross-review",
+      "receipt": "9bbb8b096effa3d5e1125448c164ef9787606cfdc97e86fbcced9d59f5b8a2fe.json",
+      "receipt_sha256": "d17026eb94cda8243695f3f73295325be254b5286c8e865d6079564c19f7735a"
+    }
+  },
+  "events": [
+    {
+      "at": "2026-12-04T01:29:52.274569+00:00",
+      "event": "RECEIPT_RECORDED",
+      "job": "false-success-gate"
+    },
+    {
+      "at": "2026-12-04T01:29:52.312670+00:00",
+      "event": "RECEIPT_RECORDED",
+      "job": "cross-review"
+    },
+    {
+      "at": "2026-12-04T01:29:52.431859+00:00",
+      "event": "RECEIPT_RECORDED",
+      "job": "full-equation"
+    },
+    {
+      "at": "2026-12-04T01:29:55.231176+00:00",
+      "event": "RECEIPT_RECORDED",
+      "job": "independent-certificate-replay"
+    },
+    {
+      "at": "2026-12-04T01:29:55.232139+00:00",
+      "event": "REGISTERED_PLAN_COMPLETED",
+      "meaning": "Research remains OPEN; no general success inferred"
+    },
+    {
+      "at": "2026-12-04T01:30:06.532049+00:00",
+      "event": "REGISTERED_PLAN_COMPLETED",
+      "meaning": "Research remains OPEN; no general success inferred"
+    },
+    {
+      "at": "2026-12-04T01:32:28.145947+00:00",
+      "event": "RECEIPT_RECORDED",
+      "job": "cross-review"
+    },
+    {
+      "at": "2026-12-04T01:32:28.167805+00:00",
+      "event": "REGISTERED_PLAN_COMPLETED",
+      "meaning": "Research remains OPEN; no general success inferred"
+    },
+    {
+      "at": "2026-12-04T01:32:28.478141+00:00",
+      "event": "REGISTERED_PLAN_COMPLETED",
+      "meaning": "Research remains OPEN; no general success inferred"
+    }
+  ],
+  "controller_pid": 2,
+  "plan_sha256": "29e91887bef51d0368fb2f4002b0bc5800b3fc6bd0c32144c4af33611a8cee59",
+  "updated_at": "2026-12-04T01:32:28.478150+00:00",
+  "active_job": null
+}

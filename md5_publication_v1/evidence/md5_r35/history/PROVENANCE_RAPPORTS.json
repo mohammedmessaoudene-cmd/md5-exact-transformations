@@ -1,0 +1,50 @@
+[
+  {
+    "campaign": "R15",
+    "original_source": "md5_r32/history/R15/RAPPORT_R15.md",
+    "local_copy": "history/precedents/R15.md",
+    "sha256": "9406feb2a81b6e93a48211c5b6abc6542ae40defb672c79996f666be50df4887"
+  },
+  {
+    "campaign": "R25",
+    "original_source": "md5_r32/history/R25_from_archive/RAPPORT.md",
+    "local_copy": "history/precedents/R25.md",
+    "sha256": "952661eaef5968a727ada22d8f5ef79e54b9314b2a6f103e53c18e9557d3b02e"
+  },
+  {
+    "campaign": "R26",
+    "original_source": "md5_r32/history/R26_from_archive/RAPPORT.md",
+    "local_copy": "history/precedents/R26.md",
+    "sha256": "c66e70fb8e2d3097be1702377f8a9d2d688de7e2699b056e8b3c919ea0fc7b41"
+  },
+  {
+    "campaign": "R27",
+    "original_source": "md5_r32/history/R27_from_archive/RAPPORT.md",
+    "local_copy": "history/precedents/R27.md",
+    "sha256": "aa62406c89b8abacfc4e5d3e4e3bc3fa2e580817179f58f36efd2d7304e988d9"
+  },
+  {
+    "campaign": "R28",
+    "original_source": "md5_r32/history/R28_from_archive/RAPPORT_R28.md",
+    "local_copy": "history/precedents/R28.md",
+    "sha256": "7221bd5861ca52174cd91b83c7b2803ef006a0b244437a36fb13ac5bb760fa7e"
+  },
+  {
+    "campaign": "R29",
+    "original_source": "md5_r32/history/R29/RAPPORT_R29.md",
+    "local_copy": "history/precedents/R29.md",
+    "sha256": "d8dd9c98eb24fa61c60a1738a223b3e0911cfe973199c8c22aebebe0101c7adf"
+  },
+  {
+    "campaign": "R31",
+    "original_source": "md5_r31/BILAN_R31.txt",
+    "local_copy": "history/precedents/R31.txt",
+    "sha256": "ed549860543c9c2cb6c3e76fa49c1c70f1d4d2666f02376619cc64d88df76c02"
+  },
+  {
+    "campaign": "R33",
+    "original_source": "md5_r33/RAPPORT_R33.md",
+    "local_copy": "history/precedents/R33.md",
+    "sha256": "e2dfcb802dd32729123ca93f414b9db7c0249f8edbb2db87bd0a9927cca969dd"
+  }
+]

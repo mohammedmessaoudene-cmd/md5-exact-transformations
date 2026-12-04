@@ -1,0 +1,97 @@
+\section{Exact Relations and Conditional Affine Closure}
+\label{sec:affine}
+
+Two constraint-processing mechanisms are evaluated. R33 eliminates variables
+from exact relations and stores witnesses for reconstruction. R35 combines
+global parity equations with local nonlinear supports to seek a contradiction
+on an entire input subcube.
+
+\subsection{Existential elimination with reconstruction}
+For a variable $v$, consider all current relation tables whose scopes contain $v$. Their natural
+join $J(v,w)$ contains exactly the assignments compatible with all tables
+in that collection. Elimination replaces them by the projection
+\begin{equation}
+ P(w)=\exists v\,J(v,w).
+\end{equation}
+For each surviving tuple $w$, storing an admissible choice of $v$ allows
+witness reconstruction in reverse elimination order. This is the standard
+existential-elimination pattern~\cite{dechter1999bucket}. The implementation
+counts join work, projected rows, and the retained reconstruction information.
+Its adaptation replaces a witness table by an affine expression only after
+checking that expression on every tuple in the table's complete stored
+support; otherwise the exact table is retained. A smaller projected relation
+can therefore coexist with expensive reconstruction storage. The reported
+savings concern representation entries at the same committed prefix, not
+a reduction in the number of complete input messages.
+
+\subsection{The affine feedback mechanism}
+ Affine reasoning is a classical relaxation. Propositional affine envelopes
+and their construction have been studied by Zanuttini and by Henshall et
+al.~\cite{zanuttini2002affine,henshall2008affine}; SAT-based inference of
+congruence equations provides another related
+approach~\cite{king2008congruence}. The object evaluated here is the specified
+feedback between the affine relaxation and the exact tables. A consistent affine system alone does not establish a circuit solution.
+
+\subsection{Projection, filtering, and the soundness invariant}
+
+Let $z\in\mathbb{F}_2^N$ contain all circuit wires. Each factor has a scope $S_i$ and an exact allowed support $R_i\subseteq\mathbb{F}_2^{S_i}$. Occurrences of the same wire share a variable. Boundary conditions fix an input subcube $C$ and the complete output $Y$. Maintain affine equations $E:Az=b$ with the invariant that every exact circuit assignment consistent with $(C,Y)$ satisfies $E$. Initial equations describe fixed bits, constants, and affine consequences of individual factors.
+
+For a scope $S$, let $L_S$ contain equations obtained by combining rows of $E$ so that all coefficients outside $S$ cancel. If $E$ is consistent and all such consequences are represented, then
+\begin{equation}
+\operatorname{Sol}(L_S)=\pi_S(\operatorname{Sol}(E)).
+\label{eq:affine-projection}
+\end{equation}
+Indeed, write $\operatorname{Sol}(E)=z_0+\ker A$. A linear form on $S$ is constant on this projection precisely when its zero extension annihilates $\ker A$, equivalently when that extension belongs to the row space of $A$. Its right-hand side is its value at $z_0$. A verified subset of these equations gives a larger set and remains safe, although potentially weaker.
+
+Filter the factor by
+\begin{equation}
+T_i=R_i\cap\operatorname{Sol}(L_{S_i}).
+\label{eq:conditional-support}
+\end{equation}
+If $T_i$ is nonempty, choose $t_0\in T_i$ and compute
+\begin{equation}
+\operatorname{aff}(T_i)=t_0+\operatorname{span}\{t+t_0:t\in T_i\}.
+\end{equation}
+Equations defining this affine hull are added to $E$. The exact surviving rows remain available for subsequent visits; they are not replaced by the larger affine hull.
+
+\begin{proposition}[Sound exclusion rule]
+\label{prop:affine-soundness}
+Assume the factor encoding and boundary conditions are exact. Any sequence of the preceding projection, filtering, and hull operations preserves every admissible circuit assignment. An empty filtered support or a derived equation $0=1$ therefore certifies that the specified subcube contains no solution with output $Y$.
+\end{proposition}
+
+\begin{proof}
+Initially every admissible assignment satisfies $E$. Inductively, its restriction to $S_i$ belongs to the exact support and satisfies every projected consequence of $E$, hence belongs to $T_i$. It satisfies every equation valid on $\operatorname{aff}(T_i)$. Thus each update preserves the invariant. An empty support or inconsistent affine system is incompatible with any such assignment.
+\end{proof}
+
+Along a consistent execution, at most $N$ independent equations can be inserted. This rank bound does not bound the work of projection, redundant consequences, or proof bookkeeping by $O(N)$. The prototype freezes its basis during each pass and inserts the newly derived equations afterwards, so cached substitutions remain valid. Reaching a consistent fixed point returns \texttt{UNKNOWN}; time, work, memory, and pass limits also return \texttt{UNKNOWN}. A satisfying assignment requires reconstruction and independent verification against the complete circuit.
+
+\subsection{A synthetic family with a short exclusion proof}
+
+Consider $m\geq3$, cyclic indices, and input bits $x_i,u_i,v_i,a,b,c,s$. Define outputs over $\mathbb{F}_2$ by
+\begin{align}
+F_i&=x_i+x_{i+1}+u_i+\mathbf{1}_{i=0}(a+s),\\
+G_i&=u_i+v_i+v_{i+1},\\
+P&=a+b+c,\qquad Q=\operatorname{Maj}(a,b,c).
+\label{eq:synthetic-family}
+\end{align}
+Fix every output to zero. The all-zero input is a witness. The test subcube fixes only $s=1$ and consequently contains $2^{3m+3}$ inputs.
+
+Summing all $F_i+G_i=0$ cancels every $x_i,u_i,v_i$ and leaves $a+s=0$. Hence $a=1$, and $P=0$ gives $b+c=1$. The exact support of $Q=0$ on $(a,b,c)$ is
+\begin{equation}
+\{000,100,010,001\}.
+\end{equation}
+No row satisfies both derived equations. The entire subcube is therefore excluded without evaluating its members individually. The neighbouring subcube $s=0$ retains the all-zero witness.
+
+This example distinguishes the specified propagators. After substituting the fixed outputs and $s$, every factor permits both values of each remaining variable; no binary projection forces equality or negation. Unary propagation and substitutions restricted to those two binary relations cannot exclude the subcube in this encoding. However, $Q=0$ does decompose into three binary clauses prohibiting two ones. The example does not establish superiority over all forms of binary consistency or other constraint solvers.
+
+One initial affine hull per factor also misses the contradiction. The four majority rows span $\mathbb{F}_2^3$ affinely. Taking $a=b=s=1$, $c=0$, and all $x_i,u_i,v_i=0$ satisfies the initial affine relaxation, although it violates the exact majority table. The contradiction appears when the derived equations are returned to that table. Restriction and affine relaxation need not commute.
+
+The constructive proof sums the pairs $F_i+G_i$ in cyclic order. Intermediate coefficients cancel except at the two ends of the partial cycle and at $a,s$, leaving a bounded number of active indices. A sparse proof can therefore be constructed and replayed with $O(m)$ operations on $O(\log m)$-bit indices, and encoded in $O(m\log m)$ bits. These are bounds for this explicit proof, not for a generic procedure discovering it.
+
+Archived controls use $m=3,8,32$, corresponding to $2^{12}$, $2^{27}$, and $2^{99}$ excluded inputs. Their stored certificates encode cumulative masks as hexadecimal integers; that representation can require $O(m^2)$ bits. Recorded construction times exclude serialization and replay, so they are not complete certification costs. These qualifications prevent a large excluded cardinality from becoming an unsupported claim of computational savings.
+
+\subsection{Proof replay and applicability to MD5}
+
+A general proof-producing implementation could record a directed acyclic graph of row additions and local inference steps. A checker must reconstruct projected equations, inspect every original support row satisfying their premises, and verify each claimed consequence or contradiction. Encoding correctness is a separate obligation: algebraic replay does not verify MD5 constants, padding, feed-forward, or shared message occurrences.
+
+The prototype has no complete general derivation-trace exporter; the synthetic family has a separate constructive certificate and checker. Its finite audits support the implementation within their tested scope and do not prove universal program correctness. The MD5 application reports no excluded subcube and no inversion advantage. The synthetic construction establishes that this feedback can matter, while the MD5 observations leave its usefulness there unestablished.

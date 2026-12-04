@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-04",
+  "review_type": "Internal software-agent citation and prior-art review, not external peer review",
+  "bibliography_sha256": "fcefd4b7200f10d1d8c03d5ceeb29ec664022417d9aaecd09b2480694d7132c4",
+  "bibliography_entries": 20,
+  "unique_bibliography_keys": 20,
+  "metadata_entries": 20,
+  "duplicate_keys": [],
+  "missing_citation_keys": [],
+  "bib_metadata_key_difference": [],
+  "unused_inventory_keys": [],
+  "missing_local_evidence_paths": [],
+  "files": [
+    {
+      "path": "manuscript/main.tex",
+      "sha256": "4dbabdb25973f104c6c936c8ce296bef1f4d5f60662e8b8830a1d9b173cbb8de",
+      "citation_occurrences": []
+    },
+    {
+      "path": "manuscript/sections/01_introduction.tex",
+      "sha256": "bb9d5988557291a38da01cddbedcfa1e869f33b400537df74472d94d5f09b4e6",
+      "citation_occurrences": [
+        {
+          "line": 12,
+          "keys": [
+            "rivest1992md5"
+          ],
+          "context": "nstraints.  MD5 provides a concrete setting for examining this issue. Its specification is public and elementary at the word level: modular additions, Boolean functions, rotations, and a fixed message schedule~\\cite{rivest1992md5}. Each step can be inverted with respect to its oldest state word when the other inputs are known. Across the complete computation, however, the same "
+        },
+        {
+          "line": 49,
+          "keys": [
+            "hashcat712"
+          ],
+          "context": " can be distinguished from development data.  No new general MD5 inversion algorithm is claimed. The early-rejection condition was found to match a published Hashcat implementation during the publication audit~\\cite{hashcat712}. Accordingly, its timing results are reported as a local comparison between declared scalar implementations. The formal arguments use standard algebr"
+        },
+        {
+          "line": 58,
+          "keys": [
+            "sasaki2009preimages"
+          ],
+          "context": "Relation to existing work} Preimage cryptanalysis of MD5 predates this study. Sasaki and Aoki developed a full-MD5 attack using meet-in-the-middle techniques and a conversion from pseudo-preimages to preimages~\\cite{sasaki2009preimages}. More recent work by Guo et al.\\ develops a rule-based dual-syncopation framework for ARX designs and reports improved theoretical results, including"
+        },
+        {
+          "line": 61,
+          "keys": [
+            "guo2026dual"
+          ],
+          "context": "mages to preimages~\\cite{sasaki2009preimages}. More recent work by Guo et al.\\ develops a rule-based dual-syncopation framework for ARX designs and reports improved theoretical results, including full-step MD5~\\cite{guo2026dual}. These attacks address settings and costs different from exhaustive scans of short-message domains. The historical security discussion in RFC 6151 sh"
+        },
+        {
+          "line": 64,
+          "keys": [
+            "turner2011md5"
+          ],
+          "context": "26dual}. These attacks address settings and costs different from exhaustive scans of short-message domains. The historical security discussion in RFC 6151 should therefore not be read as a current record table~\\cite{turner2011md5}.  Logical formulations of cryptanalysis and hash analysis have a substantial history~\\cite{massacci2000logical,jovanovic2005logical}. SAT-based inver"
+        },
+        {
+          "line": 67,
+          "keys": [
+            "massacci2000logical",
+            "jovanovic2005logical"
+          ],
+          "context": ". The historical security discussion in RFC 6151 should therefore not be read as a current record table~\\cite{turner2011md5}.  Logical formulations of cryptanalysis and hash analysis have a substantial history~\\cite{massacci2000logical,jovanovic2005logical}. SAT-based inversion is also established. De, Kumarasubramanian, and Venkatesan studied inversion attacks on hash functions using SAT solvers~\\cite{d"
+        },
+        {
+          "line": 70,
+          "keys": [
+            "de2007logical"
+          ],
+          "context": "substantial history~\\cite{massacci2000logical,jovanovic2005logical}. SAT-based inversion is also established. De, Kumarasubramanian, and Venkatesan studied inversion attacks on hash functions using SAT solvers~\\cite{de2007logical}. A recent parameterized SAT and Cube-and-Conquer study reports results for round-reduced hash functions, including a 29-step MD5 compression instance"
+        },
+        {
+          "line": 72,
+          "keys": [
+            "zaikin2026preimage"
+          ],
+          "context": "ks on hash functions using SAT solvers~\\cite{de2007logical}. A recent parameterized SAT and Cube-and-Conquer study reports results for round-reduced hash functions, including a 29-step MD5 compression instance~\\cite{zaikin2026preimage}. That setting is distinct from standard 64-step MD5. The use of XOR equations and Gaussian elimination in cryptographic solving is developed by Soos,"
+        },
+        {
+          "line": 75,
+          "keys": [
+            "soos2009sat"
+          ],
+          "context": "n instance~\\cite{zaikin2026preimage}. That setting is distinct from standard 64-step MD5. The use of XOR equations and Gaussian elimination in cryptographic solving is developed by Soos, Nohl, and Castelluccia~\\cite{soos2009sat} and discussed alongside other preprocessing techniques by Biere, J\\\"arvisalo, and Kiesl~\\cite{biere2021preprocessing}. Our propagation experiment bel"
+        },
+        {
+          "line": 76,
+          "keys": [
+            "biere2021preprocessing"
+          ],
+          "context": "uations and Gaussian elimination in cryptographic solving is developed by Soos, Nohl, and Castelluccia~\\cite{soos2009sat} and discussed alongside other preprocessing techniques by Biere, J\\\"arvisalo, and Kiesl~\\cite{biere2021preprocessing}. Our propagation experiment belongs to this general family of reasoning methods; its status as a new implementation within a research project does no"
+        },
+        {
+          "line": 83,
+          "keys": [
+            "dechter1999bucket"
+          ],
+          "context": "tive to that literature.  Variable elimination provides a complementary view. Its cost depends on the scopes and representations of intermediate relations, rather than just on the number of remaining variables~\\cite{dechter1999bucket}. Affine relations and sound approximations have a long history in program analysis~\\cite{karr1976affine,cousot1977abstract}. These connections motiva"
+        },
+        {
+          "line": 85,
+          "keys": [
+            "karr1976affine",
+            "cousot1977abstract"
+          ],
+          "context": " and representations of intermediate relations, rather than just on the number of remaining variables~\\cite{dechter1999bucket}. Affine relations and sound approximations have a long history in program analysis~\\cite{karr1976affine,cousot1977abstract}. These connections motivate both the implementation and its controls. They also identify the relevant comparators for a future evaluation: optimized "
+        }
+      ]
+    },
+    {
+      "path": "manuscript/sections/02_model.tex",
+      "sha256": "a49f1957d6a188fa4a2c27bdd781c8c1647d55863417c46ec641bb23ddf05c9b",
+      "citation_occurrences": []
+    },
+    {
+      "path": "manuscript/sections/03_filter.tex",
+      "sha256": "19b0b969a0a44c94ef55ca1c77378b9b3ce607856fb77616b82876d50cdb9c28",
+      "citation_occurrences": [
+        {
+          "line": 85,
+          "keys": [
+            "hashcat712"
+          ],
+          "context": ". A match of the 32-bit filter alone is never accepted as a preimage.  \\subsection{Attribution and the comparator} This calculation is already present in the single-target optimized MD5 kernel of Hashcat 7.1.2~\\cite{hashcat712}. That implementation reverses the known suffix, handles the varying word at step 49, partially reverses steps 48 and 47, and compares the resulting v"
+        }
+      ]
+    },
+    {
+      "path": "manuscript/sections/04_certificates.tex",
+      "sha256": "3fe7d9d88e8fe49df98c861b128c54b7aa8c11c261d85a41b5f4c19d475d59ce",
+      "citation_occurrences": []
+    },
+    {
+      "path": "manuscript/sections/05_affine.tex",
+      "sha256": "3a4890b971c9c92d1a8664cf9811499a474850df7a6d441f686aae4bcda91301",
+      "citation_occurrences": [
+        {
+          "line": 18,
+          "keys": [
+            "dechter1999bucket"
+          ],
+          "context": "ists v\\,J(v,w). \\end{equation} For each surviving tuple $w$, storing an admissible choice of $v$ allows witness reconstruction in reverse elimination order. This is the standard existential-elimination pattern~\\cite{dechter1999bucket}. The implementation counts join work, projected rows, and the retained reconstruction information. Its adaptation replaces a witness table by an affi"
+        },
+        {
+          "line": 30,
+          "keys": [
+            "zanuttini2002affine",
+            "henshall2008affine"
+          ],
+          "context": "ut messages.  \\subsection{The affine feedback mechanism}  Affine reasoning is a classical relaxation. Propositional affine envelopes and their construction have been studied by Zanuttini and by Henshall et al.~\\cite{zanuttini2002affine,henshall2008affine}; SAT-based inference of congruence equations provides another related approach~\\cite{king2008congruence}. The object evaluated here is the specified "
+        },
+        {
+          "line": 32,
+          "keys": [
+            "king2008congruence"
+          ],
+          "context": "velopes and their construction have been studied by Zanuttini and by Henshall et al.~\\cite{zanuttini2002affine,henshall2008affine}; SAT-based inference of congruence equations provides another related approach~\\cite{king2008congruence}. The object evaluated here is the specified feedback between the affine relaxation and the exact tables. A consistent affine system alone does not es"
+        }
+      ]
+    },
+    {
+      "path": "manuscript/sections/06_results.tex",
+      "sha256": "ac3af7d3a2545f093c2614e9ce346414c780feb12222c9657a0713879fbb0bbe",
+      "citation_occurrences": []
+    },
+    {
+      "path": "manuscript/sections/07_discussion.tex",
+      "sha256": "a00379a577f5313fa8ef9f60acb988f1c94a4c249c997d1986edc9b9d161979a",
+      "citation_occurrences": [
+        {
+          "line": 43,
+          "keys": [
+            "demoura2008z3"
+          ],
+          "context": "order is an implementation property. A large intermediate scope does not prove that every useful sparse representation or every elimination order must be large.  The retained SMT observations, obtained with Z3~\\cite{demoura2008z3}, have a narrower role. The archived R31 searches ended without a verified solution within their stated budgets. They are not a contemporary solver co"
+        }
+      ]
+    },
+    {
+      "path": "manuscript/sections/08_reproducibility.tex",
+      "sha256": "55d0495469282e3dade6c7cbbaffffe0e4b8d33ba1834c167615197b05b70912",
+      "citation_occurrences": [
+        {
+          "line": 27,
+          "keys": [
+            "shell2015ieeetran"
+          ],
+          "context": "rces, a versioned bibliography, build instructions, and draft citation and deposition metadata. No DOI, public repository address, or acceptance status is invented. The manuscript uses IEEEtran for typesetting~\\cite{shell2015ieeetran}, which does not imply IEEE endorsement or publication. The artifact's provenance and review logs are intended to make the study inspectable; they do "
+        },
+        {
+          "line": 32,
+          "keys": [
+            "acm2020artifacts"
+          ],
+          "context": "inspectable; they do not replace external assessment of its scientific contribution. In the terminology used by ACM's artifact policy, internal repeatability is distinct from results reproduced by another team~\\cite{acm2020artifacts}. This package claims neither an external reproduction nor an awarded artifact badge.  "
+        }
+      ]
+    },
+    {
+      "path": "manuscript/sections/09_conclusion.tex",
+      "sha256": "05454a6924ffb8fe5e947b6681fa5ccf6c3ab31015b67d47c996edacde9628ee",
+      "citation_occurrences": []
+    }
+  ],
+  "note": "Citation placement and claim support require the accompanying manual review. This file records the exact source snapshot and mechanical checks only.",
+  "review_phase": "final_after_R2_changes",
+  "manual_review_result": "All four requested changes verified; added R33 existential-elimination paragraph checked against Dechter attribution; no outstanding literature finding."
+}

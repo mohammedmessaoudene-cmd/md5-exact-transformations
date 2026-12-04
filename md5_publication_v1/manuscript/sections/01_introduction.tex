@@ -1,0 +1,89 @@
+\section{Introduction}\label{sec:introduction}
+An MD5 update can be reversed exactly when its other inputs are known.
+In a preimage problem, those inputs are themselves constrained by the rest
+of the computation. The research question is whether local inverses and
+their consequences can reduce the cost of locating a message with a
+prescribed digest. This requires a sound way to preserve candidate
+solutions and an accounting of the work needed to obtain and exploit
+the new constraints.
+
+MD5 provides a concrete setting for examining this issue. Its specification
+is public and elementary at the word level: modular additions, Boolean
+functions, rotations, and a fixed message schedule~\cite{rivest1992md5}.
+Each step can be inverted with respect to its oldest state word when the
+other inputs are known. Across the complete computation, however, the same
+message words are reused, and the unknown internal states must satisfy all
+steps simultaneously. The present report investigates several attempts to
+turn these local relations into useful restrictions on the input domain.
+
+The experiments concern standard MD5, including its initialization vector,
+padding, length encoding, and feedforward addition. They use short messages
+with at most 32 unknown input bits. This distinction is essential:
+evaluating all 64 steps on a small message domain is a full-computation
+experiment, but it is not an unrestricted 128-bit preimage attack.
+Throughout the report, \emph{full MD5} describes the computation being
+constrained, not the entropy of the candidate messages.
+
+The material is organized around three questions.
+First, can backward evaluation from a target reduce the work done for each
+candidate? A known step-43 rejection test provides a positive example.
+Second, can particular residual functions be separated into independent
+input parts or solved by a naive low-bit lifting procedure? Finite,
+checkable certificates refute specified proposals, while counterexamples
+keep these statements separate from claims about inversion hardness.
+Third, can exact local relations and global affine information exclude a
+whole input domain before it is enumerated? The implemented rules do so on
+a designed control family, but do not do so on the recorded MD5 pilot.
+
+\subsection{Purpose and scope of the contribution}
+The contribution is a reproducible case study with explicit claim
+boundaries. It provides a common cost contract for the selected experiments,
+a derivation and attribution of the early-rejection baseline, executable
+certificates with their quantifiers, and an account of the difference between
+internal constraint reduction and input-domain exclusion. It also preserves
+negative results and the cases used to adapt an implementation, so that
+confirmation data can be distinguished from development data.
+
+No new general MD5 inversion algorithm is claimed. The early-rejection
+condition was found to match a published Hashcat implementation during the
+publication audit~\cite{hashcat712}. Accordingly, its timing results are
+reported as a local comparison between declared scalar implementations.
+The formal arguments use standard algebraic and constraint-processing
+ideas. Their role is to justify the particular certificates and their
+scope, rather than to claim new general principles of algebra.
+
+\subsection{Relation to existing work}
+Preimage cryptanalysis of MD5 predates this study. Sasaki and Aoki developed
+a full-MD5 attack using meet-in-the-middle techniques and a conversion from
+pseudo-preimages to preimages~\cite{sasaki2009preimages}. More recent work by
+Guo et al.\ develops a rule-based dual-syncopation framework for ARX designs
+and reports improved theoretical results, including full-step
+MD5~\cite{guo2026dual}. These attacks address settings and costs different
+from exhaustive scans of short-message domains. The historical security
+discussion in RFC 6151 should therefore not be read as a current record
+table~\cite{turner2011md5}.
+
+Logical formulations of cryptanalysis and hash analysis have a substantial
+history~\cite{massacci2000logical,jovanovic2005logical}.
+SAT-based inversion is also established. De, Kumarasubramanian, and
+Venkatesan studied inversion attacks on hash functions using SAT
+solvers~\cite{de2007logical}. A recent parameterized SAT and
+Cube-and-Conquer study reports results for round-reduced hash functions,
+including a 29-step MD5 compression instance~\cite{zaikin2026preimage}.
+That setting is distinct from standard 64-step MD5. The use of XOR equations and Gaussian
+elimination in cryptographic solving is developed by Soos, Nohl, and
+Castelluccia~\cite{soos2009sat} and discussed alongside other preprocessing
+techniques by Biere, J\"arvisalo, and Kiesl~\cite{biere2021preprocessing}.
+Our propagation experiment belongs to this general family of reasoning
+methods; its status as a new implementation within a research project does
+not establish novelty relative to that literature.
+
+Variable elimination provides a complementary view. Its cost depends on
+the scopes and representations of intermediate relations, rather than just
+on the number of remaining variables~\cite{dechter1999bucket}. Affine
+relations and sound approximations have a long history in program
+analysis~\cite{karr1976affine,cousot1977abstract}. These connections motivate
+both the implementation and its controls. They also identify the relevant
+comparators for a future evaluation: optimized enumeration, appropriate
+SAT/XOR systems, and relation-based elimination methods on the same task.
+

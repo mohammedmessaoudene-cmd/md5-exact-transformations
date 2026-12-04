@@ -1,0 +1,31 @@
+{
+  "campaign_id": "R35_EXCLUSION_AFFINE_CONDITIONNELLE",
+  "cycles": [
+    {
+      "name": "proposal",
+      "verdict": "GAC cube rejection alone rejected as repeated R15/R33."
+    },
+    {
+      "name": "conditional-affine-closure",
+      "verdict": "Admitted after precise global parity plus local nonlinear feedback rule."
+    },
+    {
+      "name": "control",
+      "verdict": "Synthetic constructive exclusion, independently verified; scope limited to synthetic circuit."
+    },
+    {
+      "name": "pilot",
+      "verdict": "Six UNKNOWN_BUDGET; zero MD5 exclusions."
+    },
+    {
+      "name": "adaptation",
+      "verdict": "Exact DAG normal forms; five UNKNOWN_FIXPOINT, one UNKNOWN_BUDGET/PASSES; zero MD5 exclusions."
+    },
+    {
+      "name": "audit",
+      "verdict": "Finite checks passed; no compact generic proof trace; no cost benefit."
+    }
+  ],
+  "execution_status": "CHECKPOINT",
+  "scientific_status": "OPEN"
+}

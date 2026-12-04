@@ -1,0 +1,94 @@
+\RequirePackage[T1]{fontenc}
+\documentclass[10pt,journal,letterpaper]{IEEEtran}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm,bm}
+\usepackage{graphicx,booktabs,array}
+\usepackage{microtype}
+\usepackage{cite}
+\usepackage{xcolor}
+\usepackage[hyphens]{url}
+\usepackage[hidelinks,pdfencoding=auto,psdextra]{hyperref}
+\graphicspath{{figures/}}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}[proposition]{Lemma}
+\newtheorem{definition}[proposition]{Definition}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\rol}{\operatorname{ROL}}
+\newcommand{\ror}{\operatorname{ROR}}
+\newcommand{\mdfive}{\operatorname{MD5}}
+\newcommand{\aff}{\operatorname{aff}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\unknown}{\textsc{unknown}}
+\newcommand{\excluded}{\textsc{excluded}}
+\newcommand{\sat}{\textsc{sat}}
+\newcommand{\unsat}{\textsc{unsat}}
+\newcommand{\Rword}{\Z/2^{32}\Z}
+\DeclareMathOperator{\proj}{proj}
+\hypersetup{
+ pdftitle={Exact Transformations and Search Cost in MD5: A Reproducible Study on Short Messages},
+ pdfauthor={Mohammed Messaoudene},
+ pdfsubject={Research report; reproducible restricted-domain MD5 experiments},
+ pdfkeywords={MD5, preimage search, affine propagation, exact constraints, reproducibility}
+}
+\begin{document}
+\title{Exact Transformations and Search Cost in MD5:\\
+A Reproducible Study on Short Messages}
+\author{Mohammed Messaoudene\\
+{\normalfont\small Department of Electronics and Telecommunications,
+Universit\'e Belhadj Bouchaib -- A\"in T\'emouchent, Algeria}\\
+{\normalfont\small\href{mailto:mohammed.messaoudene@univ-temouchent.edu.dz}{mohammed.messaoudene@univ-temouchent.edu.dz}}%
+\thanks{Research report, version 1.0.0, December 4, 2026.
+Prepared in IEEEtran format; not peer reviewed and not an IEEE publication.}}
+\markboth{Research Report, Version 1.0.0, December 2026}
+{Messaoudene: Exact Transformations and Search Cost in MD5}
+\maketitle
+\begin{abstract}
+Exact reformulations of a cryptographic computation can expose useful
+constraints without making its inverse inexpensive. This report studies that
+distinction on standard, 64-step MD5 with short, explicitly encoded messages.
+It combines a derivation of a known early-rejection filter, finite certificates
+against specified residual decompositions, and a cost-accounted evaluation of
+exact relation elimination and affine propagation. The step-43 filter is
+algebraically equivalent to an optimization already present in Hashcat 7.1.2;
+its rederivation is not claimed as a new attack. In six held-out targets with
+24 free input bits, its median target-wise speed ratio over the declared
+step-61 scalar reference is 1.422, while every input candidate is still
+visited. Structural certificates rule out selected identities of named
+residual functions; an explicit counterexample shows why these certificates
+do not establish hardness of their zero sets. A separate propagation pilot
+uses one fresh four-byte MD5 target and six nested or paired domains. Neither
+its original implementation nor its adapted implementation excludes a domain
+or produces a preimage. A structured synthetic control admits compact group
+exclusion, establishing a logical capability that does not transfer to the
+tested MD5 instances. The accompanying artifact preserves raw receipts,
+reconstructs the reported comparisons, and separates exact claims, finite
+observations, and unresolved questions. The resulting study identifies where
+algebraic simplification yields a measured local saving and where its cost
+fails to produce effective search reduction.
+\end{abstract}
+\begin{IEEEkeywords}
+MD5, preimage search, affine propagation, exact constraints, reproducibility,
+negative results.
+\end{IEEEkeywords}
+\input{sections/01_introduction}
+\input{sections/02_model}
+\input{sections/03_filter}
+\input{sections/04_certificates}
+\input{sections/05_affine}
+\input{sections/06_results}
+\input{sections/07_discussion}
+\input{sections/08_reproducibility}
+\input{sections/09_conclusion}
+\section*{AI assistance and review provenance}
+OpenAI ChatGPT was used for mathematical discussion, programming, drafting,
+bibliographic checks, and internal review. The review records identify
+model-assisted checks and distinguish them from executable verification.
+These checks are not external peer review or independent reproduction by a
+separate research team. Publication decisions and the final responsibility
+for the manuscript remain with the named author.
+\bibliographystyle{IEEEtran}
+\IEEEtriggeratref{13}
+\bibliography{references}
+\end{document}
+

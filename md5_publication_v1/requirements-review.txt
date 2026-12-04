@@ -1,0 +1,5 @@
+# Optional visual and metadata review tools used during assembly.
+-r requirements.txt
+PyMuPDF==1.26.6
+PyYAML==6.0.3
+

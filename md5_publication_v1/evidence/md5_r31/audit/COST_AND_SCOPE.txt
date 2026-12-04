@@ -1,0 +1,119 @@
+R31 — PROTOCOLE DE CONTRE-REVUE : COÛT ET PORTÉE
+
+1. CE QU'EXIGE UNE RENCONTRE AU MILIEU À DEUX LISTES
+
+Écrire x=u+2^16 v est une bijection de représentation. Cela ne prouve pas
+qu'il existe des clés peu coûteuses A_Y(u) et B_Y(v) pour lesquelles
+MD5(x)=Y équivaut à A_Y(u)=B_Y(v), suivie éventuellement d'un petit nombre
+de vérifications. Le calcul de chaque clé doit utiliser un seul côté.
+Une clé obtenue après énumération de tous les couples n'apporte pas le gain.
+
+Le coût à mesurer est :
+  construction des deux listes + stockage + appariement + candidats parasites
+  + conditions de compatibilité + contrôle MD5 complet.
+Une séparation partielle n'est utile que si les parasites restent maîtrisés.
+Des bits supposés indépendants doivent le rester pour toutes les branches
+retenues, y compris les retenues d'addition et les réemplois de mots.
+
+2. CE QUE LES CERTIFICATS DE RECTANGLES PROUVENT
+
+Dans un groupe abélien, toute identité R(u,v)=A(u)+B(v) satisfait
+  R(u0,v0)-R(u1,v0)-R(u0,v1)+R(u1,v1)=0.
+Un seul rectangle non nul réfute donc cette identité sur le domaine entier.
+Pour XOR, le signe moins est identique au plus.
+
+Si les différences croisées XOR du résidu vectoriel engendrent F2^32,
+aucune projection linéaire de sortie non nulle ne peut être séparée en
+une fonction de u XOR une fonction de v. Une matrice témoin de rang 32
+est un certificat exact ; aucune extrapolation probabiliste n'est requise.
+
+Pour le résidu additif modulo 2^32, un rectangle de différence impaire
+réfute aussi toute identité lambda*R=A(u)+B(v) avec lambda non nul,
+car une différence impaire est inversible modulo 2^32.
+
+Ces preuves concernent des IDENTITÉS DES RÉSIDUS, pour des partitions et
+cibles précisément déclarées. Elles ne réfutent pas toutes les autres
+représentations de l'ENSEMBLE DE ZÉROS, ni tous les changements de variables,
+ni toutes les rencontres au milieu possibles.
+
+3. CONTRÔLE QUI EMPÊCHE UNE CONCLUSION EXCESSIVE
+
+Sur u,v dans 0..65535, définir :
+  R(u,v)=0 si u=v ;
+  R(u,v)=2^(u-1) si1<=u<=32 et v=u+32 ;
+  R(u,v)=1 autrement.
+
+L'ensemble de zéros est exactement u=v : dans les deux autres branches,
+la valeur est toujours non nulle. Il possède donc immédiatement la clé
+A(u)=u, B(v)=v et une paramétrisation x=u+2^16*u.
+
+Pour les rectangles (0,0),(i+1,0),(0,i+33),(i+1,i+33), i=0..31,
+les différences XOR valent2^i : rang 32. La première différence additive
+vaut-1 modulo 2^32 : elle est impaire. Ce résidu satisfait donc les deux
+critères de non-séparabilité ci-dessus, tout en ayant des zéros très faciles.
+Le programme audit_certificates.py exécute ce contrôle indépendamment.
+
+4. LA COMPATIBILITÉ AVEC UN RELÈVEMENT DES BITS FAIBLES
+
+Une fonction compatible avec un relèvement 2-adique naturel doit satisfaire
+  x=y modulo 2^k => R(x)=R(y) modulo 2^k.
+Une paire qui viole cette implication réfute cette compatibilité précise.
+Cela ne réfute pas tout relèvement possible dans d'autres coordonnées,
+ni une méthode qui mémorise des branches de retenues supplémentaires.
+
+5. VALIDATION DES SOLVEURS
+
+full64 : contraintes du digest complet128 bits.
+boundary46 : quatre mots de frontière, équivalents au digest complet
+  par les étapes inverses et le même message candidat.
+filter43 : une condition nécessaire de 32 bits. Chaque modèle est rehaché,
+  et les faux candidats doivent être bloqués ou raffinés avant la suite.
+
+Contrôles obligatoires : exactitude des constantes, padding de quatre octets,
+bits de poids fort fixés à zéro pour les domaines16/24 bits, extraction du
+modèle, rehash indépendant, conservation des candidats valides après blocage.
+
+Le temps total comprend construction, parsing, résolution, toutes les
+requêtes de raffinement, validation et nettoyage mesuré. Une limite de
+solveur est approximative ; conserver le temps réel, pas seulement le délai
+demandé. La construction du programme et la compilation sont des coûts
+amortissables séparés, sans les présenter comme inexistants.
+
+Si un solveur réussit, comparer à une référence sur LA MÊME cible et avec
+le même arrêt : premier témoin ou totalité du domaine. Comparer une première
+préimage avec le temps d'un parcours exhaustif entier donne un avantage biaisé.
+Une politique sélectionnée sur les résultats doit être confirmée sur de
+nouvelles cibles ; ne pas transformer la sélection du meilleur essai en preuve.
+
+L'absence de boucle d'énumération explicite n'implique pas un coût faible.
+Les décisions et conflits SAT ne sont pas des nombres de messages complets
+testés. UNKNOWN, budget épuisé et UNSAT restent des catégories distinctes.
+
+6. LE PRIX D'UNE CONVERSION PSEUDO-PRÉIMAGE VERS IV FIXÉ
+
+Ce paragraphe est un modèle de coût conditionnel, pas une borne universelle
+sur MD5. Supposons un algorithme donnant un couple (H,M) vérifiant C(H,M)=Y
+au coût2^k, et que N résultats donnent N états H distincts et utilisables.
+Si le raccord depuis l'IV réel atteint ces états comme des valeurs uniformes
+de n bits, le coût de la stratégie de raccord est approximativement
+  T(N)=N*2^k+2^n/N.
+Il est minimal pour N=2^((n-k)/2), avec T≈2^(1+(n+k)/2).
+
+Sous ces hypothèses, gagner2 bits sur k ne gagne qu'un bit sur ce coût de
+préimage à IV fixé. Le contrôle du bourrage et des longueurs demeure requis.
+Même un coût pseudo-préimage nullement exponentiel ne supprimerait pas
+automatiquement le raccord générique : pour n=128 et k=0, ce modèle coûte
+encore de l'ordre2^65. Ce n'est pas une preuve qu'une autre stratégie est
+impossible, mais une raison précise de chercher un mécanisme de raccord utile.
+
+7. CATÉGORIES DE VERDICT
+
+VERIFIED_MODEL : un témoin de solveur est un vrai MD5 dans le domaine déclaré.
+COST_BENEFIT : gain total confirmé face à une référence équitable.
+RESIDUAL_CLASS_EXCLUDED : certificat exact contre une classe précise d'identités.
+UNKNOWN_BUDGET : aucune conclusion de résolution dans le délai exécuté.
+GENERAL_INVERSE : exige portée appropriée, méthode réutilisable et coût favorable.
+
+Il est possible d'avoir VERIFIED_MODEL sans COST_BENEFIT, ou des exclusions
+exactes accompagnées de UNKNOWN_BUDGET. Ces résultats ne sont ni un succès
+général, ni une preuve d'impossibilité générale.

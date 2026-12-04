@@ -1,0 +1,46 @@
+{
+  "campaign": "R35",
+  "date": "2026-12-04",
+  "decision": "ADMISSIBLE_AS_DISTINCT_EXPERIMENT_WITH_SCOPE_LIMITS",
+  "hypothesis_path": "md5_r35/theory/HYPOTHESE_R35.md",
+  "audit_path": "md5_r35/history/AUDIT_NON_REPETITION_R35.md",
+  "hypothesis_summary": "Maintenir un système affine global E de conséquences nécessaires, le projeter sur le scope de chaque facteur, filtrer le support local exact par les équations projetées, calculer les conséquences affines de la table filtrée, puis les réinjecter dans E. L'affine hull est une sur-approximation assumée; le facteur exact reste disponible et n'est jamais remplacé par l'enveloppe.",
+  "admissibility_basis": [
+    "Une table conditionnelle exacte vide certifie que le sous-cube est impossible sous les contraintes courantes.",
+    "Toute ligne de l'affine hull du support filtré est une conséquence nécessaire; son ajout à E préserve les solutions si les projections et supports sont exacts.",
+    "La boucle de rétroaction décrite n'a pas été trouvée dans les rapports R15, R25 ou l'implémentation/rapport R33 explicitement lus."
+  ],
+  "nearest_prior_work": {
+    "R15": "Généralisation de contradictions UNSAT par noyaux/hypothèses pour exclure des cubes; aucune clôture par affine hull de tables exactes conditionnées n'est décrite dans le rapport lu.",
+    "R25": "Marginales sum-product/max-product et regroupements exacts locaux jusqu'à six bits; aucune projection de l'espace affine global suivie d'une réinjection de l'affine hull conditionnel n'est rapportée.",
+    "R33": "GAC unaire, détection d'alias binaires égalité/inégalité, jointures exactes; compression affine après construction des choix d'extension, sans modification des facteurs. Le texte anti-répétition envisage l'extraction/élimination XOR comme critère futur, donc la nouveauté porte sur la boucle de clôture conditionnelle précise, non sur les parités en général.",
+    "R34": "Résumé seulement disponible : témoins Skolem compacts ne garantissant pas une compatibilité facile; 256 prédicats synthétiques, aucune préimage. Le dossier primaire R34 est absent de l'espace de travail consulté; aucune conclusion au-delà de ce résumé."
+  },
+  "required_soundness_conditions": [
+    "E ne contient que des conséquences affines démontrées de toute solution du problème sous le cube courant.",
+    "Les occurrences répétées d'un même fil partagent la même colonne.",
+    "La projection affine sur chaque scope est correcte, ou partielle dans le sens d'un sur-ensemble conservateur.",
+    "Chaque support local interrogé est complet et exact; T est l'intersection du support original avec les affectations satisfaisant les prémisses projetées.",
+    "Seules les équations valides sur toutes les lignes de T sont ajoutées à E; les tables exactes ne sont jamais remplacées par leurs affine hulls.",
+    "Le statut de point fixe cohérent ou de budget dépassé est UNKNOWN, jamais SAT/UNSAT global par défaut.",
+    "L'exactitude du circuit MD5 standard complet est auditée indépendamment : IV, padding, longueur, 64 étapes, feed-forward et digest 128 bits."
+  ],
+  "limitations": [
+    "Le contrôle synthétique positif ne démontre pas l'activation ou le bénéfice sur MD5.",
+    "L'absence de contradiction à un point fixe ne prouve pas l'existence d'une solution.",
+    "Les coûts de projection, filtrage des supports, calcul d'enveloppes, provenance et vérification peuvent excéder l'énumération; ils doivent tous être mesurés contre la référence directe sur les mêmes cubes.",
+    "La revue anti-répétition est ciblée, non exhaustive des archives. R34 n'a été connu que par un résumé de mission."
+  ],
+  "directly_read_sources": [
+    "md5_r35/theory/HYPOTHESE_R35.md",
+    "md5_r32/history/R15/RAPPORT_R15.md",
+    "md5_r32/history/R25_from_archive/RAPPORT.md",
+    "md5_r33/engine/exact.py",
+    "md5_r33/PROOF_AND_COST_CONTRACT.txt",
+    "md5_r33/history/ANTI_REPETITION.txt",
+    "md5_r33/prompts/CONTEXTE_COMPACT.txt"
+  ],
+  "R34_source_status": "Only a compact summary provided by the mission was available; no local R34 report/dossier was found in the inspected workspace.",
+  "execution_status": "NO_NEW_TESTS_OR_PREIMAGE_SEARCHES",
+  "claims_of_success": false
+}

@@ -1,0 +1,67 @@
+R31 — BRANCHE DE RÉSOLUTION SYMBOLIQUE DE LA RELATION R30
+
+Objet exact
+Messages de quatre octets, x.to_bytes(4,'little'). Un domaine de b bits fixe les
+32-b bits supérieurs à zéro, sans changer la longueur du message. Tous les
+digests et les validations finales sont MD5 standard complet, sur 128 bits.
+
+Modèles
+full64 : les 64 transitions de mots du RFC et quatre égalités au digest cible,
+après soustraction de l'IV mot par mot. Aucun tour ni bit final n'est omis.
+
+boundary46 : les étapes 50..64 sont inversées depuis le digest avec les mots
+de padding connus. Les étapes 49,48,47 sont ensuite inversées symboliquement :
+  b45=C49-x ; b44=A48-(B48 xor b45) ;
+  b43=A47-(q46 xor b45 xor b44).
+Les quatre conditions Q43=b43, Q44=b44, Q45=b45, Q46=q46 imposent l'état complet
+après le pas46. Le suffixe47..64 est bijectif pour tout x fixé. Ces quatre
+conditions sont donc nécessaires ET suffisantes pour le digest complet.
+La formulation forward ne contient plus que46pas, mais le suffixe est pris en
+compte exactement dans les valeurs cibles, dont certaines dépendent de x.
+
+filter43 : seule la condition Q43=b43 est imposée au moteur SAT. Un modèle
+obtenu est vérifié par hashlib sur les128bits. Un faux candidat est bloqué par
+x!=valeur, puis le moteur reprend dans le budget restant. Il s'agit d'un
+raffinement exact par exclusion de candidats invalides. Il n'exclut aucune
+préimage. L'absence de modèle de ce filtre exclurait toute préimage dans le
+domaine ; un verdict UNKNOWN ne permet aucune conclusion d'insatisfaisabilité.
+
+Équivalences de bits
+Les additions et soustractions sont des opérations BitVec32, donc modulo2^32.
+Les XOR, AND, NOT et rotations préservent exactement la définition de MD5.
+Les bits libres sont déclarés comme un BitVec de largeur b puis étendus par
+zéros ; il n'y a aucune approximation flottante.
+
+Protocole de coût
+Un essai inclut génération du SMT-LIB, parsing, préparations et tous les appels
+au solveur, puis rehash final. Le timeout concerne le temps total restant,
+pas un budget réinitialisé à chaque faux modèle. Le moteur peut dépasser
+légèrement un timeout avant de rendre la main ; la durée réelle est conservée.
+Le solveur reçoit seulement cible, domaine et méthode. Les sources des cibles
+sont écrites dans private_control par le générateur et ne sont pas lues par
+run_case.py. Ce cloisonnement logiciel n'est pas un aveugle externe.
+
+La campagne et son repli sont fixés dans POLICY.json avant génération :
+trois modèles sur une cible16bits (30s chacun), puis modèle retenu sur deux
+nouvelles cibles24/32bits (60s chacune). Si aucun pilote n'est résolu, le repli
+déclaré est boundary46, une équivalence complète plus courte que full64.
+Ces nouveaux essais ne sont pas appelés confirmations d'un gain si aucun gain
+pilote n'existe : ils mesurent le comportement sur des domaines plus grands.
+
+Les statistiques Z3 décrivent les décisions, propagations et conflits internes.
+Elles ne sont pas un nombre de messages MD5 complets parcourus. Une absence de
+boucle for sur tous les x ne prouve ni une réduction du coût ni une réduction
+d'exposant. Pour un succès, il faudrait comparer à une recherche R30 arrêtée
+elle aussi à la première préimage, sur le même domaine et la même cible.
+
+Ressource et dépendance
+Bibliothèque déjà installée libz3.so.4, version4.13.3.0 ; aucun module Python
+Z3, solveur supplémentaire, service payant ou GPU utilisé. L'adaptateur ctypes
+utilise le C API documenté à https://z3prover.github.io/api/html/group__capi.html.
+L'interface générale Z3 QF_BV est employée, sans nouvelle stratégie cryptanalytique.
+
+Audits
+MODEL_FIXED_AUDIT.json : quinze témoins32bits forcés, trois formulations.
+MODEL_AUDIT.json : dix-huit contrôles à16/24/32bits, avec témoins forcés et
+digests volontairement faux, plus un contrôle de blocage incrémental d'un modèle.
+Ces audits n'entrent pas dans le nombre de préimages découvertes.

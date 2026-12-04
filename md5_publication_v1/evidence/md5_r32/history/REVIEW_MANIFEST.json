@@ -1,0 +1,10 @@
+{
+  "AUDIT_HISTORIQUE.md": "dcf13af0ba9bcdce9b071a3053cc9b8e0f8f61e7c9a55b2f246461115bae411a",
+  "HISTORY_COVERAGE.json": "130fa01d20ebeddca725f961f52dc645a9c2a5f68a48a412c10da743c53491f7",
+  "CAMPAIGN_MATRIX.md": "3631a4d8bf678de1bf0d05088c839bc12cc5e6ea6167017f53a31ec7bbd6646c",
+  "ARCHIVE_PROVENANCE.json": "67a33c5840c512ee5c0a080dac5c5c969d417514e011a282198d6ad32f6791c4",
+  "build_coverage.py": "ee8c5cfe606c354c6ff10ebda20f231250197e603ae6be417479a9ffc081d0df",
+  "extract_history.py": "385cef96cbce929ac4b06e3205e369cf63c7afd07e4d79715122cf92c8671a21",
+  "width_probe/scope_probe.py": "f07b49b4d393992eb7f224b73e4a846b34c177380086a1906ffc08afc1be3562",
+  "width_probe/SUMMARY.json": "d320133b21b7177a0dc7bcc4eb63a8ab516e76b4af91b0e8ad33aab74f30eb71"
+}

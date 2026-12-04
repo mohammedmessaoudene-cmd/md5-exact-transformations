@@ -1,0 +1,45 @@
+{
+  "scope": "exact residual-function identities on fixed four-byte numeric MD5",
+  "elapsed_seconds": 0.2746861609998632,
+  "distinct_forward_evaluations": 5604,
+  "all_cases_xor_full_rank": true,
+  "all_cases_have_odd_additive_rectangle": true,
+  "all_dyadic_orders_rejected": true,
+  "generality": "No universal hardness conclusion; no preimage-search claim.",
+  "cases": 36,
+  "targets": 3,
+  "cuts": [
+    43,
+    44,
+    45,
+    46
+  ],
+  "partitions": [
+    "low16_high16",
+    "low8_high24",
+    "even16_odd16"
+  ],
+  "rectangle_trials": 1209,
+  "independent_rows": 1152,
+  "dyadic_violations": 372,
+  "positive_controls": [
+    {
+      "partition": "low16_high16",
+      "xor_separable_passes": 128,
+      "modular_separable_passes": 128,
+      "mixed_product_rejected": true
+    },
+    {
+      "partition": "low8_high24",
+      "xor_separable_passes": 128,
+      "modular_separable_passes": 128,
+      "mixed_product_rejected": true
+    },
+    {
+      "partition": "even16_odd16",
+      "xor_separable_passes": 128,
+      "modular_separable_passes": 128,
+      "mixed_product_rejected": true
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+R31 — RÉSOUDRE LES RELATIONS AU LIEU DE PARCOURIR TOUS LES CANDIDATS
+Continuation de la mission R30. Recherche privée, sans affiliation DARPA.
+
+OBJECTIF
+Le but final est une méthode générale de préimage MD5 complet à coût raisonnable.
+R30 a établi un gain constant de calcul sur des entrées courtes. R31 examine la
+pièce encore manquante : produire les solutions sans visiter chaque entrée.
+L'existence de f(x) et la correction des inverses locaux sont acquises ; elles
+ne sont pas comptées une nouvelle fois comme des découvertes d'inversion.
+
+DOMAINE EXPLICITE
+Un entier x est encodé sur exactement quatre octets little-endian. MD5 conserve
+ses 64 étapes, son IV standard, son padding et ses 128 bits de sortie. Certains
+essais restreignent les bits libres à 16 ou 24 ; les octets de poids fort sont
+alors fixés à zéro. La portée générale n'est pas obtenue par cette restriction.
+
+RELATIONS DE DÉPART
+Après inversion du suffixe connu, la cible Y détermine q46, q47, q48 et q49.
+Le dernier usage du mot x fournit Q45(x)+x=C49(Y), modulo 2^32.
+Les relations rétrogrades donnent aussi b44(x;Y) et b43(x;Y).
+Le filtre Q43=b43 est nécessaire. La conjonction des quatre égalités
+Q43=b43, Q44=b44, Q45=b45, Q46=q46 est équivalente au MD5 complet.
+Un filtre seul exige une validation finale du digest et le rejet de faux modèles.
+
+ORGANISATION
+Coordinateur : articulation des branches, relèvement bit par bit, décision.
+Agent résolution : modèles exacts, solveur natif, statistiques et coût.
+Agent structure : certificats de séparation des variables pour un appariement.
+Agent auditeur : oracle distinct, contre-exemples, portée logique et coût.
+Les agents sont des logiciels. Les moyens réels sont ceux de cet environnement.
+
+BRANCHE A — RÉSOLUTION SYMBOLIQUE
+Comparer full64, frontière équivalente 43–46 et filtre43 avec raffinement.
+Les cibles sont générées séparément ; le moteur ne reçoit pas leurs préimages.
+Conserver budget, préparation, statut, compteurs SAT, requête et version.
+Une réponse UNKNOWN ou une interruption ne signifie pas UNSAT.
+Les tests à x fixé vérifient l'encodage, pas une inversion.
+Une adaptation de compilation peut être motivée par un diagnostic mesuré de
+croissance du circuit ; garder ses sources et résultats séparés du protocole gelé.
+Une méthode sans boucle explicite sur x n'est pas automatiquement plus rapide.
+
+BRANCHE B — SÉPARATION POUR UNE RENCONTRE AU MILIEU
+Pour une bipartition x=(u,v), rechercher des identités de résidu de la forme
+R(u,v)=A(u) xor B(v), ou R(u,v)=A(u)+B(v) modulo 2^32.
+La différence sur les quatre coins d'un rectangle doit alors s'annuler.
+Des témoins exacts suffisent à réfuter une identité ; il n'est pas nécessaire
+d'échantillonner tout le domaine. Le rang des différences XOR peut exclure
+toutes les projections linéaires non nulles du résidu dans la classe annoncée.
+Une différence additive impaire peut exclure tous ses multiples scalaires
+non nuls modulo 2^32.
+Étendre aux partitions seulement si un certificat couvre réellement les cas.
+Ne jamais en déduire l'absence d'une autre équation équivalente aux seuls zéros.
+
+BRANCHE C — RECONSTRUCTION BIT PAR BIT
+Pour résoudre modulo 2, puis 4, puis 8, vérifier d'abord que la valeur de R(x)
+modulo 2^k ne dépend que de x modulo 2^k. Sans cette propriété, un préfixe bas
+peut être rejeté alors que des bits hauts complètent une vraie solution.
+Construire des paires certifiant les dépendances de chaque bit du résidu.
+Si chaque bit dépend de tous les bits d'entrée, aucune simple permutation des
+positions ne rend ce résidu triangulaire. Cela ne couvre pas un changement
+non linéaire de coordonnées ou une autre représentation des solutions.
+Tester le relèvement sur une fonction triangulaire inversible connue, puis
+contrôler explicitement la conservation de préimages réelles de MD5.
+
+CONTRE-EXEMPLES OBLIGATOIRES
+Un graphe de dépendances dense peut appartenir à une fonction facilement
+inversible : fournir un contrôle Feistel et son inverse algébrique.
+Un résidu non séparable peut avoir un ensemble de zéros facilement séparable :
+fournir un contre-exemple. Ces contrôles empêchent une fausse preuve de dureté.
+
+BOUCLE ET DÉCISION
+Formuler une hypothèse précise → donner sa conséquence vérifiable → exécuter
+le test ou le solveur → auditer → corriger une erreur ou adapter une branche
+si un diagnostic concret le justifie → figer et publier le résultat réel.
+Conserver la différence entre :
+- transformation exacte ;
+- certificat réfutant une famille précise de raccourcis ;
+- préimage effectivement obtenue ;
+- avantage de coût confirmé ;
+- inversion générale et pratique.
+
+CRITÈRE DE SUCCÈS GLOBAL
+Une méthode effectivement construite, capable de produire des préimages sur
+un domaine substantiel annoncé, avec coût total favorable et contrôle indépendant.
+Ni le nombre d'agents, ni un prompt plus long, ni une équation plus compacte
+ne peuvent remplacer ce critère. Aucune découverte ni exécution infinie n'est
+garantie. Un résultat limité est livré comme tel, sans faux succès et sans
+conclusion d'impossibilité générale.
+
+LIVRAISON
+Code, preuves, témoins exacts, sources des contrôles, protocoles des sous-branches,
+statistiques brutes, audit et verdict. Aucun besoin d'une confirmation utilisateur
+pour les calculs déjà autorisés. Aucune publication ou communication externe.

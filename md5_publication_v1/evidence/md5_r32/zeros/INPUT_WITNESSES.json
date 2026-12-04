@@ -1,0 +1,110 @@
+[
+  {
+    "id": "lifting_0",
+    "target_hex": "6fa71124fde06d193545d236c6588ca2",
+    "cut": 43,
+    "k": 2,
+    "true_root": 3753444709,
+    "truncated_prefix": 1,
+    "residual_low_k_bits": 2
+  },
+  {
+    "id": "lifting_0",
+    "target_hex": "6fa71124fde06d193545d236c6588ca2",
+    "cut": 44,
+    "k": 1,
+    "true_root": 3753444709,
+    "truncated_prefix": 1,
+    "residual_low_k_bits": 1
+  },
+  {
+    "id": "lifting_0",
+    "target_hex": "6fa71124fde06d193545d236c6588ca2",
+    "cut": 45,
+    "k": 6,
+    "true_root": 3753444709,
+    "truncated_prefix": 37,
+    "residual_low_k_bits": 32
+  },
+  {
+    "id": "lifting_0",
+    "target_hex": "6fa71124fde06d193545d236c6588ca2",
+    "cut": 46,
+    "k": 2,
+    "true_root": 3753444709,
+    "truncated_prefix": 1,
+    "residual_low_k_bits": 2
+  },
+  {
+    "id": "lifting_1",
+    "target_hex": "58eae27e5fa2c56f37a55cce0f17d8ce",
+    "cut": 43,
+    "k": 3,
+    "true_root": 1097072342,
+    "truncated_prefix": 6,
+    "residual_low_k_bits": 5
+  },
+  {
+    "id": "lifting_1",
+    "target_hex": "58eae27e5fa2c56f37a55cce0f17d8ce",
+    "cut": 44,
+    "k": 3,
+    "true_root": 1097072342,
+    "truncated_prefix": 6,
+    "residual_low_k_bits": 5
+  },
+  {
+    "id": "lifting_1",
+    "target_hex": "58eae27e5fa2c56f37a55cce0f17d8ce",
+    "cut": 45,
+    "k": 2,
+    "true_root": 1097072342,
+    "truncated_prefix": 2,
+    "residual_low_k_bits": 2
+  },
+  {
+    "id": "lifting_1",
+    "target_hex": "58eae27e5fa2c56f37a55cce0f17d8ce",
+    "cut": 46,
+    "k": 2,
+    "true_root": 1097072342,
+    "truncated_prefix": 2,
+    "residual_low_k_bits": 3
+  },
+  {
+    "id": "lifting_2",
+    "target_hex": "7194f9aa03cdc91df6877de9287652c2",
+    "cut": 43,
+    "k": 2,
+    "true_root": 3669352699,
+    "truncated_prefix": 3,
+    "residual_low_k_bits": 2
+  },
+  {
+    "id": "lifting_2",
+    "target_hex": "7194f9aa03cdc91df6877de9287652c2",
+    "cut": 44,
+    "k": 1,
+    "true_root": 3669352699,
+    "truncated_prefix": 1,
+    "residual_low_k_bits": 1
+  },
+  {
+    "id": "lifting_2",
+    "target_hex": "7194f9aa03cdc91df6877de9287652c2",
+    "cut": 45,
+    "k": 3,
+    "true_root": 3669352699,
+    "truncated_prefix": 3,
+    "residual_low_k_bits": 4
+  },
+  {
+    "id": "lifting_2",
+    "target_hex": "7194f9aa03cdc91df6877de9287652c2",
+    "cut": 46,
+    "k": 1,
+    "true_root": 3669352699,
+    "truncated_prefix": 1,
+    "residual_low_k_bits": 1
+  }
+]

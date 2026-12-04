@@ -1,0 +1,125 @@
+RETRAIT EXACT D’UN SUFFIXE MD5 COMMUN — PREUVE ET LIMITES
+
+Objet
+Ce document dérive une réduction constante du coût de vérification d’un candidat
+pour le MD5 complet, sur un domaine dont les derniers mots utilisés sont connus.
+Il ne fournit pas un inverse général et ne réduit pas le nombre de candidats du
+domaine avant leur examen. Il n’est pas revendiqué comme une nouveauté scientifique.
+
+Convention
+Les calculs sur les mots sont modulo 2^32. Les étapes sont numérotées de 1 à 64.
+Le message est un octet-string de longueur fixe L <= 55, avec le padding MD5 exact.
+Un entier x est encodé sur exactement L octets little-endian. Le digest est décodé
+en quatre mots little-endian dans l’ordre A,B,C,D du RFC1321.
+
+Q[-3]=IV_A, Q[-2]=IV_D, Q[-1]=IV_C, Q[0]=IV_B.
+Q[i] = Q[i-1] + ROL_s(i)(Q[i-4] + phi_i(Q[i-1],Q[i-2],Q[i-3])
+                        + M[g(i)] + T[i]).
+Après i étapes, l’état de la boucle à permutation des registres est
+(Q[i-3], Q[i], Q[i-1], Q[i-2]). Après64 étapes, la permutation cumulée est nulle.
+
+1. Inversion d’une étape
+Depuis Q[i], Q[i-1], Q[i-2], Q[i-3], et le mot de message utilisé, on obtient
+Q[i-4] = ROR_s(i)(Q[i]-Q[i-1])
+         - phi_i(Q[i-1],Q[i-2],Q[i-3]) - M[g(i)] - T[i].
+Cette expression est exacte : rotation et addition modulo2^32 sont bijectives
+lorsque leurs autres arguments sont fixés.
+
+2. Préparation de la cible
+Pour une cible digest y, soustraire mot par mot l’IV connu :
+Q61 = y_A-IV_A; Q64 = y_B-IV_B; Q63 = y_C-IV_C; Q62 = y_D-IV_D.
+Attention : il ne s’agit pas d’une soustraction unique sur un entier128 bits.
+
+Soit U l’ensemble des indices des mots qui peuvent varier dans le domaine.
+Soit ell la dernière étape qui utilise un mot d’indice dans U.
+Remonter les étapes64,63,...,ell+1 grâce aux mots communs du domaine donne
+un état cible constant (Q[ell-3],Q[ell],Q[ell-1],Q[ell-2]).
+Toutes les étapes du suffixe sont bijectives. Donc, pour tout candidat du domaine,
+MD5(candidat)=y si et seulement si son état après ell étapes égale cet état cible.
+Cette équivalence conserve le digest complet128 bits et les64 étapes de MD5.
+
+3. Premier filtre sans calcul candidat rétrograde
+Les quatre mots de cet état sont produits successivement aux étapes ell-3 à ell.
+Comparer le premier dès l’étape ell-3 permet un rejet exact et anticipé.
+Un candidat qui passe ce filtre peut être vérifié par les trois étapes suivantes
+ou par une implémentation de référence du MD5 complet.
+Le filtre est nécessaire mais ne constitue pas seul une égalité du digest complet.
+
+4. Franchir le dernier pas variable
+Les quatre Q de la frontière ell sont connus. Le pas ell s’inverse donc sous la
+forme Q[ell-4] + M[g(ell)] = C_ell, avec
+C_ell = ROR_s(ell)(Q[ell]-Q[ell-1])
+        -phi_ell(Q[ell-1],Q[ell-2],Q[ell-3])-T[ell].
+C_ell se prépare une fois par cible. Le candidat ne paie qu’une addition ou
+soustraction, puis compare à la valeur obtenue après ell-4 pas directs.
+En ajoutant les trois égalités Q[ell-3],Q[ell-2],Q[ell-1] avec leur cible,
+on obtient encore une condition nécessaire et suffisante du digest complet :
+la quatrième égalité Q[ell] est impliquée par l’équation du pasell.
+
+5. Cas où seul M0 varie : filtres46,45,44,43
+Le dernier usage de M0 est au pas49; les pas50 à64 sont communs.
+Après leur inversion, q46,q47,q48,q49 sont des constantes cible.
+Définir :
+C49 = ROR_6(q49-q48) - I(q48,q47,q46) - T49.
+A48 = ROR_23(q48-q47) - M2 - T48.
+B48 = q47 xor q46.
+A47 = ROR_16(q47-q46) - M15 - T47.
+Les prédictions rétrogrades dépendantes du candidat sont :
+b45 = C49-M0.
+b44 = A48-(B48 xor b45).
+b43 = A47-(q46 xor b45 xor b44).
+
+Chaque égalité Q45=b45, Q44=b44 ou Q43=b43 est nécessaire. Un test final MD5
+reste requis pour les survivants si les autres mots de la frontière ne sont
+pas comparés. Calculer b45 nécessite1 opération modulaire; b44 en nécessite3
+au total; b43 en nécessite6 au total (XOR et soustractions comptées séparément).
+Ces coûts sont des comptes algébriques, pas une garantie de temps processeur.
+Pour L=3, M0=x+0x80000000; la constante de padding peut être absorbée dans C49.
+Pour L=4, M0=x et M1=0x80.
+
+6. Longueurs et seuils, lorsque tous les octets sont variables
+L=1..4 : U={0}, ell=49; premier filtre frontière46; filtre affine45.
+L=5..8 : U={0,1}, ell=56; premier filtre frontière53; filtre affine52.
+L=9..36 : U={0,...,ceil(L/4)-1}, ell=63; frontière60; affine59.
+L=37..55 : ell=64; frontière61; affine60.
+Les derniers usages par mot0..15 sont :
+49,56,63,54,61,52,59,50,57,64,55,62,53,60,51,58.
+Pour un domaine à positions variables différentes, prendre le maximum de cette
+liste sur les mots effectivement variables; la longueur seule ne suffit plus.
+
+7. Comparateur et coût
+Le comparateur naïf effectue64 pas par candidat. Un comparateur plus pertinent
+compare le premier mot final dès le pas61, puis finit seulement les survivants.
+Pour N candidats, le filtre frontière de M0 seul effectue46N pas directs,
+15 pas rétrogrades par cible, des comparaisons et le coût des survivants.
+Le rapport asymptotique des seuls comptes de pas est64/46 contre naïf,61/46
+contre premier rejet au pas61. Le filtre45 ajoute une opération par candidat.
+Les filtres44 et43 ajoutent3 et6 opérations respectivement. Il faut les mesurer.
+La préparation doit être comptée, ainsi que la validation complète des survivants.
+La probabilité2^-32 de franchir un filtre n’est pas une preuve pour MD5; seule
+la fréquence réellement mesurée doit être utilisée dans le compte expérimental.
+L’égalité des ensembles de solutions est démontrée sans hypothèse aléatoire.
+
+8. Ce qui reste inchangé
+La recherche sur n bits variables examine toujours potentiellement2^n candidats.
+Cette méthode économise une fraction du travail par candidat. Elle ne retire pas
+n bits de recherche, n’apprend pas directement l’entrée et ne donne pas une
+méthode de coût raisonnable pour le domaine général128 bits ou davantage.
+Un nombre faible de survivants après un filtre ne signifie pas que leur génération
+était gratuite : tous les candidats du domaine ont été examinés jusqu’au filtre.
+
+9. Plusieurs blocs
+La même preuve s’applique au dernier bloc si son état d’entrée est connu et commun
+au domaine, par exemple un préfixe composé de blocs complets fixes suivi d’au plus
+55 octets variables. Elle ne permet pas de remonter un bloc complet connu lorsque
+son IV d’entrée est inconnu : l’addition finale implique alors cet IV inconnu.
+Pour125 octets (1000bits), le padding MD5 donne3 blocs. Même si le troisième bloc
+est connu, sa compression finale H_out=H_in+P_bloc(H_in) ne s’inverse pas par la
+simple inversion de P_bloc, car H_in intervient aussi dans l’addition finale.
+Ne pas transférer le gain monobloc à un domaine1000 bits libre.
+
+Référence primaire
+R. Rivest, The MD5 Message-Digest Algorithm, RFC1321, sections3.4–3.5 et AnnexeA.
+https://www.rfc-editor.org/rfc/rfc1321.html
+Les étapes et les conventions sont tirées de la spécification. Les preuves,
+seuils de domaine et comptes de coût ci-dessus sont dérivés dans cette mission.

@@ -1,0 +1,12 @@
+{
+  "scientific_status": "OPEN",
+  "execution_status": "CHECKPOINT",
+  "general_success": false,
+  "inverse_speedup_verified": false,
+  "all_mathematical_possibilities_explored": false,
+  "reason": "The frozen pilot and its single justified adaptation are complete and independently reviewed. Both fail to produce a preimage within the published budgets. No claim of general impossibility follows.",
+  "next_candidate_hypothesis": "Derive reconstruction formulas directly from gate structure, with an exact proof and cost, before materializing full witness tables. This is untested and must be checked against R20 local compact inverses and R29/R33 projection before any new execution.",
+  "repeat_gate": "A model-name change, larger same budget, repeated general prompt, or rereading the same receipts does not qualify as a new experiment.",
+  "novelty_gate": "Must show a concrete change affecting total work on the coupled full MD5 constraints; a smaller trace alone does not certify inversion gain.",
+  "campaign_id": "R33_PROMPTS_MODELES_SUPPORTS"
+}

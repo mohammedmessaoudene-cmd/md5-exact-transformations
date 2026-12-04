@@ -1,0 +1,142 @@
+R32 — TROIS PROMPTS ADAPTÉS, EXÉCUTÉS ET AUDITÉS
+4 décembre 2026
+
+RÉSULTAT SCIENTIFIQUE
+
+La méthode générale et praticable « digest MD5 complet → préimage » n'est pas
+trouvée. Le présent dossier ne change pas ce critère en une réussite locale.
+Deux familles de transformations ont été examinées, des preuves ont été
+revérifiées et les trois prompts de l'utilisateur ont été adaptés puis appliqués.
+
+1. EXÉCUTION DES TROIS PROMPTS
+
+Cadre : objectif de préimage valide, conventions MD5 standard, protocole de coût,
+sources et preuves explicitement distinguées. Le fichier PROMPTS_ADAPTES_MD5.txt
+contient les trois modules complets, leur enchaînement et leurs critères.
+
+Moteur : étude de quatre coordonnées numériques, recherche de témoins internes,
+équation exacte de raccordement au digest complet, étude des transformations de
+zéros par unités impaires, contrôles positifs et contre-revue indépendante.
+L'adaptation suivante est décrite dans NEXT_CRITICAL_EXPERIMENT.txt et dans le
+reçu de son test de faisabilité lorsqu'il a été exécuté.
+
+Audit historique : 29 rapports numérotés R3–R31 et deux annexes numériques ont été lus, soit 31 rapports. Les 27 rapports R3–R29 ont été récupérés ou identifiés dans les archives propres aux campagnes.
+Lire ces rapports ne signifie pas avoir réexécuté tous les anciens programmes.
+Les résultats R30/R31 locaux et les résultats R32 disposent de leurs reçus.
+La revue a retrouvé des antécédents de coordonnées non linéaires, retenues,
+propagation, jonctions et élimination. La non-injectivité de Q2 était déjà
+signalée dans R4 : les témoins R32 la confirment, sans en faire une nouveauté.
+
+2. RÉSULTAT ALGÉBRIQUE : LES FACTEURS IMPAIRS
+
+Soit un résidu R_Y(x) modulo 2^32. Pour toute fonction U_Y(x) partout impaire :
+
+    U_Y(x) R_Y(x) = 0 (mod 2^k)  si et seulement si  R_Y(x) = 0 (mod 2^k).
+
+Ceci vaut pour chaque k de 1 à 32, car une valeur impaire possède un inverse
+modulo 2^k. Le facteur peut être non linéaire et dépendre du digest. Cette preuve
+couvre tous ces facteurs ; elle n'est pas extrapolée d'un échantillon d'essais.
+
+Conséquence utile pour ce dossier : les préfixes de vraies solutions rejetés par
+le relèvement naïf R31 restent rejetés après toute transformation de cette famille.
+Les témoins excluent aussi la transformation de ces résidus précis en polynômes
+ordinaires à coefficients entiers modulo 2^32 par un tel facteur impair.
+
+Exemple exact : pour le digest 6fa71124fde06d193545d236c6588ca2 et la coupe 43,
+la vraie entrée de contrôle x*=3753444709 vérifie R(x*)=0. Pourtant x* vaut 1
+modulo 4 et R(1) vaut 2 modulo 4. Tout polynôme à coefficients entiers conserve
+ces congruences, tandis que tout multiple impair de 2 reste 2 modulo 4.
+
+Cette exclusion ne concerne pas les autres fonctions à mêmes zéros, les
+coordonnées différentes, les polynômes booléens, les polynômes rationnels à
+valeurs entières ou le corps GF(2^32). Elle ne prouve aucune impossibilité
+générale d'inverser MD5.
+
+Vérifications : 12 témoins MD5 revérifiés ;
+43690 couples résidu/unité exhaustifs de largeur 1 à 8 bits ;
+334962 tests élémentaires de divisibilité.
+Les 128 racines directes du contrôle positif appartiennent à une famille
+synthétique factorisée. Ce ne sont pas 128 inversions MD5.
+
+3. CHANGEMENTS DE COORDONNÉES ET FONCTION EXACTE
+
+Pour x encodé sur quatre octets little-endian, la première étape donne :
+
+    z = Q1(x) = B0 + ROL7(x + 0xd76aa477) modulo 2^32,
+    x = ROR7(z - B0) - 0xd76aa477 modulo 2^32.
+
+C'est une bijection prouvée sur les 2^32 mots. Elle conserve donc 32 bits
+inconnus. Le message x reste nécessaire lors de ses autres utilisations dans
+le calendrier MD5. Une étape de calcul évitée ne suffit pas à prouver un gain net.
+
+Quatre coordonnées explicites ont été testées sur deux nouvelles cibles. Les
+certificats de séparation portent sur les identités déclarées de leurs résidus,
+pas sur tous les changements de variables possibles. Les 7 936 lignes sont
+réparties en 248 matrices de 32 vecteurs indépendants chacune ; elles ne sont
+pas toutes indépendantes entre elles dans un espace de dimension 32.
+
+Une équation scalaire qui rassemble les quatre écarts d'état aux étapes 43–46
+est exactement équivalente au digest complet, dans ce domaine de quatre octets.
+Elle a passé 2056 contrôles, dont 8 positifs.
+Cette construction ne fournit pas une résolution rapide de l'équation.
+
+Deux paires prouvent que Q2 et Q3 seuls sont non injectifs. Le MD5 complet des
+deux messages de chaque paire diffère. Q4 reste UNKNOWN après trois secondes ;
+ce statut ne prouve ni son injectivité ni sa non-injectivité.
+
+4. CE QUI PEUT RÉELLEMENT RÉDUIRE LA RECHERCHE
+
+Une branche de préfixe doit être conservée lorsqu'elle admet au moins une
+complétion compatible avec le digest complet. Pour n bits d'entrée, définir :
+
+    P(Y,k,p) = [il existe s, 0 <= s < 2^(n-k),
+                tel que MD5(encode(p + 2^k s)) = Y].
+
+Ce prédicat est exact. Tester seulement R(p)=0 modulo 2^k n'est généralement
+pas équivalent. Si P est calculé à faible coût, il permet de choisir les bits
+sans jeter de vraie solution. Mais son calcul peut lui-même contenir toute la
+difficulté d'inversion. L'existence de cette définition n'est pas un algorithme
+rapide.
+
+La suite proposée matérialise ce prédicat par élimination existentielle exacte
+de facteurs booléens : jointure par AND, projection par OR, conservation des
+choix pour reconstruire une préimage. Son coût dépend des facteurs intermédiaires.
+La priorité est donc de mesurer leur taille et le travail des jointures avant
+de construire des tables énormes. La sonde initiale de trois ordres a été exécutée, puis une unique extension diagnostique a vérifié que leurs frontières atteignent effectivement 66, 65 et 65 bits après 41, 188 et 14 929 pivots simulés. Les prochaines jointures denses comporteraient 2^67, 2^66 et 2^66 lignes. Ces lignes n'ont pas été énumérées : seules les tailles ont été calculées. Ce résultat concerne ces ordres et cette représentation conservatrice, sans borne sur l'ordre optimal ni sur des supports creux ou des simplifications de valeurs.
+
+5. EXÉCUTION, REPRISE ET LIMITES
+
+Le contrôleur a terminé les 4 travaux du plan courant de validation.
+Le journal conserve 5 reçus achevés, versions successives comprises.
+Il conserve les reçus, vérifie les empreintes et écrit un checkpoint. Les tests
+adverses du garde-fou de preuves ont passé 18 cas synthétiques ; ils
+n'évaluent pas une performance d'inversion. La revue du contrôleur et ses tests
+de reprise sont conservés séparément dans audit.
+
+Le script de contrôle n'invente pas de nouvelles méthodes. Les agents de
+recherche effectuent les dérivations, le choix des pistes et la contre-revue.
+Une reprise ne doit pas renommer une ancienne tentative pour la rejouer, ni
+transformer un timeout ou une file vide en succès scientifique.
+
+Une reprise horaire est enregistrée et activée. La confirmation et son identifiant figurent dans AUTOMATION_RECEIPT.json. Cela confirme la programmation, pas une exécution continue ni une découverte future.
+
+À chaque reprise, la mission repart du journal persistant ; les pistes déjà
+réfutées restent enregistrées avec leur périmètre. Les communications ne
+demandent pas à l'utilisateur de relancer chaque étape. Une limite de calcul
+reste un CHECKPOINT. Aucun programme ne peut garantir la découverte demandée
+simplement en fixant « succès » comme condition de sortie.
+
+6. SOURCES ET REPRODUCTION
+
+Les preuves et témoins de cette campagne se trouvent dans coordinates, zeros,
+audit et le registre historique. Le manifeste SHA-256 identifie les fichiers
+distribués. README.txt indique les commandes de reproduction.
+
+Source primaire consultée pour le contexte extérieur : Guo, Li, Liu, Wang,
+Zhang, « Dual-Syncopation Meet-in-the-Middle Attacks: New Results on SHA-2 and
+MD5 », EUROCRYPT 2026 / IACR ePrint 2026/353,
+https://eprint.iacr.org/2026/353 . Ses attaques théoriques et son outillage ne
+sont pas revendiqués ici comme une reproduction ni comme une inversion pratique.
+
+ÉTAT FINAL DE CETTE EXÉCUTION : CHECKPOINT.
+ÉTAT SCIENTIFIQUE DE LA MISSION : OPEN ; succès général non démontré.

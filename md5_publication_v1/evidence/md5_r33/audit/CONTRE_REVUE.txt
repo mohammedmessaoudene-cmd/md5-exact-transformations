@@ -1,0 +1,41 @@
+R33 — CONTRE-REVUE INDÉPENDANTE
+
+Portée : preuve des règles abstraites, contrôle exhaustif du compilateur hérité et revue des prompts. Les opérations, les petits systèmes et les reçus de l’expérience ont été examinés dans la portée décrite ci-dessous ; verdict scientifique OPEN. Il ne s'agit pas d'une certification du MD5 complet ni d'une preuve générale.
+
+1. Équivalence des opérations
+
+Pour éliminer z dans une conjonction F=H AND (AND_j f_j), H ne contenant pas z, il faut rassembler tous les f_j contenant z, construire R, et remplacer leur conjonction par G(u)=R(u,0) OR R(u,1). Alors EXISTS z F = H AND G. Chaque affectation restante qui satisfait G a au moins une extension z ; conserver un choix exact de z pour chaque u admis permet une reconstruction dans l'ordre inverse. La projection d'une variable libre conserve F, avec choix arbitraire de z si son domaine n'est pas vide. Un domaine vide ou un support sans aucune ligne est une contradiction ; le facteur de portée vide contenant le tuple vide est vrai. Un arrêt de budget sans contradiction exacte ou témoin vérifié est UNKNOWN.
+
+Filtrer un support par les domaines et retirer une valeur n'ayant aucun support dans un facteur conjonctif préserve toutes les solutions ; la réciproque est fausse sur un graphe cyclique, car un support local ne garantit pas une solution globale. Les identifications de variables et substitutions affines sont exactes seulement si elles découlent des contraintes, si elles sont appliquées à tous les facteurs et domaines concernés et si la variable remplacée est reconstruite. Un système d'équations affines peut remplacer un support seulement si ses solutions sont exactement ce support : l'enveloppe affine seule est une relaxation en général. Une jointure suivie de projection doit conserver toutes les lignes réalisables ; les limites de ressources doivent interrompre le calcul sans utiliser un résultat partiel comme support complet.
+
+2. Contrôle indépendant des primitives héritées
+
+Commande : python3 md5_r33/audit/primitive_checks.py. Le script compare les facteurs canoniques à des formules de vérité séparées pour XOR, AND, OR, NOT et addition complète. Il énumère 64+64+64+16+1024 = 1232 configurations des positions, y compris constantes et variables répétées. Toutes concordent ; la contradiction constante déclenche une erreur détectée, le facteur constant vrai disparaît. Source contrôlée : copie inchangée engine/legacy_src/model.py, provenant de md5_r32/history/width_probe/R25/src/model.py, SHA-256 e5c257bfe0657fe598b816143f07371d14727d0f38c40a2c413b38e10a248d98. Ce contrôle seul ne vérifie pas le solveur R33 ni la conversion entière du MD5.
+
+3. Domaine et sources
+
+L'expérience spécifiée utilise exactement 4 octets little-endian, 0 <= x < 2^n, les 32-n bits de poids fort fixés à zéro ; n doit être compris entre 0 et 32. La cible est entière sur 128 bits ; IV, 64 étapes, calendrier et réutilisation des bits, padding, longueur et feed-forward doivent être conservés. Les données sources de contrôle ne constituent pas une entrée du solveur ; leur séparation n'est pas un aveugle confié à un tiers. Tout candidat doit être rehashé indépendamment avec hashlib. Les contrôles finis d'un encodage ne remplacent pas une preuve de l'équivalence de l'ensemble du circuit.
+
+4. Revue des prompts et capacités
+
+SERIE_PROMPTS_MD5_MODELES.txt distingue clairement les rôles prévus, les statuts d'exécution et scientifiques, les domaines, les critères de succès et les limites. TEAM_EXECUTION.json rapporte les noms des modèles et efforts demandés et les créations d'agents confirmées ; le compte rendu ne constitue pas à lui seul une mesure de performance ou une certification externe des modèles réellement servis. Il indique qu'aucun comité humain ni session ChatGPT Pro externe n'a été contacté. Aucune exécution illimitée ni découverte n'est garantie. La série exige une vérification complète et indépendante avant de qualifier une préimage ou une percée.
+
+5. Limites
+
+Une baisse de variables ou de supports ne prouve pas une baisse de travail, encore moins une inversion générale. Les travaux R32 sur les scopes n'ont pas matérialisé les 2^66 lignes symboliques. L’expérience R33 a utilisé 32 bits libres ; aucune campagne n=8/12/16 n’est déclarée ici. Les tests sont rejouables depuis le paquet sans archives R30/R32 : primitive_checks.py utilise la copie locale et md5_wiring_checks.py vérifie les empreintes inscrites dans PROVENANCE.json. Si les originaux sont disponibles, ce dernier les compare également et compte les comparaisons.
+
+6. Contrôles de l'API d'élimination R33
+
+Commande : python3 md5_r33/audit/relation_checks.py. Le code est examiné et ses résultats comparés à un évaluateur de relations séparé. Sur 1 400 systèmes pseudo-aléatoires de 1 à 4 variables, toutes les affectations de chaque système sont énumérées ; les solutions après propagation et substitution par égalités/parités sont égales aux solutions avant transformation, et 497 systèmes satisfiables sont reconstruits. En outre, toutes les 256 paires de relations à deux variables sont testées ; 5 160 affectations de projections sont comparées à EXISTS sur le système initial avec contrôle des choix reconstruits. Les facteurs constants vrai/faux, une variable libre, les répétitions, une relation OR non affine et un arrêt STOP_SIZE sont contrôlés. Ces tests sont finis et ne prouvent pas la correction générale du code ; les 1 400 systèmes ne constituent pas une énumération de tous les systèmes possibles.
+
+7. Encodage, reçus et essai adapté
+
+md5_wiring_checks.py confirme les SHA des 5 sources copiées, compare les 5 originaux disponibles lors de cet audit et compare pour 4 messages le digest hashlib, les 19 registres Q46…Q64 au modèle scalaire et les 51 824 appartenances aux facteurs. Le registre Q_i correspond à la sortie B de l'étape i, et le suffixe inverse les étapes 50…64 avec les mots de message connus. Contrôle fini : ce n'est pas une preuve universelle du circuit. receipt_checks.py confirme la correspondance entre les deux cibles et leurs sources séparées, le SHA du protocole et les manifestes de l'adaptation. Les sources ne sont pas présentées au solveur ; ce n'est pas un aveugle externe.
+
+Les deux pilotes s'arrêtent STOP_SIZE/UNKNOWN après 6 821 et 6 822 buckets, sans préimage ni bit d'entrée fixé. Les 608 bits de Q46…Q64 sont fixés, ce qui confirme le recouvrement avec la frontière R30. Le plafond concerne un compte de lignes de support et de trace, non une mesure directe de mémoire en octets ; les pics RSS sont mesurés séparément.
+
+L'adaptation garde les projections exactes et remplace seulement un témoin par une fonction affine lorsque tous ses choix sont vérifiés. Le code reconstruit alors une extension valide si la ligne reconstruite appartient au support projeté, ce qui découle d'une chaîne de projections exacte ; aucune propriété n'est promise hors support. affine_witness_checks.py énumère toutes les 6 654 fonctions booléennes partielles de 0 à 3 bits, compare l'existence d'une représentation affine à une recherche exhaustive, et contrôle 427 reconstructions satisfiables parmi 1 000 systèmes pseudo-aléatoires. Tests finis, pas preuve intégrale.
+
+Les deux essais adaptés s'arrêtent STOP_OPS/UNKNOWN sans préimage ; l'ajustement affine consomme le budget de travail avant le même préfixe de pivots. 6 727 et 6 719 pivots sont réellement engagés ; buckets_completed inclut ici le dernier bucket projeté mais non engagé lorsque l'ajustement s'interrompt. Les 4 127 et 4 116 témoins affines remplacent respectivement 113 806 et 108 712 lignes, soit 105 552 et 100 480 entrées économisées sur les témoins engagés selon l'unité de comptage définie. Le résultat n'établit aucun gain global de résolution, ni comparaison causale de RSS à préfixes différents.
+
+Verdict : ACCEPTÉ DANS SA PORTÉE pour les contrôles et les diagnostics consignés ; aucune préimage, aucun gain général et aucune inversion générale ne sont établis. L'audit des reçus vérifie les champs, les SHA et la cohérence arithmétique, pas une reproduction complète indépendante de tous les compteurs internes.

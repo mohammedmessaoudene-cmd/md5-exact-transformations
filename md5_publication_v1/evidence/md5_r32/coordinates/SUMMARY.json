@@ -1,0 +1,51 @@
+{
+  "coordinate_inverse_checks": 8224,
+  "prefix_trace_checks": 4112,
+  "fresh_targets": 2,
+  "coordinate_cases": 8,
+  "all_cases_separation_excluded_in_declared_classes": true,
+  "certified_star_edges": 248,
+  "independent_rectangle_rows": 7936,
+  "forward_evaluations": 33524,
+  "Q1_exact_bijection": true,
+  "Q1_steps_saved_before_residual43": 1,
+  "unknown_input_bits_before": 32,
+  "unknown_coordinate_bits_after": 32,
+  "collision_results": [
+    {
+      "step": 2,
+      "status": "SAT",
+      "seconds": 0.026883008000368136,
+      "query_sha256": "18ae891ac106c8772fc63913afb3162ceab3606a761f008fb526d4b9eebdc848",
+      "x": 781549171,
+      "x_prime": 1927389889,
+      "internal_word": 1886621722,
+      "verified": true,
+      "message_md5": "9b9082e2f2fea13f631c7a6b03ddac54",
+      "other_message_md5": "330b1a453549c09f7a5384591df9a93e"
+    },
+    {
+      "step": 3,
+      "status": "SAT",
+      "seconds": 0.03909957399991981,
+      "query_sha256": "c840a5affafcdd5685d3110ff013666738b16b59ac5a920d612ba9abdd6419b2",
+      "x": 3140888488,
+      "x_prime": 1220225171,
+      "internal_word": 1932280479,
+      "verified": true,
+      "message_md5": "947eb019197a02a28684d0af5edf93da",
+      "other_message_md5": "6bd008e704b1ff7cd1ad6b2b595ffb9c"
+    },
+    {
+      "step": 4,
+      "status": "UNKNOWN",
+      "seconds": 3.002552337000452,
+      "query_sha256": "2db8a97a4b5ffd4cc6d16dfd5183b921a6d92cb6a10e56e3d79be203977fc7e9"
+    }
+  ],
+  "z3_version": "4.13.3.0",
+  "elapsed_seconds": 4.391107465000459,
+  "general_inverse_found": false,
+  "inversion_speedup_measured": false,
+  "scope_limit": "Excludes stated separable identities after four explicit coordinate maps, for two targets. No all-coordinate or zero-set impossibility claim."
+}

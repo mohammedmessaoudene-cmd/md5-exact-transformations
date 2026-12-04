@@ -1,0 +1,13 @@
+{
+  "target": "aa83be210812f6d3464889da73259dfb",
+  "cut": 43,
+  "input_bits": 32,
+  "edges": 31,
+  "independent_rows": 992,
+  "stored_rectangles": 992,
+  "full_certificate_pairs": 496,
+  "source_sha256": "e7434888146fa98a3f4a6095176737333d8dc63f1597133e55a9e3dc58c7a7f3",
+  "compact_sha256": "080be8336154b9dfdeba8184eff63874bcfb3e44a0f41805f9d5fb8a788e2132",
+  "new_md5_evaluations": 0,
+  "nontrivial_unordered_bipartitions_covered": 2147483647
+}

@@ -1,0 +1,22 @@
+{
+  "job_id": "independent-certificate-replay",
+  "fingerprint": "0435eda0abab4845dc7be868728df5630d58b1e2f8d1e7eca52ffc91bb22e63a",
+  "at": "2026-12-04T01:29:55.229470+00:00",
+  "execution_status": "COMPLETED",
+  "return_code": 0,
+  "elapsed_seconds": 2.7751532530000986,
+  "inputs_sha256": {
+    "coordinates/CERTIFICATES.json": "12be438b470432ebf09e9de874500ced4a37159fc8619e75f7003a7ab4f884c9",
+    "coordinates/INTERNAL_NONBIJECTIONS.json": "ef36eb2a109998683b82771387f81dc0965d82ec58572471680bc931b6422d6c",
+    "coordinates/reference/independent_reference.py": "ca59320324947e09c1507f96e09e51b5dff0cc663c4e909db459c5448127c873",
+    "coordinates/verify_certificates.py": "689f89726e620ea7b5f9c5d1e440548959a92bc92afb71063d9ddd11ef07998d"
+  },
+  "outputs_sha256": {
+    "coordinates/INDEPENDENT_AUDIT.json": "0aa72b43be0dd86dfc0db0db886d92ea74ccfa8b3d2a3e7933723332d4b15325"
+  },
+  "stdout_file": "independent-certificate-replay-0435eda0abab.out",
+  "stderr_file": "independent-certificate-replay-0435eda0abab.err",
+  "stdout_sha256": "0aa72b43be0dd86dfc0db0db886d92ea74ccfa8b3d2a3e7933723332d4b15325",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "general_inverse_found": false
+}

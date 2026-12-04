@@ -1,0 +1,338 @@
+[
+  {
+    "bits": 8,
+    "x": 132,
+    "target": 141,
+    "candidate": 132,
+    "function_calls": 16
+  },
+  {
+    "bits": 8,
+    "x": 48,
+    "target": 145,
+    "candidate": 48,
+    "function_calls": 16
+  },
+  {
+    "bits": 8,
+    "x": 173,
+    "target": 8,
+    "candidate": 173,
+    "function_calls": 16
+  },
+  {
+    "bits": 8,
+    "x": 52,
+    "target": 157,
+    "candidate": 52,
+    "function_calls": 16
+  },
+  {
+    "bits": 8,
+    "x": 116,
+    "target": 93,
+    "candidate": 116,
+    "function_calls": 16
+  },
+  {
+    "bits": 8,
+    "x": 244,
+    "target": 221,
+    "candidate": 244,
+    "function_calls": 16
+  },
+  {
+    "bits": 8,
+    "x": 93,
+    "target": 24,
+    "candidate": 93,
+    "function_calls": 16
+  },
+  {
+    "bits": 8,
+    "x": 178,
+    "target": 23,
+    "candidate": 178,
+    "function_calls": 16
+  },
+  {
+    "bits": 8,
+    "x": 71,
+    "target": 214,
+    "candidate": 71,
+    "function_calls": 16
+  },
+  {
+    "bits": 8,
+    "x": 82,
+    "target": 247,
+    "candidate": 82,
+    "function_calls": 16
+  },
+  {
+    "bits": 8,
+    "x": 240,
+    "target": 209,
+    "candidate": 240,
+    "function_calls": 16
+  },
+  {
+    "bits": 8,
+    "x": 82,
+    "target": 247,
+    "candidate": 82,
+    "function_calls": 16
+  },
+  {
+    "bits": 8,
+    "x": 236,
+    "target": 197,
+    "candidate": 236,
+    "function_calls": 16
+  },
+  {
+    "bits": 8,
+    "x": 183,
+    "target": 38,
+    "candidate": 183,
+    "function_calls": 16
+  },
+  {
+    "bits": 8,
+    "x": 222,
+    "target": 155,
+    "candidate": 222,
+    "function_calls": 16
+  },
+  {
+    "bits": 8,
+    "x": 227,
+    "target": 170,
+    "candidate": 227,
+    "function_calls": 16
+  },
+  {
+    "bits": 16,
+    "x": 60667,
+    "target": 50930,
+    "candidate": 60667,
+    "function_calls": 32
+  },
+  {
+    "bits": 16,
+    "x": 4514,
+    "target": 13543,
+    "candidate": 4514,
+    "function_calls": 32
+  },
+  {
+    "bits": 16,
+    "x": 2246,
+    "target": 6739,
+    "candidate": 2246,
+    "function_calls": 32
+  },
+  {
+    "bits": 16,
+    "x": 28298,
+    "target": 19359,
+    "candidate": 28298,
+    "function_calls": 32
+  },
+  {
+    "bits": 16,
+    "x": 36260,
+    "target": 43245,
+    "candidate": 36260,
+    "function_calls": 32
+  },
+  {
+    "bits": 16,
+    "x": 6610,
+    "target": 19831,
+    "candidate": 6610,
+    "function_calls": 32
+  },
+  {
+    "bits": 16,
+    "x": 30861,
+    "target": 27048,
+    "candidate": 30861,
+    "function_calls": 32
+  },
+  {
+    "bits": 16,
+    "x": 20692,
+    "target": 62077,
+    "candidate": 20692,
+    "function_calls": 32
+  },
+  {
+    "bits": 16,
+    "x": 62376,
+    "target": 56057,
+    "candidate": 62376,
+    "function_calls": 32
+  },
+  {
+    "bits": 16,
+    "x": 62765,
+    "target": 57224,
+    "candidate": 62765,
+    "function_calls": 32
+  },
+  {
+    "bits": 16,
+    "x": 29197,
+    "target": 22056,
+    "candidate": 29197,
+    "function_calls": 32
+  },
+  {
+    "bits": 16,
+    "x": 15167,
+    "target": 45502,
+    "candidate": 15167,
+    "function_calls": 32
+  },
+  {
+    "bits": 16,
+    "x": 25977,
+    "target": 12396,
+    "candidate": 25977,
+    "function_calls": 32
+  },
+  {
+    "bits": 16,
+    "x": 32029,
+    "target": 30552,
+    "candidate": 32029,
+    "function_calls": 32
+  },
+  {
+    "bits": 16,
+    "x": 21123,
+    "target": 63370,
+    "candidate": 21123,
+    "function_calls": 32
+  },
+  {
+    "bits": 16,
+    "x": 5985,
+    "target": 17956,
+    "candidate": 5985,
+    "function_calls": 32
+  },
+  {
+    "bits": 32,
+    "x": 2931600899,
+    "target": 204868106,
+    "candidate": 2931600899,
+    "function_calls": 64
+  },
+  {
+    "bits": 32,
+    "x": 81387693,
+    "target": 244163080,
+    "candidate": 81387693,
+    "function_calls": 64
+  },
+  {
+    "bits": 32,
+    "x": 1881612119,
+    "target": 1349869062,
+    "candidate": 1881612119,
+    "function_calls": 64
+  },
+  {
+    "bits": 32,
+    "x": 3433824823,
+    "target": 1711539878,
+    "candidate": 3433824823,
+    "function_calls": 64
+  },
+  {
+    "bits": 32,
+    "x": 3121178088,
+    "target": 773599673,
+    "candidate": 3121178088,
+    "function_calls": 64
+  },
+  {
+    "bits": 32,
+    "x": 2649427661,
+    "target": 3653315688,
+    "candidate": 2649427661,
+    "function_calls": 64
+  },
+  {
+    "bits": 32,
+    "x": 286187468,
+    "target": 858562405,
+    "candidate": 286187468,
+    "function_calls": 64
+  },
+  {
+    "bits": 32,
+    "x": 965518780,
+    "target": 2896556341,
+    "candidate": 965518780,
+    "function_calls": 64
+  },
+  {
+    "bits": 32,
+    "x": 694817570,
+    "target": 2084452711,
+    "candidate": 694817570,
+    "function_calls": 64
+  },
+  {
+    "bits": 32,
+    "x": 1212481866,
+    "target": 3637445599,
+    "candidate": 1212481866,
+    "function_calls": 64
+  },
+  {
+    "bits": 32,
+    "x": 3521471072,
+    "target": 1974478625,
+    "candidate": 3521471072,
+    "function_calls": 64
+  },
+  {
+    "bits": 32,
+    "x": 94281984,
+    "target": 282845953,
+    "candidate": 94281984,
+    "function_calls": 64
+  },
+  {
+    "bits": 32,
+    "x": 2065133866,
+    "target": 1900434303,
+    "candidate": 2065133866,
+    "function_calls": 64
+  },
+  {
+    "bits": 32,
+    "x": 3445798827,
+    "target": 1747461890,
+    "candidate": 3445798827,
+    "function_calls": 64
+  },
+  {
+    "bits": 32,
+    "x": 1249529440,
+    "target": 3748588321,
+    "candidate": 1249529440,
+    "function_calls": 64
+  },
+  {
+    "bits": 32,
+    "x": 3952859894,
+    "target": 3268645091,
+    "candidate": 3952859894,
+    "function_calls": 64
+  }
+]

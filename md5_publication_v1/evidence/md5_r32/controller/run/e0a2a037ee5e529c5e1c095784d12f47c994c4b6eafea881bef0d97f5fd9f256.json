@@ -1,0 +1,23 @@
+{
+  "job_id": "full-equation",
+  "fingerprint": "e0a2a037ee5e529c5e1c095784d12f47c994c4b6eafea881bef0d97f5fd9f256",
+  "at": "2026-12-04T01:29:52.430268+00:00",
+  "execution_status": "COMPLETED",
+  "return_code": 0,
+  "elapsed_seconds": 0.11624528300035308,
+  "inputs_sha256": {
+    "coordinates/PRIVATE_SOURCES.json": "a3fc379b5af92cabc6199d4b36bb6367a5ec884938014d418a0c76010e1c67b8",
+    "coordinates/exact_equation.py": "d3e544a4155f2e4207c704c00ace542a94ca700b38be14d5d97c159f56ef2a38",
+    "coordinates/nonlinear_coordinates.py": "6c5bec817c491bc128389243b8b54dd560fb4295443e8d05b4b7cf20dc4ddb98",
+    "coordinates/reference/md5_model.py": "94b803d6528882e7597be5da16ed12742af5938aa26975ea913da1851a7b8252",
+    "coordinates/reference/native_z3.py": "3762dcda533b5797a5292f86f0eb7612508773eb34027ad11432f181bad2ef59"
+  },
+  "outputs_sha256": {
+    "coordinates/EQUATION_AUDIT.json": "85594cea0f987440fcb5ee31043be1ed3f68def0e49727c2c2e48fc6cb253bb2"
+  },
+  "stdout_file": "full-equation-e0a2a037ee5e.out",
+  "stderr_file": "full-equation-e0a2a037ee5e.err",
+  "stdout_sha256": "85594cea0f987440fcb5ee31043be1ed3f68def0e49727c2c2e48fc6cb253bb2",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "general_inverse_found": false
+}

@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Please cite the research report when using this manuscript or its reproducibility artifact."
+title: "Exact Transformations and Search Cost in MD5: Reproducibility Artifact"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Messaoudene
+    given-names: Mohammed
+    affiliation: "Université Belhadj Bouchaib – Aïn Témouchent, Algeria"
+    email: "mohammed.messaoudene@univ-temouchent.edu.dz"
+abstract: >-
+  Reproducibility artifact for a bounded study of exact transformations,
+  residual certificates and constraint-processing costs on short-message
+  MD5 domains. The artifact does not establish a new general MD5 inversion.
+keywords:
+  - MD5
+  - preimage search
+  - affine propagation
+  - reproducibility
+  - negative results
+license: MIT
+preferred-citation:
+  type: report
+  title: "Exact Transformations and Search Cost in MD5: A Reproducible Study on Short Messages"
+  authors:
+    - family-names: Messaoudene
+      given-names: Mohammed
+      affiliation: "Université Belhadj Bouchaib – Aïn Témouchent, Algeria"
+      email: "mohammed.messaoudene@univ-temouchent.edu.dz"
+  year: 2026
+  version: 1.0.0
+  notes: "Research report prepared for author review; not peer reviewed. Public DOI not yet assigned."
+

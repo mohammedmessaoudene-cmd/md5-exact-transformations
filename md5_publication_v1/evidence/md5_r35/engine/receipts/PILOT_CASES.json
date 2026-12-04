@@ -1,0 +1,43 @@
+{
+  "cases": [
+    {
+      "begin": 1453505444,
+      "case": "k2-contains",
+      "free_low_bits": 2,
+      "target": "802c226ebf6fc3ca83a8ffad3a5d9ac7"
+    },
+    {
+      "begin": 3600989092,
+      "case": "k2-opposite",
+      "free_low_bits": 2,
+      "target": "802c226ebf6fc3ca83a8ffad3a5d9ac7"
+    },
+    {
+      "begin": 1453505280,
+      "case": "k8-contains",
+      "free_low_bits": 8,
+      "target": "802c226ebf6fc3ca83a8ffad3a5d9ac7"
+    },
+    {
+      "begin": 3600988928,
+      "case": "k8-opposite",
+      "free_low_bits": 8,
+      "target": "802c226ebf6fc3ca83a8ffad3a5d9ac7"
+    },
+    {
+      "begin": 1453326336,
+      "case": "k20-contains",
+      "free_low_bits": 20,
+      "target": "802c226ebf6fc3ca83a8ffad3a5d9ac7"
+    },
+    {
+      "begin": 3600809984,
+      "case": "k20-opposite",
+      "free_low_bits": 20,
+      "target": "802c226ebf6fc3ca83a8ffad3a5d9ac7"
+    }
+  ],
+  "protocol_sha256": "0959d6dd598bf20dc9d84652d9cdf0be00f317e8c937b97e4d2d0f37fc077b43",
+  "source_file_sha256": "41a2a8099414862d5d3829af43056d570e40b072283ae66733d8dddfcb0b5fb7",
+  "source_metadata_is_public_domain_information": true
+}

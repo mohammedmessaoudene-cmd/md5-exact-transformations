@@ -1,0 +1,25 @@
+{
+  "job_id": "cross-review",
+  "fingerprint": "9bbb8b096effa3d5e1125448c164ef9787606cfdc97e86fbcced9d59f5b8a2fe",
+  "at": "2026-12-04T01:32:28.144345+00:00",
+  "execution_status": "COMPLETED",
+  "return_code": 0,
+  "elapsed_seconds": 0.06723016100022505,
+  "inputs_sha256": {
+    "audit/cross_review.py": "5970dea95061f31d941373246737e2597346d582990a8b73c818903eceed139e",
+    "coordinates/INTERNAL_NONBIJECTIONS.json": "ef36eb2a109998683b82771387f81dc0965d82ec58572471680bc931b6422d6c",
+    "coordinates/PROOF_AND_RESULT.md": "745e75cdc3b72cc04e6d3cf36bbcbb3f0c2e6bf34c19ea652dd4c0a3f13e5e48",
+    "coordinates/reference/md5_model.py": "94b803d6528882e7597be5da16ed12742af5938aa26975ea913da1851a7b8252",
+    "history/R4/RAPPORT_R4.md": "eb7fad6f0bb1c8de0264ea80ebdc81ec9ed33da574db5507758f44dd410628ae",
+    "zeros/MD5_UNIT_WITNESSES.json": "5edb58aa9df63b4e89d7ca9037358fca374deddc79c42d0c2d434f550edf45c9",
+    "zeros/PREUVE_UNITES.md": "255d9cd96970b36902de886b0762be0a2938cf4fba427c3a2eb38d443baad663"
+  },
+  "outputs_sha256": {
+    "audit/CROSS_REVIEW.json": "9f202e8bea4b0367268715571a2e83c0d6646a9ed61298a32017106e27175835"
+  },
+  "stdout_file": "cross-review-9bbb8b096eff.out",
+  "stderr_file": "cross-review-9bbb8b096eff.err",
+  "stdout_sha256": "a748c5474a4512555db700a6750aee91b9d3d3656bbd5b91b73c0422d2fb7490",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "general_inverse_found": false
+}

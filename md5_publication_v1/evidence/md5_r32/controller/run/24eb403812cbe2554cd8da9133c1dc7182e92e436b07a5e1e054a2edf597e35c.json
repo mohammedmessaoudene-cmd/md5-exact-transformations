@@ -1,0 +1,19 @@
+{
+  "job_id": "false-success-gate",
+  "fingerprint": "24eb403812cbe2554cd8da9133c1dc7182e92e436b07a5e1e054a2edf597e35c",
+  "at": "2026-12-04T01:29:52.272943+00:00",
+  "execution_status": "COMPLETED",
+  "return_code": 0,
+  "elapsed_seconds": 0.034321547000217834,
+  "inputs_sha256": {
+    "audit/evidence_gate.py": "32e2b69c584bdbee02aa416628df80bc6696e41c8f17d65410ad56f70d98106f"
+  },
+  "outputs_sha256": {
+    "audit/EVIDENCE_GATE_TESTS.json": "5e1f375ed167b9feeea34971b82565f10f1985ab170cc2a99e32f2d10a6c860b"
+  },
+  "stdout_file": "false-success-gate-24eb403812cb.out",
+  "stderr_file": "false-success-gate-24eb403812cb.err",
+  "stdout_sha256": "b5f4167887df5c872a1829d9bde4e0d60472f0b031dc982a006af7f84932f12f",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "general_inverse_found": false
+}

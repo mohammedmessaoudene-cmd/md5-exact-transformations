@@ -1,0 +1,50 @@
+[
+  {
+    "phase": "review_R29",
+    "result": "unit substitutions had no inversion advantage; no prior benchmark rerun claimed"
+  },
+  {
+    "phase": "theory",
+    "result": "known suffix inverted; last unknown message use converted to relationQ45+M0=C49"
+  },
+  {
+    "phase": "adaptation",
+    "result": "derive cheaper forward filtersQ44andQ43 with backward word operation cost"
+  },
+  {
+    "phase": "pilot",
+    "runs": 54,
+    "selected_cut": 43
+  },
+  {
+    "phase": "freeze",
+    "receipt": "results/frozen_policy.json",
+    "confirmation_targets_generated_after": true
+  },
+  {
+    "phase": "confirmation",
+    "runs": 90,
+    "fresh_targets": 6,
+    "median_ratio": 1.4223215200772517
+  },
+  {
+    "phase": "full32",
+    "runs": 2,
+    "fresh_targets": 1,
+    "visited_per_method": 4294967296,
+    "validated": true
+  },
+  {
+    "phase": "independent_audit",
+    "receipts": [
+      "audit/c_kernel_audit_receipt.json",
+      "audit/campaign_receipt_audit.json",
+      "theory/THEORY_AUDIT.json"
+    ]
+  },
+  {
+    "phase": "verdict",
+    "local": "confirmed",
+    "general": "not obtained"
+  }
+]

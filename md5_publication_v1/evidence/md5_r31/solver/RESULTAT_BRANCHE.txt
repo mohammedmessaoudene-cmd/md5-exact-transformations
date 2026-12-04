@@ -1,0 +1,73 @@
+R31 — RÉSOLUTION SYMBOLIQUE : RÉSULTAT DE LA BRANCHE
+
+VERDICT
+Aucune préimage produite par les sept recherches symboliques exécutées.
+Les sept verdicts sont UNKNOWN après atteinte du budget, sur quatre digests
+distincts. Ce ne sont pas des verdicts UNSAT ni des preuves de difficulté.
+L'absence de boucle explicite sur tous les entiers n'a pas fourni un avantage.
+
+EXPÉRIENCE INITIALE
+Une cible fraîche de 16 bits, encodée sur exactement quatre octets, a été
+soumise à trois formulations :
+  full64 : toutes les étapes et les 128 bits de cible, 30,231 s, UNKNOWN ;
+  boundary46 : frontière de quatre mots équivalente au hash complet,
+               30,126 s, UNKNOWN ;
+  filter43 : une relation de 32 bits avec validation complète et blocage
+             des faux modèles éventuels, 30,094 s, UNKNOWN.
+Aucun modèle n'a été produit par filter43 : aucune itération de blocage
+n'a donc été nécessaire dans cette recherche, bien que le mécanisme ait
+été contrôlé séparément sur un petit système.
+
+Le repli vers boundary46 avait été déclaré avant les essais. Sur deux
+nouvelles cibles, cette formulation reste UNKNOWN :
+  24 bits, quatre octets : 60,125 s ;
+  32 bits, quatre octets : 60,112 s.
+Il s'agit de prolongements de la mesure, pas de confirmations d'un gain
+absent du pilote. La politique et les empreintes sont conservées.
+
+ADAPTATION GUIDÉE PAR UN DIAGNOSTIC
+La chaîne Z3 QF_BV initiale crée 161 759 variables SAT sur la frontière46
+du pilote. Une seconde chaîne, simplify -> bit-blast -> sat, omet l'étape
+solve-eqs et conserve les égalités entre mots jusqu'au passage aux bits.
+Elle ne change aucune équation du problème.
+
+Sur la même cible pilote, le nombre de variables SAT tombe à 25 236,
+soit un facteur de compaction de 6,40985. La recherche reste UNKNOWN après
+30,016 s. Ce gain de représentation a déclenché un dernier essai prévu
+sur une nouvelle cible de 32 bits : UNKNOWN après 60,017 s.
+Moins de variables SAT n'est donc pas ici un succès de résolution.
+
+COÛT ET RÉFÉRENCES
+Les sept durées rapportées totalisent 300,720 s. Chaque durée inclut la
+construction de la requête, son parsing, les appels au solveur et la
+vérification finale si un modèle est obtenu. La destruction du contexte
+Z3, effectuée juste après la mesure, n'est pas incluse dans total_seconds.
+Le temps global de la campagne initiale, 210,703 s, inclut son orchestration.
+Les statistiques max-memory/num-allocs ne sont pas assimilées à des coûts
+exclusifs par cas, car leur portée peut être cumulative dans le processus.
+
+Deux références R30 ont ensuite été exécutées, après la fin des recherches,
+sur les mêmes cibles, avec arrêt à la première préimage :
+  Cible16 : 63 192 candidats visités, 0,003318 s, x=63 191 ;
+  Cible24 : 8 680 504 candidats visités, 0,465490 s, x=8 680 503.
+Ces résultats énumératifs ne sont pas crédités au solveur symbolique.
+Les modèles symboliques n'ont aucun bénéfice de résolution démontré sur
+ces deux cas : ils dépassent largement ces durées sans produire de réponse.
+Ces deux chronométrages sont des mesures uniques sur hôte partagé.
+
+CORRECTION ET PORTÉE
+La frontière46 impose quatre mots internes, pas seulement un filtre32bits.
+Les étapes restantes sont reconstruites par une succession de bijections
+pour chaque x fixé. Elle est donc exactement équivalente au MD5 complet.
+La preuve détaillée est dans PROOF_AND_PROTOCOL.txt.
+
+Quinze contrôles à entrée forcée et dix-huit contrôles supplémentaires
+avec témoins valides et digests volontairement faux sont passés. Les
+contrôles d'entrée forcée vérifient le modèle ; ils ne sont pas des inversions.
+Le blocage incrémental d'un modèle a également été vérifié.
+Les requêtes SMT-LIB sont archivées avec leurs SHA256 concordant aux reçus.
+
+Cette branche a réellement essayé de résoudre les équations, au lieu de
+seulement mesurer leur coût d'évaluation. Le moteur général choisi n'y
+parvient pas dans les budgets exécutés. Cela clôt le test de cette
+réalisation ; aucune conclusion d'impossibilité générale n'en est tirée.

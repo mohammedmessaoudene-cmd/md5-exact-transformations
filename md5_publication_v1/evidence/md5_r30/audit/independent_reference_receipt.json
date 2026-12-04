@@ -1,0 +1,148 @@
+{
+  "status": "PASS",
+  "scope": "MD5 standard, all 64 steps, exactly four input bytes, x little-endian",
+  "independence": "Independent Python implementation; no experimental C source imported",
+  "inverse_step_checks": 4096,
+  "hashlib_checks": 2054,
+  "state_after49_matches": 2054,
+  "necessary_filter45_matches": 2054,
+  "necessary_filter46_matches": 2054,
+  "exhaustive_domain_size": 4096,
+  "exhaustive_targets": [
+    {
+      "source": 0,
+      "target": "f1d3ff8443297732862df21dc4e57262",
+      "full_matches": [
+        0
+      ],
+      "endpoint_matches": [
+        0
+      ],
+      "filter45_survivors": [
+        0
+      ],
+      "filter46_survivors": [
+        0
+      ]
+    },
+    {
+      "source": 1,
+      "target": "4352d88a78aa39750bf70cd6f27bcaa5",
+      "full_matches": [
+        1
+      ],
+      "endpoint_matches": [
+        1
+      ],
+      "filter45_survivors": [
+        1
+      ],
+      "filter46_survivors": [
+        1
+      ]
+    },
+    {
+      "source": 17,
+      "target": "9ef06d55906276f617c008036beaba81",
+      "full_matches": [
+        17
+      ],
+      "endpoint_matches": [
+        17
+      ],
+      "filter45_survivors": [
+        17
+      ],
+      "filter46_survivors": [
+        17
+      ]
+    },
+    {
+      "source": 255,
+      "target": "dc84b0d741e5beae8070013addcc8c28",
+      "full_matches": [
+        255
+      ],
+      "endpoint_matches": [
+        255
+      ],
+      "filter45_survivors": [
+        255
+      ],
+      "filter46_survivors": [
+        255
+      ]
+    },
+    {
+      "source": 256,
+      "target": "03bf3e510fa084f991c7a5e607d9712b",
+      "full_matches": [
+        256
+      ],
+      "endpoint_matches": [
+        256
+      ],
+      "filter45_survivors": [
+        256
+      ],
+      "filter46_survivors": [
+        256
+      ]
+    },
+    {
+      "source": 1023,
+      "target": "f5b52b16d58f31e24c53d6e3fbca16ec",
+      "full_matches": [
+        1023
+      ],
+      "endpoint_matches": [
+        1023
+      ],
+      "filter45_survivors": [
+        1023
+      ],
+      "filter46_survivors": [
+        1023
+      ]
+    },
+    {
+      "source": 2048,
+      "target": "6fdad3228dd5641c867aea5dcee380b5",
+      "full_matches": [
+        2048
+      ],
+      "endpoint_matches": [
+        2048
+      ],
+      "filter45_survivors": [
+        2048
+      ],
+      "filter46_survivors": [
+        2048
+      ]
+    },
+    {
+      "source": 4095,
+      "target": "fb9a2a5f208b114cb2ca9e8ae65c225e",
+      "full_matches": [
+        4095
+      ],
+      "endpoint_matches": [
+        4095
+      ],
+      "filter45_survivors": [
+        4095
+      ],
+      "filter46_survivors": [
+        4095
+      ]
+    }
+  ],
+  "elapsed_seconds": 0.39566908999995576,
+  "limits": [
+    "Correctness audit, not a speed benchmark",
+    "A necessary 32-bit filter is not a sufficient preimage condition",
+    "Each candidate x still has to be visited by the tested scan",
+    "This does not establish a practical general MD5 inverse"
+  ]
+}

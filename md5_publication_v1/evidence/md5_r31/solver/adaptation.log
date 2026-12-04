@@ -1,0 +1,3 @@
+{"phase": "adaptive_pilot16", "status": "UNKNOWN", "time": 30.01608877100034, "sat_variables": 25236}
+{"phase": "adaptive32", "status": "UNKNOWN", "time": 60.01666956000008, "sat_variables": 25419}
+ADAPTATION_FINISHED

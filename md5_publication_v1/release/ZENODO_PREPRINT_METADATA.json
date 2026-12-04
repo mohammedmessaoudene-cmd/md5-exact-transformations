@@ -1,0 +1,24 @@
+{
+  "title": "Exact Transformations and Search Cost in MD5: A Reproducible Study on Short Messages",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Messaoudene, Mohammed",
+      "affiliation": "Université Belhadj Bouchaib – Aïn Témouchent, Algeria"
+    }
+  ],
+  "description": "This research report examines the cost of exact transformations in standard\n64-step MD5 on restricted short-message domains. It includes a derivation\nand local scalar benchmark of a known early-rejection condition, finite\ncertificates against specified residual decompositions, and evaluations of\nexact relation elimination and conditional affine propagation.\n\nThe cut-43 condition is attributed to the earlier Hashcat v7.1.2\nimplementation. Across six held-out 24-bit targets, the recorded median\ntarget-wise speed ratio against the project's declared cut-61 scalar\ncomparator is 1.422. All candidate inputs are still visited. The\nconstraint-processing experiments do not establish an MD5 inversion\nadvantage. In particular, the R35 pilot uses one target and six nested or\npaired domains; its proposed filter excludes no MD5 domain and returns\nno preimage. Constructive exclusions on a separate synthetic family are\nreported with their own scope and certificate-cost qualifications.\n\nThe accompanying artifact contains LaTeX and BibTeX sources, raw evidence,\nderived data, vector figures, analysis and verification scripts, and internal\nreview records. It distinguishes mathematical statements, finite checks and\ntiming observations. AI assistance is disclosed. No external peer review,\ngeneral MD5 inversion, new Hashcat optimization, or state-of-the-art\nperformance claim is made.\n\nVersion 1.0.0 was prepared on 4 December 2026. This description is a\ndeposition draft. The public publication date, repository URL and DOI must\nreflect the actual release.\n\n",
+  "keywords": [
+    "MD5",
+    "preimage search",
+    "affine propagation",
+    "reproducibility",
+    "negative results"
+  ],
+  "language": "eng",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "notes": "Draft metadata for an author-reviewed public deposit. Set the actual publication date and actual assigned identifiers at release. This is not an IEEE publication or an accepted journal article."
+}

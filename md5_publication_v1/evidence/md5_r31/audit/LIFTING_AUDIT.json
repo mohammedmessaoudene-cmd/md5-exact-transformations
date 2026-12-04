@@ -1,0 +1,123 @@
+{
+  "status": "PASS",
+  "certificate_sha256": "0b647918fbbb90adef1288bc40333d0755ca85bb70fcda6ba78d91e5b75133d5",
+  "md5_cases_replayed": 12,
+  "dependency_edges_replayed": 12288,
+  "retained_dependency_pairs_replayed": 2074,
+  "known_true_preimages_discarded_by_unsound_lifting": 12,
+  "positive_lifting_cases_replayed": 48,
+  "dense_easy_control_edges": 1024,
+  "dense_easy_control_retained_pairs": 166,
+  "results": [
+    {
+      "target": "6fa71124fde06d193545d236c6588ca2",
+      "cut": 43,
+      "pairs_replayed": 177,
+      "edges": 1024,
+      "first_invalid_prefix_bits": 2,
+      "naive_calls": 16,
+      "true_preimage_lost": true
+    },
+    {
+      "target": "6fa71124fde06d193545d236c6588ca2",
+      "cut": 44,
+      "pairs_replayed": 168,
+      "edges": 1024,
+      "first_invalid_prefix_bits": 1,
+      "naive_calls": 2,
+      "true_preimage_lost": true
+    },
+    {
+      "target": "6fa71124fde06d193545d236c6588ca2",
+      "cut": 45,
+      "pairs_replayed": 175,
+      "edges": 1024,
+      "first_invalid_prefix_bits": 6,
+      "naive_calls": 26,
+      "true_preimage_lost": true
+    },
+    {
+      "target": "6fa71124fde06d193545d236c6588ca2",
+      "cut": 46,
+      "pairs_replayed": 168,
+      "edges": 1024,
+      "first_invalid_prefix_bits": 2,
+      "naive_calls": 12,
+      "true_preimage_lost": true
+    },
+    {
+      "target": "58eae27e5fa2c56f37a55cce0f17d8ce",
+      "cut": 43,
+      "pairs_replayed": 167,
+      "edges": 1024,
+      "first_invalid_prefix_bits": 3,
+      "naive_calls": 8,
+      "true_preimage_lost": true
+    },
+    {
+      "target": "58eae27e5fa2c56f37a55cce0f17d8ce",
+      "cut": 44,
+      "pairs_replayed": 176,
+      "edges": 1024,
+      "first_invalid_prefix_bits": 3,
+      "naive_calls": 18,
+      "true_preimage_lost": true
+    },
+    {
+      "target": "58eae27e5fa2c56f37a55cce0f17d8ce",
+      "cut": 45,
+      "pairs_replayed": 174,
+      "edges": 1024,
+      "first_invalid_prefix_bits": 2,
+      "naive_calls": 8,
+      "true_preimage_lost": true
+    },
+    {
+      "target": "58eae27e5fa2c56f37a55cce0f17d8ce",
+      "cut": 46,
+      "pairs_replayed": 176,
+      "edges": 1024,
+      "first_invalid_prefix_bits": 2,
+      "naive_calls": 8,
+      "true_preimage_lost": true
+    },
+    {
+      "target": "7194f9aa03cdc91df6877de9287652c2",
+      "cut": 43,
+      "pairs_replayed": 170,
+      "edges": 1024,
+      "first_invalid_prefix_bits": 2,
+      "naive_calls": 16,
+      "true_preimage_lost": true
+    },
+    {
+      "target": "7194f9aa03cdc91df6877de9287652c2",
+      "cut": 44,
+      "pairs_replayed": 166,
+      "edges": 1024,
+      "first_invalid_prefix_bits": 1,
+      "naive_calls": 2,
+      "true_preimage_lost": true
+    },
+    {
+      "target": "7194f9aa03cdc91df6877de9287652c2",
+      "cut": 45,
+      "pairs_replayed": 177,
+      "edges": 1024,
+      "first_invalid_prefix_bits": 3,
+      "naive_calls": 18,
+      "true_preimage_lost": true
+    },
+    {
+      "target": "7194f9aa03cdc91df6877de9287652c2",
+      "cut": 46,
+      "pairs_replayed": 180,
+      "edges": 1024,
+      "first_invalid_prefix_bits": 1,
+      "naive_calls": 2,
+      "true_preimage_lost": true
+    }
+  ],
+  "elapsed_seconds": 0.35855648899996595,
+  "scope": "Excludes direct prefix lifting and triangularity by bit permutations for these residual functions; no general hardness bound."
+}

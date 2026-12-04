@@ -1,0 +1,18 @@
+{
+  "pilot_bits": 16,
+  "pilot_modes": [
+    "full64",
+    "boundary46",
+    "filter43"
+  ],
+  "pilot_total_seconds_per_case": 30,
+  "fallback_mode": "boundary46",
+  "fallback_reason": "Exact full-MD5 frontier with fewer forward steps; selected a priori when all pilot modes are unknown",
+  "confirmation_bits": [
+    24,
+    32
+  ],
+  "confirmation_seconds_per_case": 60,
+  "total_expected_solver_budget_seconds": 210,
+  "all_statuses_saved": true
+}

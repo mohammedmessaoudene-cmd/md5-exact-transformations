@@ -1,0 +1,81 @@
+{
+  "status": "SINGLE_SCOPE_EXTENSION_COMPLETED",
+  "original_factors": 12956,
+  "fixed_variables": 130,
+  "unknown_input_bits": 32,
+  "scopes_sha256": "76acf32d75a62c7e876aa5416497b3e449ac8c5c3103f9b4f688cdb82e273300",
+  "initial_source_and_receipt_unchanged": true,
+  "runs": [
+    {
+      "order": "creation",
+      "status": "STOP_FRONTIER",
+      "initial_variables": 19484,
+      "eliminated_before_stop": 41,
+      "remaining_variables": 19443,
+      "max_completed_frontier_bits": 56,
+      "sum_dense_joint_assignments": 216278386796867584,
+      "stopped_bucket": {
+        "pivot": 43,
+        "frontier_bits": 66,
+        "joint_bits": 67,
+        "joint_states": 147573952589676412928
+      },
+      "elapsed_seconds": 0.058111899999858,
+      "initial_prefix_length_verified": 33,
+      "initial_prefix_identical": true,
+      "max_process_rss_kib_after_order": 53244
+    },
+    {
+      "order": "reverse",
+      "status": "STOP_FRONTIER",
+      "initial_variables": 19484,
+      "eliminated_before_stop": 188,
+      "remaining_variables": 19296,
+      "max_completed_frontier_bits": 64,
+      "sum_dense_joint_assignments": 110680464373537832960,
+      "stopped_bucket": {
+        "pivot": 19297,
+        "frontier_bits": 65,
+        "joint_bits": 66,
+        "joint_states": 73786976294838206464
+      },
+      "elapsed_seconds": 0.0307716099996469,
+      "initial_prefix_length_verified": 17,
+      "initial_prefix_identical": true,
+      "max_process_rss_kib_after_order": 53400
+    },
+    {
+      "order": "min_degree",
+      "status": "STOP_FRONTIER",
+      "initial_variables": 19484,
+      "eliminated_before_stop": 14929,
+      "remaining_variables": 4555,
+      "max_completed_frontier_bits": 64,
+      "sum_dense_joint_assignments": 1068616854549202161280,
+      "stopped_bucket": {
+        "pivot": 4475,
+        "frontier_bits": 65,
+        "joint_bits": 66,
+        "joint_states": 73786976294838206464
+      },
+      "elapsed_seconds": 0.4764619979996496,
+      "initial_prefix_length_verified": 9918,
+      "initial_prefix_identical": true,
+      "max_process_rss_kib_after_order": 88484
+    }
+  ],
+  "elapsed_seconds_total": 0.8801708439996219,
+  "max_process_rss_kib": 88484,
+  "dense_assignment_counts_are_predictions_only": true,
+  "joined_support_tables_built": 0,
+  "solver_calls": 0,
+  "preimages_searched": 0,
+  "limitations": [
+    "An observed frontier belongs to a prefix of one specified order, not to all orders.",
+    "No lower bound on optimal treewidth is established.",
+    "The simulated scopes are conservative; value-based simplification and sparse supports are not evaluated.",
+    "After removing fixed variable positions, this graph does not use the values of digest bits.",
+    "Dense assignment counts omit factor-count multipliers and are not measured hash evaluations or elapsed contraction cost.",
+    "The 64-bit frontier cap and five-second limit stop this diagnostic only; no further extension is authorized here."
+  ]
+}

@@ -1,0 +1,5 @@
+# Versions used for the publication build on Python 3.12.
+matplotlib==3.10.8
+numpy==2.3.5
+pypdf==6.21.4
+

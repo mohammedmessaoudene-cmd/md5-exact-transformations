@@ -1,0 +1,20 @@
+[
+  {
+    "id": "pilot_0_L4_n20",
+    "length": 4,
+    "bits": 20,
+    "target_hex": "6402784079b936029e5504ddb150536a"
+  },
+  {
+    "id": "pilot_1_L4_n20",
+    "length": 4,
+    "bits": 20,
+    "target_hex": "5047e96519febd0e9dae6747572abf36"
+  },
+  {
+    "id": "pilot_2_L4_n20",
+    "length": 4,
+    "bits": 20,
+    "target_hex": "00bba9c341f189e8877743752da0bcaf"
+  }
+]

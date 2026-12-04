@@ -1,0 +1,9 @@
+{
+  "url": "https://mirrors.ctan.org/macros/latex/contrib/IEEEtran.zip",
+  "resolved_url": "https://ctan.project-creative.net/macros/latex/contrib/IEEEtran.zip",
+  "sha256": "e0cd4f5afbd42c8076092280e72b3e0a5111efe501d35de9f715cfb8da313cb4",
+  "version": "1.8b",
+  "license": "LPPL-1.3",
+  "files": 41,
+  "policy": "Complete unmodified distribution retained; class and bibliography style copied into manuscript for portable builds."
+}

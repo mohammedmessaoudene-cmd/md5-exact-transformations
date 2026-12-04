@@ -1,0 +1,66 @@
+{
+  "completed": true,
+  "target_hex": "70f63b2fcbb454c2c87bcf42e6f15f4f",
+  "bits": 32,
+  "length": 4,
+  "domain_size": 4294967296,
+  "selected_cut": 43,
+  "preimages": [
+    2219610779
+  ],
+  "methods": [
+    {
+      "cut": 43,
+      "workers": 4,
+      "cpus": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "shards": 16,
+      "wall_seconds_including_process_pool": 59.799700005999966,
+      "sum_worker_total_seconds": 235.7282089059986,
+      "visited": 4294967296,
+      "stage_survivors": 2,
+      "full_checks": 2,
+      "matches": 1,
+      "forward_step_calls": 184683593856,
+      "target_suffix_reverse_steps": 240,
+      "candidate_backward_word_ops": 25769803776,
+      "preimages": [
+        2219610779
+      ]
+    },
+    {
+      "cut": 61,
+      "workers": 4,
+      "cpus": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "shards": 16,
+      "wall_seconds_including_process_pool": 83.90213989099993,
+      "sum_worker_total_seconds": 333.1761263530002,
+      "visited": 4294967296,
+      "stage_survivors": 5,
+      "full_checks": 5,
+      "matches": 1,
+      "forward_step_calls": 261993005376,
+      "target_suffix_reverse_steps": 0,
+      "candidate_backward_word_ops": 0,
+      "preimages": [
+        2219610779
+      ]
+    }
+  ],
+  "single_run_ratio_61_to_selected": 1.403052856161179,
+  "limitations": [
+    "one fresh target only",
+    "one run per method in fixed order",
+    "parallel timing not primary speed evidence",
+    "all2^32candidates visited"
+  ]
+}

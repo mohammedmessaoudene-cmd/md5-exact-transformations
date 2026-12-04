@@ -1,0 +1,50 @@
+{
+  "runs": [
+    {
+      "visited": 63192,
+      "stage_survivors": 1,
+      "full_checks": 1,
+      "matches": 1,
+      "first": 63191,
+      "checksum": 63191,
+      "length": 4,
+      "bits": 16,
+      "cut": 43,
+      "target_hex": "5c26b43793dc76093184300ae91c5e4c",
+      "begin": 0,
+      "end": 65536,
+      "stop_at_first": true,
+      "prep_seconds": 5.144700025994098e-05,
+      "scan_seconds": 0.003266101999543025,
+      "total_seconds": 0.003317548999802966,
+      "forward_step_calls": 2717320,
+      "target_suffix_reverse_steps": 15,
+      "candidate_backward_word_ops": 379152,
+      "label": "pilot16"
+    },
+    {
+      "visited": 8680504,
+      "stage_survivors": 1,
+      "full_checks": 1,
+      "matches": 1,
+      "first": 8680503,
+      "checksum": 8680503,
+      "length": 4,
+      "bits": 24,
+      "cut": 43,
+      "target_hex": "08df05b4532bb0f4ce70b5423be1ed73",
+      "begin": 0,
+      "end": 16777216,
+      "stop_at_first": true,
+      "prep_seconds": 4.096200063941069e-05,
+      "scan_seconds": 0.4654488890000721,
+      "total_seconds": 0.4654898510007115,
+      "forward_step_calls": 373261736,
+      "target_suffix_reverse_steps": 15,
+      "candidate_backward_word_ops": 52083024,
+      "label": "confirm24"
+    }
+  ],
+  "mode": "R30cut43,stop_at_first=true",
+  "after_symbolic_search": true
+}

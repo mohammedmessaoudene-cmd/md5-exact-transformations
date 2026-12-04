@@ -1,0 +1,28 @@
+{
+  "track": "supports exacts dépendant du digest -> propagation de domaines -> élimination XOR prouvée -> jointures creuses bornées",
+  "antecedents": {
+    "R25": "facteurs exacts, messages probabilistes et contractions régionales exactes jusqu'à 6 bits; pas de récupération large; rapports ciblé lu",
+    "R29": "projection booléenne exacte; pivots MD5 sélectionnés unitaires, cas non unitaire inactif; rapport ciblé lu",
+    "R32": "sondes de scopes seulement; aucun support/table jointe construite; trois ordres dépassent 64 bits dans l'extension; synthèses lues"
+  },
+  "necessary_difference": "Matérialiser les supports après substitution des bits réels du digest, propager par extensions exactes, prouver équivalence et reconstruction des pivots XOR affines, puis exécuter et mesurer des jointures creuses exactes au-delà des régions déjà traitées.",
+  "redundant_trials": [
+    "rejouer scopes, ordres ou seuils R32 sans réduction dépendant des valeurs",
+    "messages sum-product/max-product ou marginales R25",
+    "contractions locales identiques de 6 bits ou moins",
+    "substitution de pivots unitaires R29 sous un autre nom",
+    "élimination XOR sans preuve de provenance/équivalence ni réduction mesurée",
+    "hausse de budget ou de délai seule"
+  ],
+  "scope": "Recevabilité d'une expérience diagnostique sur un domaine déclaré; ne démontre ni préimage, ni avantage pratique, ni inversion générale du MD5 complet.",
+  "sources_read": [
+    "md5_r32/history/AUDIT_HISTORIQUE.md",
+    "md5_r32/history/CAMPAIGN_MATRIX.md",
+    "md5_r32/history/HISTORY_COVERAGE.json",
+    "md5_r32/NEXT_CRITICAL_EXPERIMENT.txt",
+    "md5_r32/PROMPTS_ADAPTES_MD5.txt",
+    "md5_r32/history/R25_from_archive/RAPPORT.md",
+    "md5_r32/history/R29/RAPPORT_R29.md"
+  ],
+  "execution": "aucun solveur ni benchmark lancé"
+}
